@@ -1,1 +1,261 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudEZpbHRlcgppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29ya0luZm8KaW1wb3J0IGFuZHJvaWQubmV0LndpZmkuV3BzSW5mbwppbXBvcnQgYW5kcm9pZC5uZXQud2lmaS5wMnAuV2lmaVAycENvbmZpZwppbXBvcnQgYW5kcm9pZC5uZXQud2lmaS5wMnAuV2lmaVAycERldmljZQppbXBvcnQgYW5kcm9pZC5uZXQud2lmaS5wMnAuV2lmaVAycEluZm8KaW1wb3J0IGFuZHJvaWQubmV0LndpZmkucDJwLldpZmlQMnBNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKCi8qKgogKiBXaS1GaSBEaXJlY3QgKFdpLUZpIFAyUCkgbWFuYWdlciBmb3IgdGhlIG9mZmxpbmUgUDJQIG1vZGU6IHBlZXIgZGlzY292ZXJ5LAogKiBncm91cCBjcmVhdGlvbiwgYW5kIGNvbm5lY3Rpb24gaGFuZGxpbmcuIFRoZSBncm91cCBvd25lciBhZGRyZXNzIGFsd2F5cwogKiBjb21lcyBmcm9tIHRoZSBmcmFtZXdvcmstcmVwb3J0ZWQgY29ubmVjdGlvbiBpbmZvLCBuZXZlciBmcm9tIGEgaGFyZGNvZGVkCiAqIGFkZHJlc3MuIEV2ZXJ5IGNhbGwgaXMgYSBzYWZlIG5vLW9wIHdoZW4gV2ktRmkgRGlyZWN0IGlzIHVuYXZhaWxhYmxlIG9yCiAqIHRoZSByZXF1aXJlZCBwZXJtaXNzaW9uIGlzIG1pc3NpbmcuCiAqLwpjbGFzcyBXaWZpRGlyZWN0TWFuYWdlcihjb250ZXh0OiBDb250ZXh0KSB7CiAgICBzZWFsZWQgaW50ZXJmYWNlIFAycFN0YXRlIHsKICAgICAgICBkYXRhIG9iamVjdCBJZGxlIDogUDJwU3RhdGUKICAgICAgICBkYXRhIG9iamVjdCBEaXNjb3ZlcmluZyA6IFAycFN0YXRlCiAgICAgICAgZGF0YSBjbGFzcyBHcm91cE93bmVyKHZhbCBncm91cEFkZHJlc3M6IEluZXRBZGRyZXNzKSA6IFAycFN0YXRlCiAgICAgICAgZGF0YSBjbGFzcyBDbGllbnQodmFsIGdyb3VwT3duZXJBZGRyZXNzOiBJbmV0QWRkcmVzcykgOiBQMnBTdGF0ZQogICAgfQoKICAgIHByaXZhdGUgdmFsIGFwcENvbnRleHQgPSBjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dAogICAgcHJpdmF0ZSB2YWwgbWFuYWdlcjogV2lmaVAycE1hbmFnZXI/ID0KICAgICAgICBhcHBDb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5XSUZJX1AyUF9TRVJWSUNFKSBhcz8gV2lmaVAycE1hbmFnZXIKICAgIHByaXZhdGUgdmFsIGNoYW5uZWw6IFdpZmlQMnBNYW5hZ2VyLkNoYW5uZWw/ID0KICAgICAgICBtYW5hZ2VyPy5pbml0aWFsaXplKGFwcENvbnRleHQsIExvb3Blci5nZXRNYWluTG9vcGVyKCksIG51bGwpCgogICAgcHJpdmF0ZSB2YWwgX3N0YXRlID0gTXV0YWJsZVN0YXRlRmxvdzxQMnBTdGF0ZT4oUDJwU3RhdGUuSWRsZSkKICAgIHZhbCBzdGF0ZTogU3RhdGVGbG93PFAycFN0YXRlPiA9IF9zdGF0ZS5hc1N0YXRlRmxvdygpCgogICAgcHJpdmF0ZSB2YWwgX3BlZXJzID0gTXV0YWJsZVN0YXRlRmxvdzxMaXN0PFdpZmlQMnBEZXZpY2U+PihlbXB0eUxpc3QoKSkKICAgIHZhbCBwZWVyczogU3RhdGVGbG93PExpc3Q8V2lmaVAycERldmljZT4+ID0gX3BlZXJzLmFzU3RhdGVGbG93KCkKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIHJlY2VpdmVyUmVnaXN0ZXJlZCA9IGZhbHNlCgogICAgcHJpdmF0ZSB2YWwgcmVjZWl2ZXIgPSBvYmplY3QgOiBCcm9hZGNhc3RSZWNlaXZlcigpIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlKGNvbnRleHQ6IENvbnRleHQsIGludGVudDogSW50ZW50KSB7CiAgICAgICAgICAgIHdoZW4gKGludGVudC5hY3Rpb24pIHsKICAgICAgICAgICAgICAgIFdpZmlQMnBNYW5hZ2VyLldJRklfUDJQX1NUQVRFX0NIQU5HRURfQUNUSU9OIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgd2lmaVN0YXRlID0KICAgICAgICAgICAgICAgICAgICAgICAgaW50ZW50LmdldEludEV4dHJhKFdpZmlQMnBNYW5hZ2VyLkVYVFJBX1dJRklfU1RBVEUsIC0xKQogICAgICAgICAgICAgICAgICAgIGlmICh3aWZpU3RhdGUgPT0gV2lmaVAycE1hbmFnZXIuV0lGSV9QMlBfU1RBVEVfRElTQUJMRUQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gUDJwU3RhdGUuSWRsZQogICAgICAgICAgICAgICAgICAgICAgICBfcGVlcnMudmFsdWUgPSBlbXB0eUxpc3QoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBXaWZpUDJwTWFuYWdlci5XSUZJX1AyUF9QRUVSU19DSEFOR0VEX0FDVElPTiAtPiB7CiAgICAgICAgICAgICAgICAgICAgcmVxdWVzdFBlZXJzKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBXaWZpUDJwTWFuYWdlci5XSUZJX1AyUF9DT05ORUNUSU9OX0NIQU5HRURfQUNUSU9OIC0+IHsKICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgICAgICB2YWwgbmV0d29ya0luZm86IE5ldHdvcmtJbmZvPyA9CiAgICAgICAgICAgICAgICAgICAgICAgIGludGVudC5nZXRQYXJjZWxhYmxlRXh0cmEoV2lmaVAycE1hbmFnZXIuRVhUUkFfTkVUV09SS19JTkZPKQogICAgICAgICAgICAgICAgICAgIGlmIChuZXR3b3JrSW5mbz8uaXNDb25uZWN0ZWQgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0Q29ubmVjdGlvbkluZm8oKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIF9zdGF0ZS52YWx1ZSA9IFAycFN0YXRlLklkbGUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgV2lmaVAycE1hbmFnZXIuV0lGSV9QMlBfVEhJU19ERVZJQ0VfQ0hBTkdFRF9BQ1RJT04gLT4gewogICAgICAgICAgICAgICAgICAgIC8vIFRoaXMgZGV2aWNlJ3MgZGV0YWlscyBjaGFuZ2VkOyBubyBleHBvc2VkIHN0YXRlIGRlcGVuZHMgb24gaXQuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaW5pdCB7CiAgICAgICAgdmFsIGZpbHRlciA9IEludGVudEZpbHRlcigpLmFwcGx5IHsKICAgICAgICAgICAgYWRkQWN0aW9uKFdpZmlQMnBNYW5hZ2VyLldJRklfUDJQX1NUQVRFX0NIQU5HRURfQUNUSU9OKQogICAgICAgICAgICBhZGRBY3Rpb24oV2lmaVAycE1hbmFnZXIuV0lGSV9QMlBfUEVFUlNfQ0hBTkdFRF9BQ1RJT04pCiAgICAgICAgICAgIGFkZEFjdGlvbihXaWZpUDJwTWFuYWdlci5XSUZJX1AyUF9DT05ORUNUSU9OX0NIQU5HRURfQUNUSU9OKQogICAgICAgICAgICBhZGRBY3Rpb24oV2lmaVAycE1hbmFnZXIuV0lGSV9QMlBfVEhJU19ERVZJQ0VfQ0hBTkdFRF9BQ1RJT04pCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5USVJBTUlTVSkgewogICAgICAgICAgICAgICAgYXBwQ29udGV4dC5yZWdpc3RlclJlY2VpdmVyKHJlY2VpdmVyLCBmaWx0ZXIsIENvbnRleHQuUkVDRUlWRVJfTk9UX0VYUE9SVEVEKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYXBwQ29udGV4dC5yZWdpc3RlclJlY2VpdmVyKHJlY2VpdmVyLCBmaWx0ZXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVjZWl2ZXJSZWdpc3RlcmVkID0gdHJ1ZQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJGYWlsZWQgdG8gcmVnaXN0ZXIgV2ktRmkgRGlyZWN0IHJlY2VpdmVyIiwgZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRpc2NvdmVyUGVlcnMoKSB7CiAgICAgICAgdmFsIG1nciA9IG1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGNoID0gY2hhbm5lbCA/OiByZXR1cm4KICAgICAgICB0cnkgewogICAgICAgICAgICBtZ3IuZGlzY292ZXJQZWVycygKICAgICAgICAgICAgICAgIGNoLAogICAgICAgICAgICAgICAgYWN0aW9uTGlzdGVuZXIoCiAgICAgICAgICAgICAgICAgICAgb25TdWNjZXNzID0gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoX3N0YXRlLnZhbHVlIGlzIFAycFN0YXRlLklkbGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIF9zdGF0ZS52YWx1ZSA9IFAycFN0YXRlLkRpc2NvdmVyaW5nCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIG9uRmFpbHVyZSA9IHsgcmVhc29uIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCBkaXNjb3ZlcnkgZmFpbGVkOiAkcmVhc29uIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9IGNhdGNoIChlOiBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJXaS1GaSBEaXJlY3QgZGlzY292ZXJQZWVycyBkZW5pZWQiLCBlKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJXaS1GaSBEaXJlY3QgZGlzY292ZXJQZWVycyBmYWlsZWQiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY3JlYXRlR3JvdXAoKSB7CiAgICAgICAgdmFsIG1nciA9IG1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGNoID0gY2hhbm5lbCA/OiByZXR1cm4KICAgICAgICB0cnkgewogICAgICAgICAgICBtZ3IuY3JlYXRlR3JvdXAoCiAgICAgICAgICAgICAgICBjaCwKICAgICAgICAgICAgICAgIGFjdGlvbkxpc3RlbmVyKAogICAgICAgICAgICAgICAgICAgIC8vIFRoZSBjb25uZWN0aW9uLWNoYW5nZWQgYnJvYWRjYXN0IHJlcG9ydHMgdGhlIEdyb3VwT3duZXIgc3RhdGUuCiAgICAgICAgICAgICAgICAgICAgb25TdWNjZXNzID0ge30sCiAgICAgICAgICAgICAgICAgICAgb25GYWlsdXJlID0geyByZWFzb24gLT4KICAgICAgICAgICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiV2ktRmkgRGlyZWN0IGNyZWF0ZUdyb3VwIGZhaWxlZDogJHJlYXNvbiIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgfSBjYXRjaCAoZTogU2VjdXJpdHlFeGNlcHRpb24pIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiV2ktRmkgRGlyZWN0IGNyZWF0ZUdyb3VwIGRlbmllZCIsIGUpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCBjcmVhdGVHcm91cCBmYWlsZWQiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVtb3ZlR3JvdXAoKSB7CiAgICAgICAgdmFsIG1nciA9IG1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGNoID0gY2hhbm5lbCA/OiByZXR1cm4KICAgICAgICB0cnkgewogICAgICAgICAgICBtZ3IucmVtb3ZlR3JvdXAoCiAgICAgICAgICAgICAgICBjaCwKICAgICAgICAgICAgICAgIGFjdGlvbkxpc3RlbmVyKAogICAgICAgICAgICAgICAgICAgIG9uU3VjY2VzcyA9IHsgX3N0YXRlLnZhbHVlID0gUDJwU3RhdGUuSWRsZSB9LAogICAgICAgICAgICAgICAgICAgIG9uRmFpbHVyZSA9IHsgcmVhc29uIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCByZW1vdmVHcm91cCBmYWlsZWQ6ICRyZWFzb24iKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0gY2F0Y2ggKGU6IFNlY3VyaXR5RXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCByZW1vdmVHcm91cCBkZW5pZWQiLCBlKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJXaS1GaSBEaXJlY3QgcmVtb3ZlR3JvdXAgZmFpbGVkIiwgZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNvbm5lY3QoZGV2aWNlOiBXaWZpUDJwRGV2aWNlKSB7CiAgICAgICAgdmFsIG1nciA9IG1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGNoID0gY2hhbm5lbCA/OiByZXR1cm4KICAgICAgICB2YWwgY29uZmlnID0gV2lmaVAycENvbmZpZygpLmFwcGx5IHsKICAgICAgICAgICAgZGV2aWNlQWRkcmVzcyA9IGRldmljZS5kZXZpY2VBZGRyZXNzCiAgICAgICAgICAgIHdwcy5zZXR1cCA9IFdwc0luZm8uUEJDCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIG1nci5jb25uZWN0KAogICAgICAgICAgICAgICAgY2gsCiAgICAgICAgICAgICAgICBjb25maWcsCiAgICAgICAgICAgICAgICBhY3Rpb25MaXN0ZW5lcigKICAgICAgICAgICAgICAgICAgICAvLyBUaGUgY29ubmVjdGlvbi1jaGFuZ2VkIGJyb2FkY2FzdCByZXBvcnRzIHRoZSBncm91cCBzdGF0ZS4KICAgICAgICAgICAgICAgICAgICBvblN1Y2Nlc3MgPSB7fSwKICAgICAgICAgICAgICAgICAgICBvbkZhaWx1cmUgPSB7IHJlYXNvbiAtPgogICAgICAgICAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJXaS1GaSBEaXJlY3QgY29ubmVjdCBmYWlsZWQ6ICRyZWFzb24iKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0gY2F0Y2ggKGU6IFNlY3VyaXR5RXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCBjb25uZWN0IGRlbmllZCIsIGUpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCBjb25uZWN0IGZhaWxlZCIsIGUpCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBMZWF2ZXMgdGhlIGN1cnJlbnQgZ3JvdXAsIGlmIGFueS4gKi8KICAgIGZ1biBkaXNjb25uZWN0KCkgewogICAgICAgIHJlbW92ZUdyb3VwKCkKICAgIH0KCiAgICAvKiogVW5yZWdpc3RlcnMgdGhlIGJyb2FkY2FzdCByZWNlaXZlci4gU2FmZSB0byBjYWxsIHR3aWNlLiAqLwogICAgZnVuIHJlbGVhc2UoKSB7CiAgICAgICAgaWYgKCFyZWNlaXZlclJlZ2lzdGVyZWQpIHJldHVybgogICAgICAgIHJlY2VpdmVyUmVnaXN0ZXJlZCA9IGZhbHNlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXBwQ29udGV4dC51bnJlZ2lzdGVyUmVjZWl2ZXIocmVjZWl2ZXIpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkZhaWxlZCB0byB1bnJlZ2lzdGVyIFdpLUZpIERpcmVjdCByZWNlaXZlciIsIGUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcXVlc3RQZWVycygpIHsKICAgICAgICB2YWwgbWdyID0gbWFuYWdlciA/OiByZXR1cm4KICAgICAgICB2YWwgY2ggPSBjaGFubmVsID86IHJldHVybgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIG1nci5yZXF1ZXN0UGVlcnMoY2gpIHsgcGVlckxpc3QgLT4KICAgICAgICAgICAgICAgIF9wZWVycy52YWx1ZSA9IHBlZXJMaXN0LmRldmljZUxpc3QudG9MaXN0KCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IFNlY3VyaXR5RXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCByZXF1ZXN0UGVlcnMgZGVuaWVkIiwgZSkKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiV2ktRmkgRGlyZWN0IHJlcXVlc3RQZWVycyBmYWlsZWQiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0Q29ubmVjdGlvbkluZm8oKSB7CiAgICAgICAgdmFsIG1nciA9IG1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGNoID0gY2hhbm5lbCA/OiByZXR1cm4KICAgICAgICB0cnkgewogICAgICAgICAgICBtZ3IucmVxdWVzdENvbm5lY3Rpb25JbmZvKGNoKSB7IGluZm86IFdpZmlQMnBJbmZvPyAtPgogICAgICAgICAgICAgICAgaWYgKGluZm8gPT0gbnVsbCB8fCAhaW5mby5ncm91cEZvcm1lZCkgewogICAgICAgICAgICAgICAgICAgIF9zdGF0ZS52YWx1ZSA9IFAycFN0YXRlLklkbGUKICAgICAgICAgICAgICAgICAgICByZXR1cm5AcmVxdWVzdENvbm5lY3Rpb25JbmZvCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvLyBVc2UgdGhlIGdyb3VwIG93bmVyIGFkZHJlc3MgcmVwb3J0ZWQgYnkgdGhlIGZyYW1ld29yazsgbmV2ZXIKICAgICAgICAgICAgICAgIC8vIGFzc3VtZSBhIGZpeGVkIGFkZHJlc3MuCiAgICAgICAgICAgICAgICB2YWwgb3duZXJBZGRyZXNzID0gaW5mby5ncm91cE93bmVyQWRkcmVzcwogICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gaWYgKGluZm8uaXNHcm91cE93bmVyKSB7CiAgICAgICAgICAgICAgICAgICAgUDJwU3RhdGUuR3JvdXBPd25lcihvd25lckFkZHJlc3MpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIFAycFN0YXRlLkNsaWVudChvd25lckFkZHJlc3MpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChlOiBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJXaS1GaSBEaXJlY3QgcmVxdWVzdENvbm5lY3Rpb25JbmZvIGRlbmllZCIsIGUpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIldpLUZpIERpcmVjdCByZXF1ZXN0Q29ubmVjdGlvbkluZm8gZmFpbGVkIiwgZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWN0aW9uTGlzdGVuZXIoCiAgICAgICAgb25TdWNjZXNzOiAoKSAtPiBVbml0LAogICAgICAgIG9uRmFpbHVyZTogKHJlYXNvbjogSW50KSAtPiBVbml0CiAgICApOiBXaWZpUDJwTWFuYWdlci5BY3Rpb25MaXN0ZW5lciA9IG9iamVjdCA6IFdpZmlQMnBNYW5hZ2VyLkFjdGlvbkxpc3RlbmVyIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25TdWNjZXNzKCkgPSBvblN1Y2Nlc3MuaW52b2tlKCkKICAgICAgICBvdmVycmlkZSBmdW4gb25GYWlsdXJlKHJlYXNvbjogSW50KSA9IG9uRmFpbHVyZS5pbnZva2UocmVhc29uKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJXaWZpRGlyZWN0TWFuYWdlciIKICAgIH0KfQo=
+package com.mehedi364.radiolink.offline
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.net.NetworkInfo
+import android.net.wifi.WpsInfo
+import android.net.wifi.p2p.WifiP2pConfig
+import android.net.wifi.p2p.WifiP2pDevice
+import android.net.wifi.p2p.WifiP2pInfo
+import android.net.wifi.p2p.WifiP2pManager
+import android.os.Build
+import android.os.Looper
+import android.util.Log
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import java.net.InetAddress
+
+/**
+ * Wi-Fi Direct (Wi-Fi P2P) manager for the offline P2P mode: peer discovery,
+ * group creation, and connection handling. The group owner address always
+ * comes from the framework-reported connection info, never from a hardcoded
+ * address. Every call is a safe no-op when Wi-Fi Direct is unavailable or
+ * the required permission is missing.
+ */
+class WifiDirectManager(context: Context) {
+    sealed interface P2pState {
+        data object Idle : P2pState
+        data object Discovering : P2pState
+        data class GroupOwner(val groupAddress: InetAddress) : P2pState
+        data class Client(val groupOwnerAddress: InetAddress) : P2pState
+    }
+
+    private val appContext = context.applicationContext
+    private val manager: WifiP2pManager? =
+        appContext.getSystemService(Context.WIFI_P2P_SERVICE) as? WifiP2pManager
+    private val channel: WifiP2pManager.Channel? =
+        manager?.initialize(appContext, Looper.getMainLooper(), null)
+
+    private val _state = MutableStateFlow<P2pState>(P2pState.Idle)
+    val state: StateFlow<P2pState> = _state.asStateFlow()
+
+    private val _peers = MutableStateFlow<List<WifiP2pDevice>>(emptyList())
+    val peers: StateFlow<List<WifiP2pDevice>> = _peers.asStateFlow()
+
+    @Volatile
+    private var receiverRegistered = false
+
+    private val receiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context, intent: Intent) {
+            when (intent.action) {
+                WifiP2pManager.WIFI_P2P_STATE_CHANGED_ACTION -> {
+                    val wifiState =
+                        intent.getIntExtra(WifiP2pManager.EXTRA_WIFI_STATE, -1)
+                    if (wifiState == WifiP2pManager.WIFI_P2P_STATE_DISABLED) {
+                        _state.value = P2pState.Idle
+                        _peers.value = emptyList()
+                    }
+                }
+
+                WifiP2pManager.WIFI_P2P_PEERS_CHANGED_ACTION -> {
+                    requestPeers()
+                }
+
+                WifiP2pManager.WIFI_P2P_CONNECTION_CHANGED_ACTION -> {
+                    @Suppress("DEPRECATION")
+                    val networkInfo: NetworkInfo? =
+                        intent.getParcelableExtra(WifiP2pManager.EXTRA_NETWORK_INFO)
+                    if (networkInfo?.isConnected == true) {
+                        requestConnectionInfo()
+                    } else {
+                        _state.value = P2pState.Idle
+                    }
+                }
+
+                WifiP2pManager.WIFI_P2P_THIS_DEVICE_CHANGED_ACTION -> {
+                    // This device's details changed; no exposed state depends on it.
+                }
+            }
+        }
+    }
+
+    init {
+        val filter = IntentFilter().apply {
+            addAction(WifiP2pManager.WIFI_P2P_STATE_CHANGED_ACTION)
+            addAction(WifiP2pManager.WIFI_P2P_PEERS_CHANGED_ACTION)
+            addAction(WifiP2pManager.WIFI_P2P_CONNECTION_CHANGED_ACTION)
+            addAction(WifiP2pManager.WIFI_P2P_THIS_DEVICE_CHANGED_ACTION)
+        }
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                appContext.registerReceiver(receiver, filter, Context.RECEIVER_NOT_EXPORTED)
+            } else {
+                appContext.registerReceiver(receiver, filter)
+            }
+            receiverRegistered = true
+        } catch (e: Exception) {
+            Log.w(TAG, "Failed to register Wi-Fi Direct receiver", e)
+        }
+    }
+
+    fun discoverPeers() {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        try {
+            mgr.discoverPeers(
+                ch,
+                actionListener(
+                    onSuccess = {
+                        if (_state.value is P2pState.Idle) {
+                            _state.value = P2pState.Discovering
+                        }
+                    },
+                    onFailure = { reason ->
+                        Log.w(TAG, "Wi-Fi Direct discovery failed: $reason")
+                    }
+                )
+            )
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct discoverPeers denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct discoverPeers failed", e)
+        }
+    }
+
+    fun createGroup() {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        try {
+            mgr.createGroup(
+                ch,
+                actionListener(
+                    // The connection-changed broadcast reports the GroupOwner state.
+                    onSuccess = {},
+                    onFailure = { reason ->
+                        Log.w(TAG, "Wi-Fi Direct createGroup failed: $reason")
+                    }
+                )
+            )
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct createGroup denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct createGroup failed", e)
+        }
+    }
+
+    fun removeGroup() {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        try {
+            mgr.removeGroup(
+                ch,
+                actionListener(
+                    onSuccess = { _state.value = P2pState.Idle },
+                    onFailure = { reason ->
+                        Log.w(TAG, "Wi-Fi Direct removeGroup failed: $reason")
+                    }
+                )
+            )
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct removeGroup denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct removeGroup failed", e)
+        }
+    }
+
+    fun connect(device: WifiP2pDevice) {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        val config = WifiP2pConfig().apply {
+            deviceAddress = device.deviceAddress
+            wps.setup = WpsInfo.PBC
+        }
+        try {
+            mgr.connect(
+                ch,
+                config,
+                actionListener(
+                    // The connection-changed broadcast reports the group state.
+                    onSuccess = {},
+                    onFailure = { reason ->
+                        Log.w(TAG, "Wi-Fi Direct connect failed: $reason")
+                    }
+                )
+            )
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct connect denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct connect failed", e)
+        }
+    }
+
+    /** Leaves the current group, if any. */
+    fun disconnect() {
+        removeGroup()
+    }
+
+    /** Unregisters the broadcast receiver. Safe to call twice. */
+    fun release() {
+        if (!receiverRegistered) return
+        receiverRegistered = false
+        try {
+            appContext.unregisterReceiver(receiver)
+        } catch (e: Exception) {
+            Log.w(TAG, "Failed to unregister Wi-Fi Direct receiver", e)
+        }
+    }
+
+    private fun requestPeers() {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        try {
+            mgr.requestPeers(ch) { peerList ->
+                _peers.value = peerList.deviceList.toList()
+            }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct requestPeers denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct requestPeers failed", e)
+        }
+    }
+
+    private fun requestConnectionInfo() {
+        val mgr = manager ?: return
+        val ch = channel ?: return
+        try {
+            mgr.requestConnectionInfo(ch) { info: WifiP2pInfo? ->
+                if (info == null || !info.groupFormed) {
+                    _state.value = P2pState.Idle
+                    return@requestConnectionInfo
+                }
+                // Use the group owner address reported by the framework; never
+                // assume a fixed address.
+                val ownerAddress = info.groupOwnerAddress
+                _state.value = if (info.isGroupOwner) {
+                    P2pState.GroupOwner(ownerAddress)
+                } else {
+                    P2pState.Client(ownerAddress)
+                }
+            }
+        } catch (e: SecurityException) {
+            Log.w(TAG, "Wi-Fi Direct requestConnectionInfo denied", e)
+        } catch (e: Exception) {
+            Log.w(TAG, "Wi-Fi Direct requestConnectionInfo failed", e)
+        }
+    }
+
+    private fun actionListener(
+        onSuccess: () -> Unit,
+        onFailure: (reason: Int) -> Unit
+    ): WifiP2pManager.ActionListener = object : WifiP2pManager.ActionListener {
+        override fun onSuccess() = onSuccess.invoke()
+        override fun onFailure(reason: Int) = onFailure.invoke(reason)
+    }
+
+    companion object {
+        private const val TAG = "WifiDirectManager"
+    }
+}
