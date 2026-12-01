@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCi8vIFdBRkEgYnJhbmQgcGFsZXR0ZTogZW1lcmFsZCAjMEIzRDJFICsgZ29sZCAjQzlBMjI3IChtYXRjaGVzIFdBRkEgQUkKLy8gQXNzaXN0YW50LCBXQUZBIFRpbWUgYW5kIFdBRkEgSW5ib3hBSSkuCnZhbCBFbWVyYWxkOTAwID0gQ29sb3IoMHhGRjBCM0QyRSkKdmFsIEVtZXJhbGQ4MDAgPSBDb2xvcigweEZGMDgyRTIyKQp2YWwgRW1lcmFsZDcwMCA9IENvbG9yKDB4RkYxNDUwM0QpCnZhbCBHb2xkNDAwID0gQ29sb3IoMHhGRkQ5QkM1NSkKdmFsIEdvbGQ1MDAgPSBDb2xvcigweEZGQzlBMjI3KQp2YWwgR29sZDYwMCA9IENvbG9yKDB4RkY4QTZEMUIpCnZhbCBSZWQ1MDAgPSBDb2xvcigweEZGRUY0NDQ0KQp2YWwgU2xhdGUxMDAgPSBDb2xvcigweEZGRjFGNUY5KQp2YWwgU2xhdGUzMDAgPSBDb2xvcigweEZGQ0JENUUxKQp2YWwgU2xhdGU1MDAgPSBDb2xvcigweEZGNjQ3NDhCKQo=
+package com.mehedi364.radiolink.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// WAFA brand palette: emerald #0B3D2E + gold #C9A227 (matches WAFA AI
+// Assistant, WAFA Time and WAFA InboxAI).
+val Emerald900 = Color(0xFF0B3D2E)
+val Emerald800 = Color(0xFF082E22)
+val Emerald700 = Color(0xFF14503D)
+val Gold400 = Color(0xFFD9BC55)
+val Gold500 = Color(0xFFC9A227)
+val Gold600 = Color(0xFF8A6D1B)
+val Red500 = Color(0xFFEF4444)
+val Slate100 = Color(0xFFF1F5F9)
+val Slate300 = Color(0xFFCBD5E1)
+val Slate500 = Color(0xFF64748B)
