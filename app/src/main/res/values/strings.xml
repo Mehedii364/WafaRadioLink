@@ -1,1 +1,120 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0iYXBwX25hbWUiPldBRkEgUmFkaW9MaW5rPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJtb2RlX29ubGluZSI+T25saW5lPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Im1vZGVfd2lmaV9sYW4iPldpLUZpIExBTjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtb2RlX3dpZmlfZGlyZWN0Ij5XaS1GaSBEaXJlY3Q8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibW9kZV9icmlkZ2UiPkJyaWRnZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtb2RlX2xhYmVsIj5Nb2RlPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJjaGFubmVsX3NlY3Rpb25fdGl0bGUiPkNoYW5uZWw8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iY2hhbm5lbF9udW1iZXIiPkNIICUxJDAyZDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJjaGFubmVsX2xvY2tlZF9iYWRnZSI+TE9DSzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJjaGFubmVsX2xvY2tlZF9tZXNzYWdlIj5UaGlzIGNoYW5uZWwgaXMgbG9ja2VkLiBMb25nLXByZXNzIHRvIHVubG9jay48L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9InNjYW5fY2hhbm5lbHMiPlNjYW4gY2hhbm5lbHM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2Nhbm5pbmciPlNjYW5uaW5n4oCmPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNjYW5fbm9fYWN0aXZpdHkiPk5vIGFjdGl2aXR5IGZvdW5kPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImF1dG9fc2Nhbl9sYWJlbCI+QXV0by1zY2FuIGNoYW5uZWxzPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJpbnRlcmNvbV9sYWJlbCI+Mi13YXkgaW50ZXJjb208L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iaW50ZXJjb21fYWN0aXZlIj5JbnRlcmNvbSBhY3RpdmUg4oCUIHRhbGtpbmcgYW5kIGxpc3RlbmluZzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJpbnRlcmNvbV9ub3RlIj5GdWxsLWR1cGxleDogdGhlIG1pYyBzdGF5cyBvcGVuLCBsaWtlIGEgcGhvbmUgY2FsbC4gV29ya3MgYmVzdCB3aXRoIGVjaG8gY2FuY2VsbGF0aW9uIG9uLjwvc3RyaW5nPgoKICAgIDxzdHJpbmcgbmFtZT0icHR0X2hvbGRfdG9fdGFsayI+SG9sZCB0byB0YWxrPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InB0dF90YWxraW5nIj5UYWxraW5n4oCmPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InB0dF9saXN0ZW5pbmciPkxpc3RlbmluZ+KApjwvc3RyaW5nPgoKICAgIDxzdHJpbmcgbmFtZT0idGFsa2luZ19pZGxlIj5JZGxlIOKAlCBsaXN0ZW5pbmc8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0idGFsa2luZ195b3UiPllvdSBhcmUgdGFsa2luZzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJ0YWxraW5nX2xpc3RlbmluZ190byI+TGlzdGVuaW5nIHRvICUxJHM8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9InBlZXJzX3RpdGxlIj5PdGhlciBtZW1iZXJzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InBlZXJzX2VtcHR5Ij5ObyBwZWVycyBuZWFyYnk8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9Im1lc2hfdGl0bGUiPk1lc2ggbmV0d29yazwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtZXNoX3JlbGF5X2xhYmVsIj5NdWx0aS1ob3AgcmVsYXk8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibWVzaF9sYXN0X2hlYXJkX2RpcmVjdCI+TGFzdCBoZWFyZDogZGlyZWN0PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Im1lc2hfbGFzdF9oZWFyZF9yZWxheSI+TGFzdCBoZWFyZDogcmVsYXkg4oCiICUxJGQgaG9wczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtZXNoX2JyaWRnZV9hY3RpdmUiPkF1dG8tYnJpZGdlOiBvbiAoTEFOIOKGlCBXaS1GaSBEaXJlY3QpPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Im1lc2hfYnJpZGdlX2luYWN0aXZlIj5BdXRvLWJyaWRnZTogb2ZmIOKAlCBzd2l0Y2ggdG8gQnJpZGdlIG1vZGUgdG8gbGluayBMQU4gYW5kIFdpLUZpIERpcmVjdDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJtZXNoX3BlZXJfZGlyZWN0Ij4lMSRzIOKAlCBEaXJlY3Q8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibWVzaF9wZWVyX3JlbGF5Ij4lMSRzIOKAlCBSZWxheSDigKIgJTIkZCBob3BzPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJuYXZfcHJpdmF0ZV9yb29tIj5Qcml2YXRlIHJvb208L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibmF2X2d1YXJkX2R1dHkiPkd1YXJkIGR1dHk8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibmF2X3NldHRpbmdzIj5TZXR0aW5nczwvc3RyaW5nPgoKICAgIDxzdHJpbmcgbmFtZT0icHJpdmF0ZV9yb29tX3RpdGxlIj5Qcml2YXRlIHJvb208L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icHJpdmF0ZV9yb29tX2NyZWF0ZSI+Q3JlYXRlIHJvb208L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icHJpdmF0ZV9yb29tX3lvdXJfY29kZSI+WW91ciByb29tIGNvZGU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icHJpdmF0ZV9yb29tX3NoYXJlIj5TaGFyZSBjb2RlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InByaXZhdGVfcm9vbV9qb2luIj5Kb2luIHJvb208L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icHJpdmF0ZV9yb29tX2pvaW5faGludCI+RW50ZXIgNC1kaWdpdCBjb2RlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InByaXZhdGVfcm9vbV9sZWF2ZSI+TGVhdmUgcm9vbTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJwcml2YXRlX3Jvb21faW5fcm9vbSI+WW91IGFyZSBpbiBhIHByaXZhdGUgcm9vbTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJwcml2YXRlX3Jvb21fY2hhbm5lbF9zeW5jZWQiPlJvb20gc3luY2VkIHRvIENIICUxJDAyZCDigJQgZXZlcnlvbmUgd2hvIGpvaW5zIHRoaXMgY29kZSBsYW5kcyBoZXJlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InByaXZhdGVfcm9vbV9lbmNyeXB0ZWRfbm90ZSI+Vm9pY2UgaW4gcHJpdmF0ZSByb29tcyB1c2VzIEFFUy0yNTYtR0NNIHdpdGggYSBQQktERjItSE1BQy1TSEEyNTYgZGVyaXZlZCBrZXkuIEFueW9uZSB3aXRoIHRoZSBjb2RlIGNhbiBqb2luLjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzaGFyZV90ZXh0Ij5XQUZBIFJhZGlvTGluayBwcml2YXRlIHJvb20gY29kZTogJTEkcyDigJQgam9pbiBtZSBvbiBXQUZBIFJhZGlvTGluayE8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2hhcmVfY2hvb3Nlcl90aXRsZSI+U2hhcmUgcm9vbSBjb2RlPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJndWFyZF90aXRsZSI+R3VhcmQgZHV0eTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9vZmZpY2VfbGFiZWwiPk9mZmljZSBuYW1lPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX3Bvc3RfbGFiZWwiPlBvc3QgbmFtZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9waW5fc2V0dXBfdGl0bGUiPlNldCBzdXBlcnZpc29yIFBJTjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9waW5faGludCI+NOKAkzYgZGlnaXQgUElOPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX3Bpbl9zZXQiPlNldCBQSU48L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZ3VhcmRfcGluX3dyb25nIj5Xcm9uZyBQSU48L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZ3VhcmRfcGluX2VudGVyIj5FbnRlciBzdXBlcnZpc29yIFBJTjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9zdGFydF9kdXR5Ij5TdGFydCBkdXR5PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX2VuZF9kdXR5Ij5FbmQgZHV0eTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9kdXR5X2FjdGl2ZSI+RHV0eSBhY3RpdmU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZ3VhcmRfZHV0eV9pbmFjdGl2ZSI+RHV0eSBub3QgYWN0aXZlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX3NvcyI+U09TPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX3Nvc19zZW50Ij5TT1Mgc2VudDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJndWFyZF9yaW5nIj5SaW5nIGFsZXJ0PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX3Jpbmdfc2VudCI+UmluZyBhbGVydCBzZW50PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9Imd1YXJkX2V4aXRfYmxvY2tlZCI+RHV0eSBpcyBhY3RpdmUuIEVudGVyIHRoZSBzdXBlcnZpc29yIFBJTiB0byBsZWF2ZS48L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX3RpdGxlIj5TZXR0aW5nczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19sYW5ndWFnZSI+TGFuZ3VhZ2U8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfbGFuZ3VhZ2VfYm4iPuCmrOCmvuCmguCmsuCmvjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19sYW5ndWFnZV9lbiI+RW5nbGlzaDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19jYWxsc2lnbiI+Q2FsbHNpZ248L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfY2FsbHNpZ25faGludCI+WW91ciBkaXNwbGF5IG5hbWU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfY2FsbHNpZ25fc2F2ZSI+U2F2ZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19taWNfZ2FpbiI+TWljcm9waG9uZSBnYWluPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX3NwZWFrZXJfbW9kZSI+U3BlYWtlciBtb2RlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX3NwZWFrZXJfb24iPlNwZWFrZXI8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfZWFycGllY2UiPkVhcnBpZWNlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX3ZvbHVtZV9wdHQiPlZvbHVtZSBrZXkgYXMgUFRUPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX3JvZ2VyX2JlZXAiPlJvZ2VyIGJlZXA8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfZWNob19jYW5jZWxsYXRpb24iPkVjaG8gY2FuY2VsbGF0aW9uPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX25vaXNlX3N1cHByZXNzaW9uIj5Ob2lzZSBzdXBwcmVzc2lvbjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19hdWRpb19lbmdpbmUiPkF1ZGlvIGVuZ2luZTogMTYga0h6PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX2Fib3V0X3RpdGxlIj5BYm91dDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXR0aW5nc19hYm91dF92ZXJzaW9uIj5WZXJzaW9uIDEuMy4wPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX2Fib3V0X2RldmVsb3BlciI+RGV2ZWxvcGVkIGJ5IE1laGVkaTM2NCAoTWQuIE1laGVkaSBIYXNhbik8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ic2V0dGluZ3NfYWJvdXRfbm9fYWRzIj5ObyBhZHMsIG5vIHRyYWNrZXJzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNldHRpbmdzX2Fib3V0X2xpbWl0YXRpb25zIj5MaW1pdGF0aW9uczogb25saW5lIHJvb21zIHVzZSBhIFdlYlJUQyBtZXNoIChiZXN0IGZvciBzbWFsbCBncm91cHMsIGFib3V0IDggcGVvcGxlKSBhbmQgbmVlZCBhIFNUVU4tZnJpZW5kbHkgbmV0d29yayDigJQgY2FsbHMgbWF5IGZhaWwgYmVoaW5kIHN0cmljdCBOQVQsIGFzIHRoZXJlIGlzIG5vIFRVUk4gc2VydmVyLiBPZmZsaW5lIHZvaWNlIHdvcmtzIG92ZXIgV2ktRmkgb25seTsgdGhlcmUgaXMgbm8gQmx1ZXRvb3RoIHZvaWNlLiBNdWx0aS1ob3AgcmVsYXkgZm9yd2FyZHMgZWFjaCBwYWNrZXQgb25jZSBwZXIgcGhvbmUsIHVwIHRvIDMgaG9wcy4gT3B1cyBlbmNvZGluZyBkZXBlbmRzIG9uIHRoZSBkZXZpY2UgY29kZWMsIG90aGVyd2lzZSByYXcgUENNIGlzIHVzZWQuIEludGVyY29tICgyLXdheSkga2VlcHMgdGhlIG1pYyBvcGVuIOKAlCBpdCB3b3JrcyBiZXN0IHdpdGggZWNobyBjYW5jZWxsYXRpb24gb24uPC9zdHJpbmc+CgogICAgPHN0cmluZyBuYW1lPSJwZXJtaXNzaW9uX3RpdGxlIj5QZXJtaXNzaW9ucyBuZWVkZWQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icGVybWlzc2lvbl9yYXRpb25hbGUiPldBRkEgUmFkaW9MaW5rIG5lZWRzIG1pY3JvcGhvbmUgYWNjZXNzIHRvIHRyYW5zbWl0IHZvaWNlLCBub3RpZmljYXRpb25zIHRvIHN0YXkgY29ubmVjdGVkIGluIHRoZSBiYWNrZ3JvdW5kLCBhbmQgbG9jYXRpb24gLyBuZWFyYnkgV2ktRmkgYWNjZXNzIHRvIGRpc2NvdmVyIFdpLUZpIERpcmVjdCBwZWVycy48L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icGVybWlzc2lvbl9ncmFudCI+R3JhbnQgcGVybWlzc2lvbnM8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9InNlcnZpY2VfY2hhbm5lbF9uYW1lIj5XQUZBIFJhZGlvTGluayBzZXJ2aWNlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNlcnZpY2Vfbm90aWZpY2F0aW9uX3RpdGxlIj5XQUZBIFJhZGlvTGluayBpcyBydW5uaW5nPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNlcnZpY2Vfbm90aWZpY2F0aW9uX3RleHQiPkNoYW5uZWwgJTEkZCDigKIgJTIkczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJzZXJ2aWNlX3N0b3AiPlN0b3A8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9ImNvbW1vbl9jYW5jZWwiPkNhbmNlbDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJjb21tb25fY29uZmlybSI+Q29uZmlybTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJjb21tb25fYmFjayI+QmFjazwvc3RyaW5nPgoKICAgIDxzdHJpbmcgbmFtZT0iaGFuZHNfZnJlZV9vbiI+SGFuZHMtZnJlZSBvbjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJoYW5kc19mcmVlX29mZiI+SGFuZHMtZnJlZSBvZmY8L3N0cmluZz4KCiAgICA8c3RyaW5nIG5hbWU9InNvc19hbGVydF9mcm9tIj5TT1MgZnJvbSAlMSRzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9InNvc19hbGVydF9kaXNtaXNzIj5EaXNtaXNzPC9zdHJpbmc+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WAFA RadioLink</string>
+
+    <string name="mode_online">Online</string>
+    <string name="mode_wifi_lan">Wi-Fi LAN</string>
+    <string name="mode_wifi_direct">Wi-Fi Direct</string>
+    <string name="mode_bridge">Bridge</string>
+    <string name="mode_label">Mode</string>
+
+    <string name="channel_section_title">Channel</string>
+    <string name="channel_number">CH %1$02d</string>
+    <string name="channel_locked_badge">LOCK</string>
+    <string name="channel_locked_message">This channel is locked. Long-press to unlock.</string>
+
+    <string name="scan_channels">Scan channels</string>
+    <string name="scanning">Scanning…</string>
+    <string name="scan_no_activity">No activity found</string>
+    <string name="auto_scan_label">Auto-scan channels</string>
+
+    <string name="intercom_label">2-way intercom</string>
+    <string name="intercom_active">Intercom active — talking and listening</string>
+    <string name="intercom_note">Full-duplex: the mic stays open, like a phone call. Works best with echo cancellation on.</string>
+
+    <string name="ptt_hold_to_talk">Hold to talk</string>
+    <string name="ptt_talking">Talking…</string>
+    <string name="ptt_listening">Listening…</string>
+
+    <string name="talking_idle">Idle — listening</string>
+    <string name="talking_you">You are talking</string>
+    <string name="talking_listening_to">Listening to %1$s</string>
+
+    <string name="peers_title">Other members</string>
+    <string name="peers_empty">No peers nearby</string>
+
+    <string name="mesh_title">Mesh network</string>
+    <string name="mesh_relay_label">Multi-hop relay</string>
+    <string name="mesh_last_heard_direct">Last heard: direct</string>
+    <string name="mesh_last_heard_relay">Last heard: relay • %1$d hops</string>
+    <string name="mesh_bridge_active">Auto-bridge: on (LAN ↔ Wi-Fi Direct)</string>
+    <string name="mesh_bridge_inactive">Auto-bridge: off — switch to Bridge mode to link LAN and Wi-Fi Direct</string>
+    <string name="mesh_peer_direct">%1$s — Direct</string>
+    <string name="mesh_peer_relay">%1$s — Relay • %2$d hops</string>
+
+    <string name="nav_private_room">Private room</string>
+    <string name="nav_guard_duty">Guard duty</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="private_room_title">Private room</string>
+    <string name="private_room_create">Create room</string>
+    <string name="private_room_your_code">Your room code</string>
+    <string name="private_room_share">Share code</string>
+    <string name="private_room_join">Join room</string>
+    <string name="private_room_join_hint">Enter 4-digit code</string>
+    <string name="private_room_leave">Leave room</string>
+    <string name="private_room_in_room">You are in a private room</string>
+    <string name="private_room_channel_synced">Room synced to CH %1$02d — everyone who joins this code lands here</string>
+    <string name="private_room_encrypted_note">Voice in private rooms uses AES-256-GCM with a PBKDF2-HMAC-SHA256 derived key. Anyone with the code can join.</string>
+    <string name="share_text">WAFA RadioLink private room code: %1$s — join me on WAFA RadioLink!</string>
+    <string name="share_chooser_title">Share room code</string>
+
+    <string name="guard_title">Guard duty</string>
+    <string name="guard_office_label">Office name</string>
+    <string name="guard_post_label">Post name</string>
+    <string name="guard_pin_setup_title">Set supervisor PIN</string>
+    <string name="guard_pin_hint">4–6 digit PIN</string>
+    <string name="guard_pin_set">Set PIN</string>
+    <string name="guard_pin_wrong">Wrong PIN</string>
+    <string name="guard_pin_enter">Enter supervisor PIN</string>
+    <string name="guard_start_duty">Start duty</string>
+    <string name="guard_end_duty">End duty</string>
+    <string name="guard_duty_active">Duty active</string>
+    <string name="guard_duty_inactive">Duty not active</string>
+    <string name="guard_sos">SOS</string>
+    <string name="guard_sos_sent">SOS sent</string>
+    <string name="guard_ring">Ring alert</string>
+    <string name="guard_ring_sent">Ring alert sent</string>
+    <string name="guard_exit_blocked">Duty is active. Enter the supervisor PIN to leave.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_bn">বাংলা</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_callsign">Callsign</string>
+    <string name="settings_callsign_hint">Your display name</string>
+    <string name="settings_callsign_save">Save</string>
+    <string name="settings_mic_gain">Microphone gain</string>
+    <string name="settings_speaker_mode">Speaker mode</string>
+    <string name="settings_speaker_on">Speaker</string>
+    <string name="settings_earpiece">Earpiece</string>
+    <string name="settings_volume_ptt">Volume key as PTT</string>
+    <string name="settings_roger_beep">Roger beep</string>
+    <string name="settings_echo_cancellation">Echo cancellation</string>
+    <string name="settings_noise_suppression">Noise suppression</string>
+    <string name="settings_audio_engine">Audio engine: 16 kHz</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_version">Version 1.3.0</string>
+    <string name="settings_about_developer">Developed by Mehedi364 (Md. Mehedi Hasan)</string>
+    <string name="settings_about_no_ads">No ads, no trackers</string>
+    <string name="settings_about_limitations">Limitations: online rooms use a WebRTC mesh (best for small groups, about 8 people) and need a STUN-friendly network — calls may fail behind strict NAT, as there is no TURN server. Offline voice works over Wi-Fi only; there is no Bluetooth voice. Multi-hop relay forwards each packet once per phone, up to 3 hops. Opus encoding depends on the device codec, otherwise raw PCM is used. Intercom (2-way) keeps the mic open — it works best with echo cancellation on.</string>
+
+    <string name="permission_title">Permissions needed</string>
+    <string name="permission_rationale">WAFA RadioLink needs microphone access to transmit voice, notifications to stay connected in the background, and location / nearby Wi-Fi access to discover Wi-Fi Direct peers.</string>
+    <string name="permission_grant">Grant permissions</string>
+
+    <string name="service_channel_name">WAFA RadioLink service</string>
+    <string name="service_notification_title">WAFA RadioLink is running</string>
+    <string name="service_notification_text">Channel %1$d • %2$s</string>
+    <string name="service_stop">Stop</string>
+
+    <string name="common_cancel">Cancel</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_back">Back</string>
+
+    <string name="hands_free_on">Hands-free on</string>
+    <string name="hands_free_off">Hands-free off</string>
+
+    <string name="sos_alert_from">SOS from %1$s</string>
+    <string name="sos_alert_dismiss">Dismiss</string>
+</resources>
