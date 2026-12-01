@@ -1,1 +1,56 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpbwoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBbGVydFRvbmVUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHRvbmVMZW5ndGhNYXRjaGVzQnVyc3RzQW5kR2Fwc0F0MTZrSHooKSB7CiAgICAgICAgLy8gMyBidXJzdHMgeCAxNTAgbXMgKyAyIGdhcHMgeCAxMDAgbXMgPSA2NTAgbXMgPSAxMDQwMCBzYW1wbGVzLgogICAgICAgIHZhbCBieXRlcyA9IEFsZXJ0VG9uZS50b25lQnl0ZXMoMTYwMDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwNDAwICogMiwgYnl0ZXMuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRvbmVMZW5ndGhTY2FsZXNXaXRoU2FtcGxlUmF0ZSgpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBBbGVydFRvbmUudG9uZUJ5dGVzKDgwMDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUyMDAgKiAyLCBieXRlcy5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gdG9uZUlzTm90U2lsZW50KCkgewogICAgICAgIHZhbCBieXRlcyA9IEFsZXJ0VG9uZS50b25lQnl0ZXMoMTYwMDApCiAgICAgICAgdmFyIG1heEFicyA9IDAKICAgICAgICB2YXIgaSA9IDAKICAgICAgICB3aGlsZSAoaSArIDEgPCBieXRlcy5zaXplKSB7CiAgICAgICAgICAgIHZhciBzYW1wbGUgPSAoYnl0ZXNbaV0udG9JbnQoKSBhbmQgMHhGRikgb3IgKGJ5dGVzW2kgKyAxXS50b0ludCgpIHNobCA4KQogICAgICAgICAgICBpZiAoc2FtcGxlID4gU2hvcnQuTUFYX1ZBTFVFKSBzYW1wbGUgLT0gNjU1MzYKICAgICAgICAgICAgdmFsIGFicyA9IGtvdGxpbi5tYXRoLmFicyhzYW1wbGUpCiAgICAgICAgICAgIGlmIChhYnMgPiBtYXhBYnMpIG1heEFicyA9IGFicwogICAgICAgICAgICBpICs9IDIKICAgICAgICB9CiAgICAgICAgLy8gMC44IGFtcGxpdHVkZSBzaW5lOiBwZWFrIHNob3VsZCBiZSBjbG9zZSB0byAwLjggKiAzMjc2Ny4KICAgICAgICBhc3NlcnRUcnVlKCJwZWFrICRtYXhBYnMgdG9vIHF1aWV0IiwgbWF4QWJzID4gMjAwMDApCiAgICAgICAgYXNzZXJ0VHJ1ZSgicGVhayAkbWF4QWJzIGNsaXBzIiwgbWF4QWJzIDw9IFNob3J0Lk1BWF9WQUxVRSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGdhcHNCZXR3ZWVuQnVyc3RzQXJlU2lsZW50KCkgewogICAgICAgIC8vIEJ1cnN0IDEgb2NjdXBpZXMgc2FtcGxlcyAwLi4yMzk5LCBnYXAgMjQwMC4uMzk5OSBtdXN0IGJlIHplcm8uCiAgICAgICAgdmFsIGJ5dGVzID0gQWxlcnRUb25lLnRvbmVCeXRlcygxNjAwMCkKICAgICAgICBmb3IgKHNhbXBsZSBpbiAyNDAwIHVudGlsIDQwMDApIHsKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAudG9CeXRlKCksIGJ5dGVzW3NhbXBsZSAqIDJdKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMC50b0J5dGUoKSwgYnl0ZXNbc2FtcGxlICogMiArIDFdKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRvbmVJc0RldGVybWluaXN0aWMoKSB7CiAgICAgICAgdmFsIGZpcnN0ID0gQWxlcnRUb25lLnRvbmVCeXRlcygxNjAwMCkKICAgICAgICB2YWwgc2Vjb25kID0gQWxlcnRUb25lLnRvbmVCeXRlcygxNjAwMCkKICAgICAgICBhc3NlcnRFcXVhbHMoZmlyc3Quc2l6ZSwgc2Vjb25kLnNpemUpCiAgICAgICAgZm9yIChpIGluIGZpcnN0LmluZGljZXMpIGFzc2VydEVxdWFscyhmaXJzdFtpXSwgc2Vjb25kW2ldKQogICAgfQp9Cg==
+package com.mehedi364.radiolink.audio
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AlertToneTest {
+
+    @Test
+    fun toneLengthMatchesBurstsAndGapsAt16kHz() {
+        // 3 bursts x 150 ms + 2 gaps x 100 ms = 650 ms = 10400 samples.
+        val bytes = AlertTone.toneBytes(16000)
+        assertEquals(10400 * 2, bytes.size)
+    }
+
+    @Test
+    fun toneLengthScalesWithSampleRate() {
+        val bytes = AlertTone.toneBytes(8000)
+        assertEquals(5200 * 2, bytes.size)
+    }
+
+    @Test
+    fun toneIsNotSilent() {
+        val bytes = AlertTone.toneBytes(16000)
+        var maxAbs = 0
+        var i = 0
+        while (i + 1 < bytes.size) {
+            var sample = (bytes[i].toInt() and 0xFF) or (bytes[i + 1].toInt() shl 8)
+            if (sample > Short.MAX_VALUE) sample -= 65536
+            val abs = kotlin.math.abs(sample)
+            if (abs > maxAbs) maxAbs = abs
+            i += 2
+        }
+        // 0.8 amplitude sine: peak should be close to 0.8 * 32767.
+        assertTrue("peak $maxAbs too quiet", maxAbs > 20000)
+        assertTrue("peak $maxAbs clips", maxAbs <= Short.MAX_VALUE)
+    }
+
+    @Test
+    fun gapsBetweenBurstsAreSilent() {
+        // Burst 1 occupies samples 0..2399, gap 2400..3999 must be zero.
+        val bytes = AlertTone.toneBytes(16000)
+        for (sample in 2400 until 4000) {
+            assertEquals(0.toByte(), bytes[sample * 2])
+            assertEquals(0.toByte(), bytes[sample * 2 + 1])
+        }
+    }
+
+    @Test
+    fun toneIsDeterministic() {
+        val first = AlertTone.toneBytes(16000)
+        val second = AlertTone.toneBytes(16000)
+        assertEquals(first.size, second.size)
+        for (i in first.indices) assertEquals(first[i], second[i])
+    }
+}
