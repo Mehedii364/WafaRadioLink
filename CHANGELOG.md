@@ -1,1 +1,77 @@
-IyBDSEFOR0VMT0cg4oCUIFdBRkEgUmFkaW9MaW5rIChjb20ubWVoZWRpMzY0LnJhZGlvbGluaykKCiMjIDEuMy4wIOKAlCDgp6ngp6Yg4Kao4Kat4KeH4Kau4KeN4Kas4KawIOCnqOCnpuCnqOCnrAoKV0FGQSDgprDgpr/gpqzgp43gprDgp43gpq/gpr7gpqjgp43gpqEg4oCUIOCmleCni+CmqOCniyDgpqvgpr/gpprgpr7gprAg4Kas4Kam4Kay4Ka+4Kav4Ka84Kao4Ka/LCDgprbgp4Hgpqfgp4Eg4Kao4Ka+4KauL+CmquCmsOCmv+CmmuCmr+CmvCDgpqzgpqbgprLgp4fgppvgp4fgpaQKCiMjIyDgpqzgpqbgprLgp4fgppvgp4cKLSAqKuCmqOCmpOCngeCmqCDgpqjgpr7gpq46IFdBRkEgUmFkaW9MaW5rKiog4oCUIOCmsuCmnuCnjeCmmuCmvuCmsCDgprLgp4fgpqzgp4fgprIsIEFib3V0IOCmuOCnjeCmleCnjeCmsOCmv+CmqCwg4Ka24KeH4Kav4Ka84Ka+4KawIOCmn+Cnh+CmleCnjeCmuOCmnywKICDgpqjgp4vgpp/gpr/gpqvgpr/gppXgp4fgprbgpqgg4KaTIOCmuOCmvuCmsOCnjeCmreCmv+CmuCDgpprgp43gpq/gpr7gpqjgp4fgprLgp4fgprAg4Kao4Ka+4Kau4KeHICJXQUZBIFJhZGlvTGluayLgpaQKLSAqKldBRkEg4Kal4Ka/4KauKiog4oCUIGVtZXJhbGQgYCMwQjNEMkVgICsgZ29sZCBgI0M5QTIyN2AgKOCmhuCml+Cnh+CmsCDgpqjgp4fgpq3gpr8v4Kaf4Ka/4KayIOCmpeCmv+CmruCnh+CmsAogIOCmrOCmpuCmsuCnhyk7IFdBRkEgQUkgQXNzaXN0YW50IC8gV0FGQSBUaW1lLeCmj+CmsCDgprjgppngp43gppfgp4cg4Kau4Ka/4Kay4Ka/4Kav4Ka84KeH4KWkCi0gKirgpqjgpqTgp4Hgpqgg4Kay4Kae4KeN4Kaa4Ka+4KawIOCmhuCmh+CmleCmqCoqIOKAlCBlbWVyYWxkIOCmrOCnjeCmr+CmvuCmleCml+CnjeCmsOCmvuCmieCmqOCnjeCmoeCnhyBnb2xkIOCmk+Cmr+CmvOCmvuCmleCmvy3gpp/gppXgpr8g4Kaa4Ka/4Ka54KeN4KaoOwogIGFkYXB0aXZlIGljb24gKyDgprjgpqwg4Kah4KeH4Kao4Ka44Ka/4Kaf4Ka/4KawIFBORyDgpobgpofgppXgpqjgpaQKLSAqKkFib3V0LeCmjyDgppXgp43gprDgp4fgpqHgpr/gpp8qKiDigJQgIkRldmVsb3BlZCBieSBNZWhlZGkzNjQgKE1kLiBNZWhlZGkgSGFzYW4pIuClpAotICoq4Ka44KaC4Ka44KeN4KaV4Kaw4KajOioqIDEuMy4wICh2ZXJzaW9uQ29kZSA0KeClpAoKIyMjIOCmj+CmleCmhyDgpobgppvgp4cKLSDgpqrgp43gpq/gpr7gppXgp4fgppwg4Kao4Ka+4KauIGBjb20ubWVoZWRpMzY0LnJhZGlvbGlua2AgKOCmhuCml+Cnh+CmsCDgpofgpqjgprjgp43gpp/gprLgp4fgprAg4KaT4Kaq4KawIOCmhuCmquCmoeCnh+CmnyDgprngpqzgp4cp4KWkCi0g4Ka44KasIOCmq+Cmv+CmmuCmvuCmsCwg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayLCDgpqrgp43gprDgpr7gpofgpq3gp4fgpp8g4Kaw4KeB4KauLCDgppfgpr7gprDgp43gpqEg4Kah4Ka/4KaJ4Kaf4Ka/LCDgpq7gp4fgprYg4Kaw4Ka/4Kay4KeHIOKAlCDgpoXgpqrgprDgpr/gpqzgprDgp43gpqTgpr/gpqTgpaQKCiMjIDEuMi4wIOKAlCDgp6jgp68g4Kao4Kat4KeH4Kau4KeN4Kas4KawIOCnqOCnpuCnqOCnrAoKR05HVEVDIFJhZGlvTGluayB2Mi40LjAg4Kaq4KeN4Kaw4KeL4Kau4KeL4KawIOCmuOCmvuCmpeCnhyDgpqvgpr/gpprgpr7gprAg4Ka44Kau4Kak4Ka+IOKAlCDgprbgp4Hgpqfgp4Eg4Ka44Kak4KeN4Kav4Kat4Ka+4Kas4KeHIOCmrOCmvuCmuOCnjeCmpOCmrOCmvuCmr+CmvOCmqOCmr+Cni+Cml+CnjeCmrwrgppzgpr/gpqjgpr/gprjgppfgp4HgprLgp4vgpocg4Kav4KeL4KaXIOCmleCmsOCmviDgprngpq/gprzgp4fgppvgp4fgpaQKCiMjIyDgpq/gp4vgppcg4Ka54Kav4Ka84KeH4Kab4KeHCi0gKirgpoXgpp/gp4sg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmuOCnjeCmleCnjeCmr+CmvuCmqCoqIOKAlCDgprngp4vgpq4g4Ka44KeN4KaV4KeN4Kaw4Ka/4Kao4KeHIOCmuOCngeCmh+Cmmjsg4Kaa4Ka+4Kay4KeBIOCmpeCmvuCmleCmsuCnhyDgpqrgp43gprDgpqTgpr8g4Kep4KemIOCmuOCnh+CmleCnh+CmqOCnjeCmoeCnhwogIENIIDAx4oCTMTYg4Kaq4KeB4Kao4Kaw4Ka+4Kav4Ka8IOCmuOCnjeCmleCnjeCmr+CmvuCmqCDgprngpq/gprwsIOCmqOCmpOCngeCmqCDgprjgppXgp43gprDgpr/gpq/gprwg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmmuCmv+CmueCnjeCmqOCmv+CmpCDgprngpq/gprzgpaQg4Ka44KeH4Kaf4Ka/4KaC4Ka44KeHCiAg4Ka44KaC4Kaw4KaV4KeN4Ka34Ka/4KakIOCmpeCmvuCmleCnh+ClpAotICoq4Kaq4KeN4Kaw4Ka+4KaH4Kat4KeH4KafIOCmsOCngeCmrjog4KaF4Kaf4KeLIOCmmuCnjeCmr+CmvuCmqOCnh+CmsiDgprjgpr/gppngp43gppUqKiDigJQg4KaP4KaV4KaHIOCnqi3gprjgpoLgppbgp43gpq/gpr7gprAg4KaV4KeL4Kah4KeHIOCmr+CmvuCmsOCmviDgpq/gp4vgppcg4Kam4KeH4Kav4Ka8CiAg4Ka44Kas4Ka+4KaHIOCmuOCnjeCmrOCmr+CmvOCmguCmleCnjeCmsOCmv+Cmr+CmvOCmreCmvuCmrOCnhyDgpo/gppXgpocg4Kaa4KeN4Kav4Ka+4Kao4KeH4Kay4KeHIOCmmuCmsuCnhyDgpq/gpr7gpq/gprwgKOCmleCni+CmoSDgpqXgp4fgppXgp4cg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmqOCmv+CmsOCnjeCmp+CmvuCmsOCmozoKICBgUm9vbU1hbmFnZXIucm9vbUNoYW5uZWwoKWApOyDgprDgp4Hgpq4g4Ka44KeN4KaV4KeN4Kaw4Ka/4Kao4KeHIOCmuOCmv+CmmeCnjeCmlSDgppXgprDgpr4g4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmpuCnh+CmluCmviDgpq/gpr7gpq/gprzgpaQKICDgprDgp4Hgpq4g4KaV4KeL4KahIOCmtuCnh+Cmr+CmvOCmvuCmsCAoV2hhdHNBcHAvTWVzc2VuZ2VyKSDgpobgppfgp4cg4Kal4KeH4KaV4KeH4KaHIOCmm+Cmv+CmsiDigJQg4KaP4KaW4KaoIOCmtuCnh+Cmr+CmvOCmvuCmsCDgpp/gp4fgppXgp43gprjgpp8KICBgUm9vbU1hbmFnZXIuc2hhcmVUZXh0KClgLeCmjyDgpo/gppUg4Kac4Ka+4Kav4Ka84KaX4Ka+4Kav4Ka8IOCmsOCmvuCmluCmviDgprngpq/gprzgp4fgppvgp4fgpaQKLSAqKuCmsOCmv+CmgiDgpoXgp43gpq/gpr7gprLgpr7gprDgp43gpp8gKOCml+CmvuCmsOCnjeCmoSDgpqHgpr/gpongpp/gpr8pKiog4oCUIOCnpy3gpp/gp43gpq/gpr7gpqogIuCmsOCmv+CmgiIg4Kas4Ka+4Kaf4KaoOiDgpoXgpqjgprLgpr7gpofgpqjgp4cgYHJpbmdgCiAg4Ka44Ka/4KaX4Kao4KeN4Kav4Ka+4KayLCDgpoXgpqvgprLgpr7gpofgpqjgp4cg4Kao4Kak4KeB4KaoIGBQYWNrZXQuVFlQRV9SSU5HYCAoMHgwNSkg4Kaq4KeN4Kav4Ka+4KaV4KeH4KafOyDgpqrgp43gprDgpr7gpqrgppXgp4fgprAg4Kar4KeL4Kao4KeHCiAg4Kac4KeL4Kaw4KeHIOCnqS3gpqzgpr7gprDgp43gprjgp43gpp8g4KaF4KeN4Kav4Ka+4Kay4Ka+4Kaw4KeN4KafIOCmn+Cni+CmqCDgpqzgpr7gppzgp4cgKGBBbGVydFRvbmVgKeClpCDgpoXgpqvgprLgpr7gpofgpqggU09TIOCmquCnjeCmr+CmvuCmleCnh+Cmn+CmkyDgpo/gppbgpqgKICBTT1Mg4KaV4Ka+4Kaw4KeN4KahIOCmpuCnh+CmluCmvuCmr+CmvCDgppMg4KaF4KeN4Kav4Ka+4Kay4Ka+4Kaw4KeN4KafIOCmn+Cni+CmqCDgpqzgpr7gppzgpr7gpq/gprwg4oCUIHYxLjEuMC3gpo8g4KaF4Kar4Kay4Ka+4KaH4KaoIFNPUyDgpqjgp4DgprDgpqzgp4cg4Ka24KeB4Kan4KeBCiAg4Kaq4Ka/4Kav4Ka84Ka+4KawIOCmueCmv+CmuOCnh+CmrOCnhyDgprDgp4fgppXgprDgp43gpqEg4Ka54Kak4KeL4KWkCi0gKirgp6gt4KaT4Kav4Ka84KeHIOCmh+CmqOCnjeCmn+CmvuCmsOCmleCmrioqIOKAlCDgpqvgp4HgprIt4Kah4KeB4Kaq4KeN4Kay4KeH4KaV4KeN4Ka4IOCmruCni+CmoSAoUFRULeCmj+CmsCDgpqrgpr7gprbgpr7gpqrgpr7gprbgpr8pOiDgpq7gpr7gpofgppUg4Ka44Kas4Ka44Kau4Kav4Ka8CiAg4KaW4KeL4Kay4Ka+IOCmpeCmvuCmleCnhywg4KaV4Kal4Ka+IOCmrOCmsuCmviDgppMg4Ka24KeL4Kao4Ka+IOCmj+CmleCmuOCmvuCmpeCnhyDgpprgprLgp4fgpaQg4Kau4KeL4KahLCDgpprgp43gpq/gpr7gpqjgp4fgprIg4Kas4Ka+IOCmsOCngeCmriDgpqzgpqbgprLgpr7gprLgp4fgppMKICDgpofgpqjgp43gpp/gpr7gprDgppXgpq4g4Kaa4Ka+4Kay4KeBIOCmpeCmvuCmleCnhzsgUFRUIOCmrOCmvuCmn+CmqCDgpofgpqjgp43gpp/gpr7gprDgppXgpq7gp4cg4Kao4Ka/4Ka34KeN4KaV4KeN4Kaw4Ka/4Kav4Ka84KWkIOCmuOCnh+Cmn+Cmv+CmguCmuOCnhyDgprjgpoLgprDgppXgp43gprfgpr/gpqQg4Kal4Ka+4KaV4KeH4KWkCi0gKirgpofgppXgp4sg4KaV4KeN4Kav4Ka+4Kao4KeN4Ka44KeH4Kay4KeH4Ka24KaoIOCmkyDgpqjgpq/gprzgp4fgppwg4Ka44Ka+4Kaq4KeN4Kaw4KeH4Ka24KaoIOCmn+Cml+CmsioqIOKAlCDgprjgp4fgpp/gpr/gpoLgprgg4Kal4KeH4KaV4KeHIOCmhuCmsuCmvuCmpuCmvuCmreCmvuCmrOCnhwogIOCmmuCmvuCmsuCngS/gpqzgpqjgp43gpqcg4KaV4Kaw4Ka+IOCmr+CmvuCmr+CmvDsg4Kah4Ka/4Kat4Ka+4KaH4Ka44KeHIOCmueCmvuCmsOCnjeCmoeCmk+Cmr+CmvOCnjeCmr+CmvuCmsCDgprjgpr7gpqrgp4vgprDgp43gpp8g4Kao4Ka+IOCmpeCmvuCmleCmsuCnhyDgpobgppfgp4fgprAg4Kau4Kak4KeL4KaHCiAg4Ka44KeN4Kas4Kav4Ka84KaC4KaV4KeN4Kaw4Ka/4Kav4Ka84Kat4Ka+4Kas4KeHIOCmrOCmvuCmpiDgpq/gpr7gpq/gprwgKOCmleCni+CmqOCniyDgpo/gprDgprAg4Kao4Kav4Ka8KeClpAotICoq4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmuOCmguCmluCnjeCmr+CmviDgpo/gppUg4Kac4Ka+4Kav4Ka84KaX4Ka+4Kav4Ka8Kiog4oCUIGBQVUJMSUNfQ0hBTk5FTF9DT1VOVCA9IDE2YAogIChgZGF0YS9Nb2RlbHMua3RgKTsg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmpOCmvuCmsuCmv+CmleCmviDgppMg4Kaw4KeB4KauIOCmuOCmv+CmmeCnjeCmlSDgpqbgp4Hgpp/gp4vgpocg4KaP4Kaf4Ka+4KaHIOCmrOCnjeCmr+CmrOCmueCmvuCmsCDgppXgprDgp4fgpaQKCiMjIyDgprjgp44g4Ka44KeA4Kau4Ka+ICjgpobgppfgp4fgprAg4Kau4Kak4KeL4KaHKQotIOCmrOCnjeCmsuCngeCmn+CngeCmpSDgpq7gp4fgprYg4Kat4Kav4Ka84KeH4Ka4IOCmqOCnh+CmhyDigJQgQkxFIOCmheCmoeCmv+CmkyDgpqrgpr7gpqDgpr7gpqjgp4vgprAg4Kac4Kao4KeN4KavIOCmr+CmpeCnh+Cmt+CnjeCmnyDgpqbgp43gprDgp4HgpqQg4Kao4Kav4Ka8OyDgpoXgpqvgprLgpr7gpofgpqgKICDgpq3gpq/gprzgp4fgprgg4Ka24KeB4Kan4KeBIFdpLUZpIERpcmVjdCAvIFVEUCAvIE5TRCAvIOCmueCmn+CmuOCnjeCmquCmn+ClpAotIOCmquCnjeCmsOCmvuCmh+CmreCnh+CmnyDgprDgp4Hgpq7gp4cgQUVTLTI1Ni1HQ00t4KaHIOCmpeCmvuCmleCnhzsgU0hBLTI1NiDgpo/gppXgpp/gpr8g4Ka54KeN4Kav4Ka+4Ka2LCDgpo/gpqjgppXgp43gprDgpr/gpqrgprbgpqgg4Kao4Kav4Ka8IOKAlAogIOCmquCnjeCmsOCni+CmruCni+CmsCAiU0hBLTI1NiDgpo/gpqjgppXgp43gprDgpr/gpqrgprbgpqgiIOCmpuCmvuCmrOCmv+Cmn+CmvyDgpq3gp4HgprIsIOCmpOCmvuCmhyDgpo/gppbgpr7gpqjgp4cg4Kas4KeN4Kav4Kas4Ka54Ka+4KawIOCmleCmsOCmviDgprngpq/gprzgpqjgpr/gpaQKLSDgpo/gpocg4Kaq4Kaw4Ka/4Kas4KeH4Ka24KeHIEFQSyDgppXgpq7gp43gpqrgpr7gpofgprIg4KaV4Kaw4Ka+IOCmueCmr+CmvOCmqOCmvyAoQW5kcm9pZCBTREsg4Kao4KeH4KaHKTsg4KaG4Ka44KayIOCmoeCmv+CmreCmvuCmh+CmuOCnhwogIOCmquCmsOCngOCmleCnjeCmt+CmviDgppXgprDgpr4g4Ka54Kav4Ka84Kao4Ka/OyDgprLgpr7gpofgpq0gRmlyZWJhc2Ug4Kaq4Kaw4KeA4KaV4KeN4Ka34Ka+IOCmleCmsOCmviDgprngpq/gprzgpqjgpr/gpaQKCiMjIyDgpqrgprDgp4DgppXgp43gprfgpr4KLSDgp6rgp63gpp/gpr8g4KaH4KaJ4Kao4Ka/4KafIOCmn+Cnh+CmuOCnjeCmnyDgpqrgpr7gprggKOCnqeCnqSDgpqrgp4HgprDgpqjgp4sgKyDgp6fgp6og4Kao4Kak4KeB4KaoOiBgUm9vbU1hbmFnZXJUZXN0YCDgp67gpp/gpr8sCiAgYEFsZXJ0VG9uZVRlc3RgIOCnq+Cmn+CmvywgYFBhY2tldFRlc3RgLeCmjyBUWVBFX1JJTkcg4Kaw4Ka+4KaJ4Kao4KeN4KahLeCmn+CnjeCmsOCmv+CmqiDgp6fgpp/gpr8p4KWkCiAga290bGluYyAyLjAuMjEgKyBKVW5pdCA0LjEzLjIg4Kam4Ka/4Kav4Ka84KeHIOCmj+CmhyBWTS3gpo8g4Kaa4Ka+4Kay4Ka+4Kao4KeLIOCmueCmr+CmvOCnh+Cmm+Cnh+ClpAoKIyMgMS4xLjAg4oCUIOCnqOCnriDgpqjgpq3gp4fgpq7gp43gpqzgprAg4Keo4Kem4Keo4KesCgotIOCmruCmvuCmsuCnjeCmn+Cmvy3gprngpqog4Kaw4Ka/4Kay4KeHICjgprjgprDgp43gpqzgp4vgpprgp43gppog4KepIOCmueCmqiwgVFRMICsg4Kah4Ka/4Kah4Ka+4KaqIOCmleCnjeCmr+CmvuCmtiArIOCmh+CmleCniyDgppfgpr7gprDgp43gpqEpLCDgpoXgpp/gp4st4Kas4KeN4Kaw4Ka/4KacCiAgKOCmrOCnjeCmsOCmv+CmnCDgpq7gp4vgpqHgp4cgTEFOIOKGlCBXaS1GaSBEaXJlY3Qg4Ka44KeN4Kas4Kav4Ka84KaC4KaV4KeN4Kaw4Ka/4Kav4Ka8KSwg4Kaa4KeN4Kav4Ka+4Kao4KeH4KayIOCmuOCnjeCmleCnjeCmsOCmv+CmqOCnhyDgprngpqog4Ka44KaC4KaW4KeN4Kav4Ka+IOCmkwogIOCmsOCmv+CmsuCnhyDgpprgpr7gprLgp4Ev4Kas4Kao4KeN4KanIOCmuOCngeCmh+Cmmiwg4Kaq4Ka/4Kav4Ka84Ka+4KawIOCmpOCmvuCmsuCmv+CmleCmvuCmr+CmvCDgprjgprDgpr7gprjgprDgpr8v4Kaw4Ka/4Kay4KeHIOCmmuCmv+CmueCnjeCmqDsg4Kaq4KeB4Kaw4Kao4KeLIHYxLjAuMAogIOCmq+Cni+CmqOCnh+CmsCDgprjgpr7gpqXgp4cg4Ka44Ka+4Kau4Kae4KeN4Kac4Ka44KeN4KavIOCmsOCmleCnjeCmt+CmviAo4Kay4Ka/4KaX4KeN4Kav4Ka+4Ka44Ka/IOCmquCnjeCmr+CmvuCmleCnh+CmnyDgprbgp4Hgpqfgp4Eg4Kas4KeN4Kaw4Ka/4KacIOCmueCmr+CmvCwg4Kaw4Ka/4Kay4KeHIOCmueCmr+CmvCDgpqjgpr4p4KWkCi0gKirgpqzgpr7gppcg4Ka44KaC4Ka24KeL4Kan4KaoOioqIHYxLjAuMC3gpo8g4KaF4Kar4Kay4Ka+4KaH4KaoIOCmreCmr+CmvOCnh+CmuCDgpo/gppXgp4fgpqzgpr7gprDgp4fgpocg4Kaa4Kay4KakIOCmqOCmviDigJQg4Kam4KeB4Kaf4Ka/IOCmleCmvuCmsOCmozoKICBgT2ZmbGluZVNlc3Npb24uc3RhcnQoKWAg4KaV4KaW4Kao4KeLIOCmn+CnjeCmsOCmvuCmqOCnjeCmuOCmquCni+CmsOCnjeCmnyBgc3RhcnQoKWAg4KaV4Kaw4KakIOCmqOCmviwg4KaG4KawCiAgYFVkcFZvaWNlVHJhbnNwb3J0LnN0YXJ0KClgLeCmjyBgYXBwbHl7fWAt4KaP4KawIOCmreCnh+CmpOCmsOCnhyBgcG9ydGAg4Ka44KaV4KeH4Kaf4KeH4KawIOCmqOCmv+CmnOCnh+CmsCAtMQogIOCmquCni+CmsOCnjeCmn+CmleCnhyDgpqzgp4vgpp3gpr7gpqQg4Kas4Kay4KeHIGJpbmQoKSDgprjgpqzgprjgpq7gpq/gprwg4Kas4KeN4Kav4Kaw4KeN4KalIOCmueCmpOCni+ClpCDgpqbgp4Hgpp/gpr/gpocg4Kag4Ka/4KaVIOCmleCmsOCmviDgprngpq/gprzgp4fgppvgp4fgpaQKCiMjIDEuMC4wIOKAlCDgp6jgp6og4Kao4Kat4KeH4Kau4KeN4Kas4KawIOCnqOCnpuCnqOCnrAoKLSDgpqrgp43gprDgpqXgpq4g4Ka44KaC4Ka44KeN4KaV4Kaw4KajOiDgpoXgpqjgprLgpr7gpofgpqggV2ViUlRDICsgRmlyZWJhc2UsIOCmheCmq+CmsuCmvuCmh+CmqCBVRFAgKyBXaS1GaSBEaXJlY3QgKwogIOCmrOCnjeCmsOCmv+CmnCwgQ0ggMDHigJMxNiwg4Kaq4KeN4Kaw4Ka+4KaH4Kat4KeH4KafIOCmsOCngeCmriAoQUVTLTI1Ni1HQ00pLCDgppfgpr7gprDgp43gpqEg4Kah4Ka/4KaJ4Kaf4Ka/IOCmruCni+CmoSwKICBQVFQgKyDgprngp43gpq/gpr7gpqjgp43gpqHgprgt4Kar4KeN4Kaw4Ka/4KWkCg==
+# CHANGELOG — WAFA RadioLink (com.mehedi364.radiolink)
+
+## 1.3.0 — ৩০ নভেম্বর ২০২৬
+
+WAFA রিব্র্যান্ড — কোনো ফিচার বদলায়নি, শুধু নাম/পরিচয় বদলেছে।
+
+### বদলেছে
+- **নতুন নাম: WAFA RadioLink** — লঞ্চার লেবেল, About স্ক্রিন, শেয়ার টেক্সট,
+  নোটিফিকেশন ও সার্ভিস চ্যানেলের নামে "WAFA RadioLink"।
+- **WAFA থিম** — emerald `#0B3D2E` + gold `#C9A227` (আগের নেভি/টিল থিমের
+  বদলে); WAFA AI Assistant / WAFA Time-এর সঙ্গে মিলিয়ে।
+- **নতুন লঞ্চার আইকন** — emerald ব্যাকগ্রাউন্ডে gold ওয়াকি-টকি চিহ্ন;
+  adaptive icon + সব ডেনসিটির PNG আইকন।
+- **About-এ ক্রেডিট** — "Developed by Mehedi364 (Md. Mehedi Hasan)"।
+- **সংস্করণ:** 1.3.0 (versionCode 4)।
+
+### একই আছে
+- প্যাকেজ নাম `com.mehedi364.radiolink` (আগের ইনস্টলের ওপর আপডেট হবে)।
+- সব ফিচার, চ্যানেল, প্রাইভেট রুম, গার্ড ডিউটি, মেশ রিলে — অপরিবর্তিত।
+
+## 1.2.0 — ২৯ নভেম্বর ২০২৬
+
+GNGTEC RadioLink v2.4.0 প্রোমোর সাথে ফিচার সমতা — শুধু সত্যভাবে বাস্তবায়নযোগ্য
+জিনিসগুলোই যোগ করা হয়েছে।
+
+### যোগ হয়েছে
+- **অটো চ্যানেল স্ক্যান** — হোম স্ক্রিনে সুইচ; চালু থাকলে প্রতি ৩০ সেকেন্ডে
+  CH 01–16 পুনরায় স্ক্যান হয়, নতুন সক্রিয় চ্যানেল চিহ্নিত হয়। সেটিংসে
+  সংরক্ষিত থাকে।
+- **প্রাইভেট রুম: অটো চ্যানেল সিঙ্ক** — একই ৪-সংখ্যার কোডে যারা যোগ দেয়
+  সবাই স্বয়ংক্রিয়ভাবে একই চ্যানেলে চলে যায় (কোড থেকে চ্যানেল নির্ধারণ:
+  `RoomManager.roomChannel()`); রুম স্ক্রিনে সিঙ্ক করা চ্যানেল দেখা যায়।
+  রুম কোড শেয়ার (WhatsApp/Messenger) আগে থেকেই ছিল — এখন শেয়ার টেক্সট
+  `RoomManager.shareText()`-এ এক জায়গায় রাখা হয়েছে।
+- **রিং অ্যালার্ট (গার্ড ডিউটি)** — ১-ট্যাপ "রিং" বাটন: অনলাইনে `ring`
+  সিগন্যাল, অফলাইনে নতুন `Packet.TYPE_RING` (0x05) প্যাকেট; প্রাপকের ফোনে
+  জোরে ৩-বার্স্ট অ্যালার্ট টোন বাজে (`AlertTone`)। অফলাইন SOS প্যাকেটও এখন
+  SOS কার্ড দেখায় ও অ্যালার্ট টোন বাজায় — v1.1.0-এ অফলাইন SOS নীরবে শুধু
+  পিয়ার হিসেবে রেকর্ড হতো।
+- **২-ওয়ে ইন্টারকম** — ফুল-ডুপ্লেক্স মোড (PTT-এর পাশাপাশি): মাইক সবসময়
+  খোলা থাকে, কথা বলা ও শোনা একসাথে চলে। মোড, চ্যানেল বা রুম বদলালেও
+  ইন্টারকম চালু থাকে; PTT বাটন ইন্টারকমে নিষ্ক্রিয়। সেটিংসে সংরক্ষিত থাকে।
+- **ইকো ক্যান্সেলেশন ও নয়েজ সাপ্রেশন টগল** — সেটিংস থেকে আলাদাভাবে
+  চালু/বন্ধ করা যায়; ডিভাইসে হার্ডওয়্যার সাপোর্ট না থাকলে আগের মতোই
+  স্বয়ংক্রিয়ভাবে বাদ যায় (কোনো এরর নয়)।
+- **চ্যানেল সংখ্যা এক জায়গায়** — `PUBLIC_CHANNEL_COUNT = 16`
+  (`data/Models.kt`); চ্যানেল তালিকা ও রুম সিঙ্ক দুটোই এটাই ব্যবহার করে।
+
+### সৎ সীমা (আগের মতোই)
+- ব্লুটুথ মেশ ভয়েস নেই — BLE অডিও পাঠানোর জন্য যথেষ্ট দ্রুত নয়; অফলাইন
+  ভয়েস শুধু Wi-Fi Direct / UDP / NSD / হটস্পট।
+- প্রাইভেট রুমে AES-256-GCM-ই থাকে; SHA-256 একটি হ্যাশ, এনক্রিপশন নয় —
+  প্রোমোর "SHA-256 এনক্রিপশন" দাবিটি ভুল, তাই এখানে ব্যবহার করা হয়নি।
+- এই পরিবেশে APK কম্পাইল করা হয়নি (Android SDK নেই); আসল ডিভাইসে
+  পরীক্ষা করা হয়নি; লাইভ Firebase পরীক্ষা করা হয়নি।
+
+### পরীক্ষা
+- ৪৭টি ইউনিট টেস্ট পাস (৩৩ পুরনো + ১৪ নতুন: `RoomManagerTest` ৮টি,
+  `AlertToneTest` ৫টি, `PacketTest`-এ TYPE_RING রাউন্ড-ট্রিপ ১টি)।
+  kotlinc 2.0.21 + JUnit 4.13.2 দিয়ে এই VM-এ চালানো হয়েছে।
+
+## 1.1.0 — ২৮ নভেম্বর ২০২৬
+
+- মাল্টি-হপ রিলে (সর্বোচ্চ ৩ হপ, TTL + ডিডাপ ক্যাশ + ইকো গার্ড), অটো-ব্রিজ
+  (ব্রিজ মোডে LAN ↔ Wi-Fi Direct স্বয়ংক্রিয়), চ্যানেল স্ক্রিনে হপ সংখ্যা ও
+  রিলে চালু/বন্ধ সুইচ, পিয়ার তালিকায় সরাসরি/রিলে চিহ্ন; পুরনো v1.0.0
+  ফোনের সাথে সামঞ্জস্য রক্ষা (লিগ্যাসি প্যাকেট শুধু ব্রিজ হয়, রিলে হয় না)।
+- **বাগ সংশোধন:** v1.0.0-এ অফলাইন ভয়েস একেবারেই চলত না — দুটি কারণ:
+  `OfflineSession.start()` কখনো ট্রান্সপোর্ট `start()` করত না, আর
+  `UdpVoiceTransport.start()`-এ `apply{}`-এর ভেতরে `port` সকেটের নিজের -1
+  পোর্টকে বোঝাত বলে bind() সবসময় ব্যর্থ হতো। দুটিই ঠিক করা হয়েছে।
+
+## 1.0.0 — ২৪ নভেম্বর ২০২৬
+
+- প্রথম সংস্করণ: অনলাইন WebRTC + Firebase, অফলাইন UDP + Wi-Fi Direct +
+  ব্রিজ, CH 01–16, প্রাইভেট রুম (AES-256-GCM), গার্ড ডিউটি মোড,
+  PTT + হ্যান্ডস-ফ্রি।
