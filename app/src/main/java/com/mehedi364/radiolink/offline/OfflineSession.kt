@@ -1,1 +1,445 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuYXVkaW8uQXVkaW9FbmdpbmUKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmF1ZGlvLk9wdXNDb2RlYwppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuZGF0YS5QZWVyCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhLlJhZGlvTW9kZQppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuZGF0YS5UYWxrU3RhdGUKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLm5ldC5DcnlwdG8KaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLm5ldC5QYWNrZXQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNhbmNlbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy51cGRhdGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5BdG9taWNMb25nCmltcG9ydCBqYXZheC5jcnlwdG8uU2VjcmV0S2V5CgovKioKICogT2ZmbGluZSB2b2ljZSBzZXNzaW9uOiBjYXB0dXJlIC0+IE9wdXMgKHdoZW4gYXZhaWxhYmxlKSAtPiBBRVMtMjU2LUdDTQogKiBlbmNyeXB0aW9uIChwcml2YXRlIHJvb21zIG9ubHkpIC0+IFVEUCBtdWx0aWNhc3QsIGFuZCB0aGUgcmV2ZXJzZSBvbgogKiByZWNlaXZlLiBXb3JrcyBvdmVyIHRoZSBXaS1GaSBMQU4gdHJhbnNwb3J0LCB0aGUgV2ktRmkgRGlyZWN0IHRyYW5zcG9ydCwKICogb3Ig4oCUIGluIGJyaWRnZSBtb2RlIOKAlCB0aGUgTEFOIHRyYW5zcG9ydCB3aXRoIFtNZXNoUmVsYXldIGJyaWRnaW5nIHRvCiAqIHRoZSBQMlAgZ3JvdXAgYW5kIG11bHRpLWhvcCByZWxheWluZyB0byBvdXQtb2YtcmFuZ2UgcGhvbmVzLgogKgogKiBUaGUgYWN0aXZlIHRyYW5zcG9ydCBpcyB0aGUgUDJQIHRyYW5zcG9ydCBvbmx5IGluIFtSYWRpb01vZGUuT0ZGTElORV9QMlBdOwogKiBldmVyeSBvdGhlciBvZmZsaW5lIG1vZGUgdXNlcyB0aGUgTEFOIHRyYW5zcG9ydC4gQ2hhbmdpbmcgW21vZGVdIHdoaWxlCiAqIHN0YXJ0ZWQgcmUtYXR0YWNoZXMgdGhlIHBhY2tldCBoYW5kbGVyIHRvIHRoZSBuZXcgYWN0aXZlIHRyYW5zcG9ydC4KICoKICogdjEuMS4wIGZpeDogW3N0YXJ0XSBub3cgc3RhcnRzIEJPVEggdHJhbnNwb3J0cy4gSW4gdjEuMC4wIHRoZSB0cmFuc3BvcnRzCiAqIHdlcmUgY29uc3RydWN0ZWQgYnV0IG5ldmVyIHN0YXJ0ZWQsIHNvIHRoZWlyIHNvY2tldHMgc3RheWVkIG51bGwgYW5kCiAqIG9mZmxpbmUgdm9pY2UgY291bGQgbmVpdGhlciBzZW5kIG5vciByZWNlaXZlLiBTdGFydGluZyBib3RoIGlzIHNhZmUg4oCUCiAqIHRoZSB0d28gc29ja2V0cyBzaGFyZSB0aGUgcG9ydCAoU09fUkVVU0VBRERSKSBhbmQgam9pbiB0aGUgc2FtZQogKiBtdWx0aWNhc3QgZ3JvdXAgb24gZXZlcnkgaW50ZXJmYWNlLCBleGFjdGx5IGFzIFtVZHBWb2ljZVRyYW5zcG9ydF0KICogZG9jdW1lbnRzOyB0aGUgc2Vzc2lvbiBsaXN0ZW5zIG9uIHRoZSBhY3RpdmUgdHJhbnNwb3J0IG9ubHksIGFuZCB0aGUKICogZHVwbGljYXRlIGRlbGl2ZXJpZXMgYmV0d2VlbiB0aGUgdHdvIHNvY2tldHMgYXJlIGZpbHRlcmVkIGJ5IHRoZQogKiAoc2VuZGVySWQsIHNlcSkgZGVkdXAgaW4gW2hhbmRsZVBhY2tldF0gYW5kIGluIFtNZXNoUmVsYXldLgogKgogKiBUaGUgc2Vzc2lvbiBhbHNvIGRlZHVwcyBpbmNvbWluZyBwYWNrZXRzIGl0c2VsZjogW01lc2hSZWxheV0gcmUtYnJvYWRjYXN0cwogKiBldmVyeSBwYWNrZXQgb25jZSBwZXIgbm9kZSwgc28gdGhlIHNlc3Npb24gd291bGQgb3RoZXJ3aXNlIHBsYXkgYQogKiByZWxheWVkIGNvcHkgb2YgYSBmcmFtZSBpdCBhbHJlYWR5IHBsYXllZCBkaXJlY3RseS4gRHVwbGljYXRlcyBhcmUKICogZHJvcHBlZCBiZWZvcmUgYW55IHBsYXliYWNrIG9yIHBlZXIgYm9va2tlZXBpbmcuCiAqCiAqIEV2ZXJ5IHBhY2tldCB0aGlzIHNlc3Npb24gZW1pdHMgY2FycmllcyBbUGFja2V0LkZMQUdfUkVMQVlBQkxFXSBhbmQKICogVFRMIFtQYWNrZXQuTUFYX1RUTF0sIHNvIHRoZSBtZXNoIGNhbiByZWxheSBpdCB1cCB0byAzIGhvcHMuCiAqLwpjbGFzcyBPZmZsaW5lU2Vzc2lvbigKICAgIHByaXZhdGUgdmFsIGF1ZGlvRW5naW5lOiBBdWRpb0VuZ2luZSwKICAgIHByaXZhdGUgdmFsIG9wdXNDb2RlYzogT3B1c0NvZGVjLAogICAgcHJpdmF0ZSB2YWwgbGFuVHJhbnNwb3J0OiBVZHBWb2ljZVRyYW5zcG9ydCwKICAgIHByaXZhdGUgdmFsIHAycFRyYW5zcG9ydDogVWRwVm9pY2VUcmFuc3BvcnQsCiAgICBwcml2YXRlIHZhbCBzZW5kZXJJZDogU3RyaW5nCikgewogICAgdmFyIG1vZGU6IFJhZGlvTW9kZSA9IFJhZGlvTW9kZS5PRkZMSU5FX0xBTgogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgIGlmIChzdGFydGVkKSBhdHRhY2hQYWNrZXRIYW5kbGVyKCkKICAgICAgICB9CgogICAgdmFyIGNoYW5uZWw6IEludCA9IERFRkFVTFRfQ0hBTk5FTAogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBmaWVsZCA9IHZhbHVlLmNvZXJjZUluKE1JTl9DSEFOTkVMLCBNQVhfQ0hBTk5FTCkKICAgICAgICB9CgogICAgLyoqIE51bGwgPSBwdWJsaWMgY2hhbm5lbCwgbm8gZW5jcnlwdGlvbi4gU2V0IGZvciBwcml2YXRlIHJvb21zLiAqLwogICAgdmFyIHJvb21LZXk6IFNlY3JldEtleT8gPSBudWxsCgogICAgLyoqIFdoZXRoZXIgdGhlIHJvZ2VyIGJlZXAgcGxheXMgbG9jYWxseSBvbiBQVFQgcmVsZWFzZS4gU2V0IGJ5IEFwcFN0YXRlCiAgICAgKiAgZnJvbSB0aGUgdXNlcidzIHNldHRpbmdzIHRvZ2dsZS4gKi8KICAgIEBWb2xhdGlsZQogICAgdmFyIHJvZ2VyQmVlcEVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlCgogICAgcHJpdmF0ZSB2YWwgX3RhbGtTdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3c8VGFsa1N0YXRlPihUYWxrU3RhdGUuSWRsZSkKICAgIHZhbCB0YWxrU3RhdGU6IFN0YXRlRmxvdzxUYWxrU3RhdGU+ID0gX3RhbGtTdGF0ZS5hc1N0YXRlRmxvdygpCgogICAgcHJpdmF0ZSB2YWwgX2hlYXJkQ2hhbm5lbHMgPSBNdXRhYmxlU3RhdGVGbG93PFNldDxJbnQ+PihlbXB0eVNldCgpKQogICAgdmFsIGhlYXJkQ2hhbm5lbHM6IFN0YXRlRmxvdzxTZXQ8SW50Pj4gPSBfaGVhcmRDaGFubmVscy5hc1N0YXRlRmxvdygpCgogICAgcHJpdmF0ZSB2YWwgX3BlZXJzID0gTXV0YWJsZVN0YXRlRmxvdzxMaXN0PFBlZXI+PihlbXB0eUxpc3QoKSkKICAgIHZhbCBwZWVyczogU3RhdGVGbG93PExpc3Q8UGVlcj4+ID0gX3BlZXJzLmFzU3RhdGVGbG93KCkKCiAgICAvKioKICAgICAqIEhvcCBjb3VudCBvZiB0aGUgbW9zdCByZWNlbnRseSBoZWFyZCBhdWRpbyBwYWNrZXQgb24gdGhlIGN1cnJlbnQKICAgICAqIGNoYW5uZWw6IDAgPSBoZWFyZCBkaXJlY3RseSwgMS4uMyA9IGhlYXJkIHZpYSB0aGF0IG1hbnkgcmVsYXlzLgogICAgICogVGhlIFVJIHNob3dzIHRoaXMgYXMgIkRpcmVjdCIgb3IgIlJlbGF5OiBOIGhvcHMiLgogICAgICovCiAgICBwcml2YXRlIHZhbCBfbGFzdEF1ZGlvSG9wcyA9IE11dGFibGVTdGF0ZUZsb3coMCkKICAgIHZhbCBsYXN0QXVkaW9Ib3BzOiBTdGF0ZUZsb3c8SW50PiA9IF9sYXN0QXVkaW9Ib3BzLmFzU3RhdGVGbG93KCkKCiAgICAvKiogSGV4IGZvcm0gb2Ygb3VyIG93biBzZW5kZXJJZCwgYXMgaXQgYXBwZWFycyBpbiBwYXJzZWQgcGFja2V0cy4gKi8KICAgIHByaXZhdGUgdmFsIG93blNlbmRlckhleDogU3RyaW5nID0gUGFja2V0LnNlbmRlcklkSGV4KHNlbmRlcklkKQoKICAgIC8qKgogICAgICogSW52b2tlZCAoc2VuZGVyIGlkIGhleCkgd2hlbiBhbiBTT1Mgb3IgcmluZyBwYWNrZXQgYXJyaXZlcyBmcm9tIGEKICAgICAqIHBlZXIgb24gdGhlIGN1cnJlbnQgY2hhbm5lbC4gU2V0IGJ5IEFwcFN0YXRlOyBudWxsIG1lYW5zIHRoZQogICAgICogcGFja2V0IGlzIG9ubHkgcmVjb3JkZWQgYXMgYSBwZWVyLCB3aXRoIG5vIGFsZXJ0LiB2MS4xLjAgaGFkIG5vCiAgICAgKiBvZmZsaW5lIFNPUyBjYWxsYmFjayBhdCBhbGwg4oCUIG9mZmxpbmUgU09TIHBhY2tldHMgd2VyZSBzaWxlbnRseQogICAgICogcmVjb3JkZWQgYXMgcHJlc2VuY2UuCiAgICAgKi8KICAgIHZhciBvblNvc1JlY2VpdmVkOiAoKHNlbmRlcklkSGV4OiBTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKICAgIHZhciBvblJpbmdSZWNlaXZlZDogKChzZW5kZXJJZEhleDogU3RyaW5nKSAtPiBVbml0KT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgc2VxID0gQXRvbWljTG9uZygwTCkKCiAgICAvKiogKHNlbmRlcklkLCBzZXEpIC0+IGZpcnN0LXNlZW4gd2FsbCB0aW1lOyBkZWR1cHMgcmVsYXllZCBjb3BpZXMuICovCiAgICBwcml2YXRlIHZhbCBzZWVuUGFja2V0cyA9IExpbmtlZEhhc2hNYXA8UGFpcjxTdHJpbmcsIExvbmc+LCBMb25nPigpCiAgICBwcml2YXRlIHZhbCBzZWVuTG9jayA9IEFueSgpCgogICAgQFZvbGF0aWxlCiAgICBwcml2YXRlIHZhciBzdGFydGVkID0gZmFsc2UKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIHRhbGtpbmcgPSBmYWxzZQoKICAgIHByaXZhdGUgdmFyIHNjb3BlOiBDb3JvdXRpbmVTY29wZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzaWxlbmNlSm9iOiBKb2I/ID0gbnVsbAoKICAgIGZ1biBzdGFydCgpIHsKICAgICAgICBpZiAoc3RhcnRlZCkgcmV0dXJuCiAgICAgICAgc3RhcnRlZCA9IHRydWUKICAgICAgICAvLyB2MS4xLjA6IHRoZSB0cmFuc3BvcnRzIG11c3QgYmUgc3RhcnRlZCwgb3Igbm8gb2ZmbGluZSB2b2ljZQogICAgICAgIC8vIGZsb3dzIGF0IGFsbCAodjEuMC4wIG5ldmVyIHN0YXJ0ZWQgdGhlbSkuIEJvdGggYXJlIHN0YXJ0ZWQgZXZlbgogICAgICAgIC8vIGluIHNpbmdsZS1zZWdtZW50IG1vZGVzOiB0aGUgcmVsYXkgbmVlZHMgYm90aCBzb2NrZXRzIHRvIGJyaWRnZQogICAgICAgIC8vIGFuZCB0byByZS1icm9hZGNhc3QsIGFuZCBzdGFydGluZyBhbiBpZGxlIHNvY2tldCBpcyBoYXJtbGVzcy4KICAgICAgICBpZiAoIWxhblRyYW5zcG9ydC5zdGFydCgpKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkxBTiBVRFAgdHJhbnNwb3J0IGZhaWxlZCB0byBzdGFydDsgb2ZmbGluZSB2b2ljZSBkZWdyYWRlZCIpCiAgICAgICAgfQogICAgICAgIGlmICghcDJwVHJhbnNwb3J0LnN0YXJ0KCkpIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiUDJQIFVEUCB0cmFuc3BvcnQgZmFpbGVkIHRvIHN0YXJ0OyBvZmZsaW5lIHZvaWNlIGRlZ3JhZGVkIikKICAgICAgICB9CiAgICAgICAgc2NvcGUgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5JTykKICAgICAgICBfaGVhcmRDaGFubmVscy52YWx1ZSA9IGVtcHR5U2V0KCkKICAgICAgICBfcGVlcnMudmFsdWUgPSBlbXB0eUxpc3QoKQogICAgICAgIF9sYXN0QXVkaW9Ib3BzLnZhbHVlID0gMAogICAgICAgIF90YWxrU3RhdGUudmFsdWUgPSBUYWxrU3RhdGUuSWRsZQogICAgICAgIGF0dGFjaFBhY2tldEhhbmRsZXIoKQogICAgICAgIGF1ZGlvRW5naW5lLnN0YXJ0UGxheWJhY2soKQogICAgICAgIHNjb3BlPy5sYXVuY2ggewogICAgICAgICAgICB3aGlsZSAoaXNBY3RpdmUpIHsKICAgICAgICAgICAgICAgIHNlbmRQcmVzZW5jZSgpCiAgICAgICAgICAgICAgICBwcnVuZVN0YWxlUGVlcnMoKQogICAgICAgICAgICAgICAgZGVsYXkoUFJFU0VOQ0VfSU5URVJWQUxfTVMpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0b3AoKSB7CiAgICAgICAgaWYgKCFzdGFydGVkKSByZXR1cm4KICAgICAgICBzdGFydGVkID0gZmFsc2UKICAgICAgICB0YWxraW5nID0gZmFsc2UKICAgICAgICBzaWxlbmNlSm9iPy5jYW5jZWwoKQogICAgICAgIHNpbGVuY2VKb2IgPSBudWxsCiAgICAgICAgc2NvcGU/LmNhbmNlbCgpCiAgICAgICAgc2NvcGUgPSBudWxsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXVkaW9FbmdpbmUuc3RvcENhcHR1cmUoKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBhdWRpb0VuZ2luZS5zdG9wUGxheWJhY2soKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICBsYW5UcmFuc3BvcnQub25QYWNrZXQgPSBudWxsCiAgICAgICAgcDJwVHJhbnNwb3J0Lm9uUGFja2V0ID0gbnVsbAogICAgICAgIGxhblRyYW5zcG9ydC5zdG9wKCkKICAgICAgICBwMnBUcmFuc3BvcnQuc3RvcCgpCiAgICAgICAgc3luY2hyb25pemVkKHNlZW5Mb2NrKSB7IHNlZW5QYWNrZXRzLmNsZWFyKCkgfQogICAgICAgIF90YWxrU3RhdGUudmFsdWUgPSBUYWxrU3RhdGUuSWRsZQogICAgfQoKICAgIGZ1biBzdGFydFRhbGtpbmcoKSB7CiAgICAgICAgaWYgKCFzdGFydGVkIHx8IHRhbGtpbmcpIHJldHVybgogICAgICAgIHRhbGtpbmcgPSB0cnVlCiAgICAgICAgX3RhbGtTdGF0ZS52YWx1ZSA9IFRhbGtTdGF0ZS5UYWxraW5nCiAgICAgICAgdmFsIGNhcHR1cmVTdGFydGVkID0gdHJ5IHsKICAgICAgICAgICAgYXVkaW9FbmdpbmUuc3RhcnRDYXB0dXJlIHsgcGNtIC0+IG9uQ2FwdHVyZUZyYW1lKHBjbSkgfQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICBmYWxzZQogICAgICAgIH0KICAgICAgICBpZiAoIWNhcHR1cmVTdGFydGVkKSB7CiAgICAgICAgICAgIHRhbGtpbmcgPSBmYWxzZQogICAgICAgICAgICBfdGFsa1N0YXRlLnZhbHVlID0gVGFsa1N0YXRlLklkbGUKICAgICAgICB9CiAgICB9CgogICAgLyoqIFN0b3BzIGNhcHR1cmUgYW5kIHBsYXlzIHRoZSByb2dlciBiZWVwIGxvY2FsbHkgdmlhIFtBdWRpb0VuZ2luZV0uICovCiAgICBmdW4gc3RvcFRhbGtpbmcoKSB7CiAgICAgICAgaWYgKCF0YWxraW5nKSByZXR1cm4KICAgICAgICB0YWxraW5nID0gZmFsc2UKICAgICAgICB0cnkgewogICAgICAgICAgICBhdWRpb0VuZ2luZS5zdG9wQ2FwdHVyZSgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIGlmIChyb2dlckJlZXBFbmFibGVkKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBhdWRpb0VuZ2luZS5wbGF5Um9nZXJCZWVwKCkKICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgX3RhbGtTdGF0ZS52YWx1ZSA9IFRhbGtTdGF0ZS5JZGxlCiAgICB9CgogICAgLyoqIFNlbmRzIGEgVFlQRV9TT1MgcGFja2V0IDMgdGltZXMsIHVuZW5jcnlwdGVkLCBvbiB0aGUgY3VycmVudCBjaGFubmVsLiAqLwogICAgZnVuIHNlbmRTb3MoKSB7CiAgICAgICAgaWYgKCFzdGFydGVkKSByZXR1cm4KICAgICAgICB2YWwgY3VycmVudFNjb3BlID0gc2NvcGUgPzogcmV0dXJuCiAgICAgICAgY3VycmVudFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJlcGVhdChTT1NfUkVQRUFUX0NPVU5UKSB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICAgICAgICAgIFBhY2tldC5UWVBFX1NPUywgY2hhbm5lbCwgc2VuZGVySWQsCiAgICAgICAgICAgICAgICAgICAgc2VxLmdldEFuZEluY3JlbWVudCgpLCBQYWNrZXQuRkxBR19SRUxBWUFCTEUsIEJ5dGVBcnJheSgwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYWN0aXZlVHJhbnNwb3J0KCkuc2VuZChwYWNrZXQpCiAgICAgICAgICAgICAgICBpZiAoaW5kZXggPCBTT1NfUkVQRUFUX0NPVU5UIC0gMSkgZGVsYXkoU09TX1JFUEVBVF9ERUxBWV9NUykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNlbmRzIGEgVFlQRV9SSU5HIHBhY2tldCAzIHRpbWVzLCB1bmVuY3J5cHRlZCwgb24gdGhlIGN1cnJlbnQKICAgICAqIGNoYW5uZWwg4oCUIHRoZSAxLXRhcCByaW5nIGFsZXJ0IChndWFyZCBkdXR5KS4gUmVjZWl2ZXJzIHBsYXkgYSBsb3VkCiAgICAgKiBhbGVydCB0b25lLiBTYW1lIHJlcGVhdC9kZWxheSBhcyBTT1Mgc28gaXQgc3Vydml2ZXMgb25lIGRyb3BwZWQKICAgICAqIFVEUCBwYWNrZXQuCiAgICAgKi8KICAgIGZ1biBzZW5kUmluZygpIHsKICAgICAgICBpZiAoIXN0YXJ0ZWQpIHJldHVybgogICAgICAgIHZhbCBjdXJyZW50U2NvcGUgPSBzY29wZSA/OiByZXR1cm4KICAgICAgICBjdXJyZW50U2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwZWF0KFNPU19SRVBFQVRfQ09VTlQpIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgICAgICAgICAgUGFja2V0LlRZUEVfUklORywgY2hhbm5lbCwgc2VuZGVySWQsCiAgICAgICAgICAgICAgICAgICAgc2VxLmdldEFuZEluY3JlbWVudCgpLCBQYWNrZXQuRkxBR19SRUxBWUFCTEUsIEJ5dGVBcnJheSgwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYWN0aXZlVHJhbnNwb3J0KCkuc2VuZChwYWNrZXQpCiAgICAgICAgICAgICAgICBpZiAoaW5kZXggPCBTT1NfUkVQRUFUX0NPVU5UIC0gMSkgZGVsYXkoU09TX1JFUEVBVF9ERUxBWV9NUykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhY3RpdmVUcmFuc3BvcnQoKTogVWRwVm9pY2VUcmFuc3BvcnQgPQogICAgICAgIGlmIChtb2RlID09IFJhZGlvTW9kZS5PRkZMSU5FX1AyUCkgcDJwVHJhbnNwb3J0IGVsc2UgbGFuVHJhbnNwb3J0CgogICAgcHJpdmF0ZSBmdW4gYXR0YWNoUGFja2V0SGFuZGxlcigpIHsKICAgICAgICBsYW5UcmFuc3BvcnQub25QYWNrZXQgPSBudWxsCiAgICAgICAgcDJwVHJhbnNwb3J0Lm9uUGFja2V0ID0gbnVsbAogICAgICAgIGFjdGl2ZVRyYW5zcG9ydCgpLm9uUGFja2V0ID0gOjpoYW5kbGVQYWNrZXQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvbkNhcHR1cmVGcmFtZShwY206IEJ5dGVBcnJheSkgewogICAgICAgIGlmICghdGFsa2luZyB8fCAhc3RhcnRlZCkgcmV0dXJuCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFyIHBheWxvYWQgPSBwY20KICAgICAgICAgICAgdmFyIGZsYWdzID0gTk9fRkxBR1MKICAgICAgICAgICAgaWYgKG9wdXNDb2RlYy5hdmFpbGFibGUpIHsKICAgICAgICAgICAgICAgIHZhbCBlbmNvZGVkID0gb3B1c0NvZGVjLmVuY29kZShwY20pCiAgICAgICAgICAgICAgICBpZiAoZW5jb2RlZCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgcGF5bG9hZCA9IGVuY29kZWQKICAgICAgICAgICAgICAgICAgICBmbGFncyA9IGZsYWdzIG9yIFBhY2tldC5GTEFHX09QVVMKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwga2V5ID0gcm9vbUtleQogICAgICAgICAgICBpZiAoa2V5ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHBheWxvYWQgPSBDcnlwdG8uZW5jcnlwdChrZXksIHBheWxvYWQpCiAgICAgICAgICAgICAgICBmbGFncyA9IGZsYWdzIG9yIFBhY2tldC5GTEFHX0VOQ1JZUFRFRAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZsYWdzID0gZmxhZ3Mgb3IgUGFja2V0LkZMQUdfUkVMQVlBQkxFCiAgICAgICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgY2hhbm5lbCwgc2VuZGVySWQsCiAgICAgICAgICAgICAgICBzZXEuZ2V0QW5kSW5jcmVtZW50KCksIGZsYWdzLCBwYXlsb2FkCiAgICAgICAgICAgICkKICAgICAgICAgICAgYWN0aXZlVHJhbnNwb3J0KCkuc2VuZChwYWNrZXQpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIC8vIERyb3AgdGhpcyBmcmFtZTsgbmV2ZXIgY3Jhc2ggdGhlIGNhcHR1cmUgdGhyZWFkLgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBoYW5kbGVQYWNrZXQocGFja2V0OiBQYWNrZXQuUGFyc2VkLCBfZnJvbTogSW5ldEFkZHJlc3MpIHsKICAgICAgICBpZiAoIXN0YXJ0ZWQpIHJldHVybgogICAgICAgIGlmIChwYWNrZXQuc2VuZGVySWQgPT0gb3duU2VuZGVySGV4KSByZXR1cm4KICAgICAgICBpZiAoIW1hcmtTZWVuKHBhY2tldCkpIHJldHVybgogICAgICAgIC8vIENoYW5uZWwgMCBpcyByb29tL2Jyb2FkY2FzdCBjb250cm9sIGFuZCBpcyBhY2NlcHRlZCBvbiBhbnkgY2hhbm5lbC4KICAgICAgICAvLyBBdWRpbyBhbmQgcHJlc2VuY2Ugb24gb3RoZXIgY2hhbm5lbHMgYXJlIG5vdGVkIGZvciBjaGFubmVsCiAgICAgICAgLy8gc2Nhbm5pbmcgYnV0IG5ldmVyIHBsYXllZCBhbmQgbmV2ZXIgbGlzdGVkIGFzIHBlZXJzIGhlcmUuCiAgICAgICAgaWYgKHBhY2tldC5jaGFubmVsICE9IENPTlRST0xfQ0hBTk5FTCAmJiBwYWNrZXQuY2hhbm5lbCAhPSBjaGFubmVsKSB7CiAgICAgICAgICAgIGlmIChwYWNrZXQuY2hhbm5lbCBpbiBNSU5fQ0hBTk5FTC4uTUFYX0NIQU5ORUwpIHsKICAgICAgICAgICAgICAgIF9oZWFyZENoYW5uZWxzLnVwZGF0ZSB7IGl0ICsgcGFja2V0LmNoYW5uZWwgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB3aGVuIChwYWNrZXQudHlwZSkgewogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTyAtPiBoYW5kbGVBdWRpbyhwYWNrZXQpCiAgICAgICAgICAgIFBhY2tldC5UWVBFX1NPUyAtPiB7CiAgICAgICAgICAgICAgICByZWNvcmRQZWVyKHBhY2tldC5zZW5kZXJJZCwgUGFja2V0LmhvcHNPZihwYWNrZXQpKQogICAgICAgICAgICAgICAgaWYgKHBhY2tldC5jaGFubmVsIGluIE1JTl9DSEFOTkVMLi5NQVhfQ0hBTk5FTCkgewogICAgICAgICAgICAgICAgICAgIF9oZWFyZENoYW5uZWxzLnVwZGF0ZSB7IGl0ICsgcGFja2V0LmNoYW5uZWwgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgb25Tb3NSZWNlaXZlZD8uaW52b2tlKHBhY2tldC5zZW5kZXJJZCkKICAgICAgICAgICAgfQogICAgICAgICAgICBQYWNrZXQuVFlQRV9SSU5HIC0+IHsKICAgICAgICAgICAgICAgIHJlY29yZFBlZXIocGFja2V0LnNlbmRlcklkLCBQYWNrZXQuaG9wc09mKHBhY2tldCkpCiAgICAgICAgICAgICAgICBpZiAocGFja2V0LmNoYW5uZWwgaW4gTUlOX0NIQU5ORUwuLk1BWF9DSEFOTkVMKSB7CiAgICAgICAgICAgICAgICAgICAgX2hlYXJkQ2hhbm5lbHMudXBkYXRlIHsgaXQgKyBwYWNrZXQuY2hhbm5lbCB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBvblJpbmdSZWNlaXZlZD8uaW52b2tlKHBhY2tldC5zZW5kZXJJZCkKICAgICAgICAgICAgfQogICAgICAgICAgICBQYWNrZXQuVFlQRV9QUkVTRU5DRSwgUGFja2V0LlRZUEVfQ09OVFJPTCAtPiB7CiAgICAgICAgICAgICAgICByZWNvcmRQZWVyKHBhY2tldC5zZW5kZXJJZCwgUGFja2V0LmhvcHNPZihwYWNrZXQpKQogICAgICAgICAgICAgICAgaWYgKHBhY2tldC5jaGFubmVsIGluIE1JTl9DSEFOTkVMLi5NQVhfQ0hBTk5FTCkgewogICAgICAgICAgICAgICAgICAgIF9oZWFyZENoYW5uZWxzLnVwZGF0ZSB7IGl0ICsgcGFja2V0LmNoYW5uZWwgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIC8vIFVua25vd24gcGFja2V0IHR5cGU6IGlnbm9yZS4KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFJlY29yZHMgKHNlbmRlcklkLCBzZXEpIGFuZCByZXR1cm5zIGZhbHNlIHdoZW4gdGhpcyBleGFjdCBwYWNrZXQKICAgICAqIHdhcyBhbHJlYWR5IGhhbmRsZWQg4oCUIHRoZSBtZXNoIHJlbGF5IHJlLWJyb2FkY2FzdHMgZXZlcnkgcGFja2V0CiAgICAgKiBvbmNlIHBlciBub2RlLCBzbyB3aXRob3V0IHRoaXMgdGhlIHNlc3Npb24gd291bGQgcGxheSBhIHJlbGF5ZWQKICAgICAqIGNvcHkgb2YgYSBmcmFtZSBpdCBhbHJlYWR5IHBsYXllZCBkaXJlY3RseS4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gbWFya1NlZW4ocGFja2V0OiBQYWNrZXQuUGFyc2VkKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGtleSA9IHBhY2tldC5zZW5kZXJJZCB0byBwYWNrZXQuc2VxCiAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgc3luY2hyb25pemVkKHNlZW5Mb2NrKSB7CiAgICAgICAgICAgIHZhbCBpdGVyYXRvciA9IHNlZW5QYWNrZXRzLmVudHJpZXMuaXRlcmF0b3IoKQogICAgICAgICAgICB3aGlsZSAoaXRlcmF0b3IuaGFzTmV4dCgpKSB7CiAgICAgICAgICAgICAgICBpZiAobm93IC0gaXRlcmF0b3IubmV4dCgpLnZhbHVlID4gU0VFTl9XSU5ET1dfTVMpIGl0ZXJhdG9yLnJlbW92ZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNlZW5QYWNrZXRzLmNvbnRhaW5zS2V5KGtleSkpIHJldHVybiBmYWxzZQogICAgICAgICAgICBzZWVuUGFja2V0c1trZXldID0gbm93CiAgICAgICAgICAgIHdoaWxlIChzZWVuUGFja2V0cy5zaXplID4gTUFYX1NFRU5fRU5UUklFUykgewogICAgICAgICAgICAgICAgdmFsIGVsZGVzdCA9IHNlZW5QYWNrZXRzLmVudHJpZXMuaXRlcmF0b3IoKQogICAgICAgICAgICAgICAgaWYgKGVsZGVzdC5oYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgICAgICBlbGRlc3QubmV4dCgpCiAgICAgICAgICAgICAgICAgICAgZWxkZXN0LnJlbW92ZSgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFuZGxlQXVkaW8ocGFja2V0OiBQYWNrZXQuUGFyc2VkKSB7CiAgICAgICAgdmFyIHBheWxvYWQgPSBwYWNrZXQucGF5bG9hZAogICAgICAgIGlmIChwYWNrZXQuZmxhZ3MgYW5kIFBhY2tldC5GTEFHX0VOQ1JZUFRFRCAhPSAwKSB7CiAgICAgICAgICAgIHZhbCBrZXkgPSByb29tS2V5ID86IHJldHVybgogICAgICAgICAgICBwYXlsb2FkID0gQ3J5cHRvLmRlY3J5cHQoa2V5LCBwYXlsb2FkKSA/OiByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIHBjbTogQnl0ZUFycmF5ID0gaWYgKHBhY2tldC5mbGFncyBhbmQgUGFja2V0LkZMQUdfT1BVUyAhPSAwKSB7CiAgICAgICAgICAgIG9wdXNDb2RlYy5kZWNvZGUocGF5bG9hZCkgPzogcmV0dXJuCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGF5bG9hZAogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBhdWRpb0VuZ2luZS5wbGF5UGNtKHBjbSkKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBob3BzID0gUGFja2V0LmhvcHNPZihwYWNrZXQpCiAgICAgICAgX2xhc3RBdWRpb0hvcHMudmFsdWUgPSBob3BzCiAgICAgICAgcmVjb3JkUGVlcihwYWNrZXQuc2VuZGVySWQsIGhvcHMpCiAgICAgICAgaWYgKHBhY2tldC5jaGFubmVsIGluIE1JTl9DSEFOTkVMLi5NQVhfQ0hBTk5FTCkgewogICAgICAgICAgICBfaGVhcmRDaGFubmVscy51cGRhdGUgeyBpdCArIHBhY2tldC5jaGFubmVsIH0KICAgICAgICB9CiAgICAgICAgb25BdWRpb1JlY2VpdmVkKHBhY2tldC5zZW5kZXJJZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvbkF1ZGlvUmVjZWl2ZWQoc2VuZGVySWRIZXg6IFN0cmluZykgewogICAgICAgIGlmICh0YWxraW5nKSByZXR1cm4KICAgICAgICBfdGFsa1N0YXRlLnZhbHVlID0gVGFsa1N0YXRlLkxpc3RlbmluZyhzZW5kZXJJZEhleCkKICAgICAgICBzaWxlbmNlSm9iPy5jYW5jZWwoKQogICAgICAgIHNpbGVuY2VKb2IgPSBzY29wZT8ubGF1bmNoIHsKICAgICAgICAgICAgZGVsYXkoTElTVEVOSU5HX1NJTEVOQ0VfTVMpCiAgICAgICAgICAgIGlmIChfdGFsa1N0YXRlLnZhbHVlIGlzIFRhbGtTdGF0ZS5MaXN0ZW5pbmcpIHsKICAgICAgICAgICAgICAgIF90YWxrU3RhdGUudmFsdWUgPSBUYWxrU3RhdGUuSWRsZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlbmRQcmVzZW5jZSgpIHsKICAgICAgICBpZiAoIXN0YXJ0ZWQpIHJldHVybgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIC8vIFByZXNlbmNlIGNhcnJpZXMgYW4gZW1wdHkgcGF5bG9hZDogdGhlIHNlbmRlciBpZGVudGl0eSBhbmQKICAgICAgICAgICAgLy8gY2hhbm5lbCBhcmUgYWxyZWFkeSBpbiB0aGUgKHVuZW5jcnlwdGVkKSBwYWNrZXQgaGVhZGVyLgogICAgICAgICAgICAvLyBSZWxheWFibGUsIHNvIGZhciBwZWVycyBsZWFybiBhYm91dCB1cyB0aHJvdWdoIHRoZSBtZXNoLgogICAgICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICAgICAgUGFja2V0LlRZUEVfUFJFU0VOQ0UsIGNoYW5uZWwsIHNlbmRlcklkLAogICAgICAgICAgICAgICAgc2VxLmdldEFuZEluY3JlbWVudCgpLCBQYWNrZXQuRkxBR19SRUxBWUFCTEUsIEJ5dGVBcnJheSgwKQogICAgICAgICAgICApCiAgICAgICAgICAgIGFjdGl2ZVRyYW5zcG9ydCgpLnNlbmQocGFja2V0KQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAvLyBQcmVzZW5jZSBpcyBiZXN0LWVmZm9ydC4KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVjb3JkUGVlcihpZDogU3RyaW5nLCBob3BzOiBJbnQgPSAwKSB7CiAgICAgICAgLy8gT2ZmbGluZSBwYWNrZXRzIGNhcnJ5IG5vIGRpc3BsYXkgbmFtZSwgc28gdGhlIHBlZXIgaWQgZG91YmxlcyBhcwogICAgICAgIC8vIHRoZSBuYW1lOyB0aGUgVUkgbGF5ZXIgbWF5IHJlc29sdmUgZnJpZW5kbGllciBuYW1lcy4KICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBfcGVlcnMudXBkYXRlIHsgY3VycmVudCAtPgogICAgICAgICAgICBjdXJyZW50LmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0gKwogICAgICAgICAgICAgICAgUGVlcihpZCA9IGlkLCBuYW1lID0gaWQsIGxhc3RTZWVuQXQgPSBub3csIGhvcHMgPSBob3BzKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcnVuZVN0YWxlUGVlcnMoKSB7CiAgICAgICAgdmFsIGN1dG9mZiA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gUEVFUl9TVEFMRV9NUwogICAgICAgIF9wZWVycy51cGRhdGUgeyBjdXJyZW50IC0+IGN1cnJlbnQuZmlsdGVyIHsgaXQubGFzdFNlZW5BdCA+PSBjdXRvZmYgfSB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFHID0gIk9mZmxpbmVTZXNzaW9uIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1JTl9DSEFOTkVMID0gMQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9DSEFOTkVMID0gMTYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0NIQU5ORUwgPSAxCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQ09OVFJPTF9DSEFOTkVMID0gMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE5PX0ZMQUdTID0gMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFBSRVNFTkNFX0lOVEVSVkFMX01TID0gNV8wMDBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTElTVEVOSU5HX1NJTEVOQ0VfTVMgPSA1MDBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUEVFUl9TVEFMRV9NUyA9IDE1XzAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBTT1NfUkVQRUFUX0NPVU5UID0gMwogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNPU19SRVBFQVRfREVMQVlfTVMgPSAxMDBMCgogICAgICAgIC8qKgogICAgICAgICAqIERlZHVwIHdpbmRvdyBmb3IgaW5jb21pbmcgcGFja2V0cyAoc2FtZSB2YWx1ZXMgYXMgW01lc2hSZWxheV0pOgogICAgICAgICAqIGEgcmVsYXllZCBjb3B5IGFycml2ZXMgd2l0aGluIG1pbGxpc2Vjb25kcyBvZiB0aGUgb3JpZ2luYWwsIHNvCiAgICAgICAgICogMiBzZWNvbmRzIGlzIGFtcGxlOyB0aGUgY2FwIGJvdW5kcyBtZW1vcnkgdW5kZXIgaGVhdnkgdHJhZmZpYy4KICAgICAgICAgKi8KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBTRUVOX1dJTkRPV19NUyA9IDJfMDAwTAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9TRUVOX0VOVFJJRVMgPSAxMDI0CiAgICB9Cn0K
+package com.mehedi364.radiolink.offline
+
+import android.util.Log
+import com.mehedi364.radiolink.audio.AudioEngine
+import com.mehedi364.radiolink.audio.OpusCodec
+import com.mehedi364.radiolink.data.Peer
+import com.mehedi364.radiolink.data.RadioMode
+import com.mehedi364.radiolink.data.TalkState
+import com.mehedi364.radiolink.net.Crypto
+import com.mehedi364.radiolink.net.Packet
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import java.net.InetAddress
+import java.util.concurrent.atomic.AtomicLong
+import javax.crypto.SecretKey
+
+/**
+ * Offline voice session: capture -> Opus (when available) -> AES-256-GCM
+ * encryption (private rooms only) -> UDP multicast, and the reverse on
+ * receive. Works over the Wi-Fi LAN transport, the Wi-Fi Direct transport,
+ * or — in bridge mode — the LAN transport with [MeshRelay] bridging to
+ * the P2P group and multi-hop relaying to out-of-range phones.
+ *
+ * The active transport is the P2P transport only in [RadioMode.OFFLINE_P2P];
+ * every other offline mode uses the LAN transport. Changing [mode] while
+ * started re-attaches the packet handler to the new active transport.
+ *
+ * v1.1.0 fix: [start] now starts BOTH transports. In v1.0.0 the transports
+ * were constructed but never started, so their sockets stayed null and
+ * offline voice could neither send nor receive. Starting both is safe —
+ * the two sockets share the port (SO_REUSEADDR) and join the same
+ * multicast group on every interface, exactly as [UdpVoiceTransport]
+ * documents; the session listens on the active transport only, and the
+ * duplicate deliveries between the two sockets are filtered by the
+ * (senderId, seq) dedup in [handlePacket] and in [MeshRelay].
+ *
+ * The session also dedups incoming packets itself: [MeshRelay] re-broadcasts
+ * every packet once per node, so the session would otherwise play a
+ * relayed copy of a frame it already played directly. Duplicates are
+ * dropped before any playback or peer bookkeeping.
+ *
+ * Every packet this session emits carries [Packet.FLAG_RELAYABLE] and
+ * TTL [Packet.MAX_TTL], so the mesh can relay it up to 3 hops.
+ */
+class OfflineSession(
+    private val audioEngine: AudioEngine,
+    private val opusCodec: OpusCodec,
+    private val lanTransport: UdpVoiceTransport,
+    private val p2pTransport: UdpVoiceTransport,
+    private val senderId: String
+) {
+    var mode: RadioMode = RadioMode.OFFLINE_LAN
+        set(value) {
+            field = value
+            if (started) attachPacketHandler()
+        }
+
+    var channel: Int = DEFAULT_CHANNEL
+        set(value) {
+            field = value.coerceIn(MIN_CHANNEL, MAX_CHANNEL)
+        }
+
+    /** Null = public channel, no encryption. Set for private rooms. */
+    var roomKey: SecretKey? = null
+
+    /** Whether the roger beep plays locally on PTT release. Set by AppState
+     *  from the user's settings toggle. */
+    @Volatile
+    var rogerBeepEnabled: Boolean = true
+
+    private val _talkState = MutableStateFlow<TalkState>(TalkState.Idle)
+    val talkState: StateFlow<TalkState> = _talkState.asStateFlow()
+
+    private val _heardChannels = MutableStateFlow<Set<Int>>(emptySet())
+    val heardChannels: StateFlow<Set<Int>> = _heardChannels.asStateFlow()
+
+    private val _peers = MutableStateFlow<List<Peer>>(emptyList())
+    val peers: StateFlow<List<Peer>> = _peers.asStateFlow()
+
+    /**
+     * Hop count of the most recently heard audio packet on the current
+     * channel: 0 = heard directly, 1..3 = heard via that many relays.
+     * The UI shows this as "Direct" or "Relay: N hops".
+     */
+    private val _lastAudioHops = MutableStateFlow(0)
+    val lastAudioHops: StateFlow<Int> = _lastAudioHops.asStateFlow()
+
+    /** Hex form of our own senderId, as it appears in parsed packets. */
+    private val ownSenderHex: String = Packet.senderIdHex(senderId)
+
+    /**
+     * Invoked (sender id hex) when an SOS or ring packet arrives from a
+     * peer on the current channel. Set by AppState; null means the
+     * packet is only recorded as a peer, with no alert. v1.1.0 had no
+     * offline SOS callback at all — offline SOS packets were silently
+     * recorded as presence.
+     */
+    var onSosReceived: ((senderIdHex: String) -> Unit)? = null
+    var onRingReceived: ((senderIdHex: String) -> Unit)? = null
+
+    private val seq = AtomicLong(0L)
+
+    /** (senderId, seq) -> first-seen wall time; dedups relayed copies. */
+    private val seenPackets = LinkedHashMap<Pair<String, Long>, Long>()
+    private val seenLock = Any()
+
+    @Volatile
+    private var started = false
+
+    @Volatile
+    private var talking = false
+
+    private var scope: CoroutineScope? = null
+    private var silenceJob: Job? = null
+
+    fun start() {
+        if (started) return
+        started = true
+        // v1.1.0: the transports must be started, or no offline voice
+        // flows at all (v1.0.0 never started them). Both are started even
+        // in single-segment modes: the relay needs both sockets to bridge
+        // and to re-broadcast, and starting an idle socket is harmless.
+        if (!lanTransport.start()) {
+            Log.w(TAG, "LAN UDP transport failed to start; offline voice degraded")
+        }
+        if (!p2pTransport.start()) {
+            Log.w(TAG, "P2P UDP transport failed to start; offline voice degraded")
+        }
+        scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+        _heardChannels.value = emptySet()
+        _peers.value = emptyList()
+        _lastAudioHops.value = 0
+        _talkState.value = TalkState.Idle
+        attachPacketHandler()
+        audioEngine.startPlayback()
+        scope?.launch {
+            while (isActive) {
+                sendPresence()
+                pruneStalePeers()
+                delay(PRESENCE_INTERVAL_MS)
+            }
+        }
+    }
+
+    fun stop() {
+        if (!started) return
+        started = false
+        talking = false
+        silenceJob?.cancel()
+        silenceJob = null
+        scope?.cancel()
+        scope = null
+        try {
+            audioEngine.stopCapture()
+        } catch (_: Exception) {
+        }
+        try {
+            audioEngine.stopPlayback()
+        } catch (_: Exception) {
+        }
+        lanTransport.onPacket = null
+        p2pTransport.onPacket = null
+        lanTransport.stop()
+        p2pTransport.stop()
+        synchronized(seenLock) { seenPackets.clear() }
+        _talkState.value = TalkState.Idle
+    }
+
+    fun startTalking() {
+        if (!started || talking) return
+        talking = true
+        _talkState.value = TalkState.Talking
+        val captureStarted = try {
+            audioEngine.startCapture { pcm -> onCaptureFrame(pcm) }
+        } catch (_: Exception) {
+            false
+        }
+        if (!captureStarted) {
+            talking = false
+            _talkState.value = TalkState.Idle
+        }
+    }
+
+    /** Stops capture and plays the roger beep locally via [AudioEngine]. */
+    fun stopTalking() {
+        if (!talking) return
+        talking = false
+        try {
+            audioEngine.stopCapture()
+        } catch (_: Exception) {
+        }
+        if (rogerBeepEnabled) {
+            try {
+                audioEngine.playRogerBeep()
+            } catch (_: Exception) {
+            }
+        }
+        _talkState.value = TalkState.Idle
+    }
+
+    /** Sends a TYPE_SOS packet 3 times, unencrypted, on the current channel. */
+    fun sendSos() {
+        if (!started) return
+        val currentScope = scope ?: return
+        currentScope.launch {
+            repeat(SOS_REPEAT_COUNT) { index ->
+                val packet = Packet.build(
+                    Packet.TYPE_SOS, channel, senderId,
+                    seq.getAndIncrement(), Packet.FLAG_RELAYABLE, ByteArray(0)
+                )
+                activeTransport().send(packet)
+                if (index < SOS_REPEAT_COUNT - 1) delay(SOS_REPEAT_DELAY_MS)
+            }
+        }
+    }
+
+    /**
+     * Sends a TYPE_RING packet 3 times, unencrypted, on the current
+     * channel — the 1-tap ring alert (guard duty). Receivers play a loud
+     * alert tone. Same repeat/delay as SOS so it survives one dropped
+     * UDP packet.
+     */
+    fun sendRing() {
+        if (!started) return
+        val currentScope = scope ?: return
+        currentScope.launch {
+            repeat(SOS_REPEAT_COUNT) { index ->
+                val packet = Packet.build(
+                    Packet.TYPE_RING, channel, senderId,
+                    seq.getAndIncrement(), Packet.FLAG_RELAYABLE, ByteArray(0)
+                )
+                activeTransport().send(packet)
+                if (index < SOS_REPEAT_COUNT - 1) delay(SOS_REPEAT_DELAY_MS)
+            }
+        }
+    }
+
+    private fun activeTransport(): UdpVoiceTransport =
+        if (mode == RadioMode.OFFLINE_P2P) p2pTransport else lanTransport
+
+    private fun attachPacketHandler() {
+        lanTransport.onPacket = null
+        p2pTransport.onPacket = null
+        activeTransport().onPacket = ::handlePacket
+    }
+
+    private fun onCaptureFrame(pcm: ByteArray) {
+        if (!talking || !started) return
+        try {
+            var payload = pcm
+            var flags = NO_FLAGS
+            if (opusCodec.available) {
+                val encoded = opusCodec.encode(pcm)
+                if (encoded != null) {
+                    payload = encoded
+                    flags = flags or Packet.FLAG_OPUS
+                }
+            }
+            val key = roomKey
+            if (key != null) {
+                payload = Crypto.encrypt(key, payload)
+                flags = flags or Packet.FLAG_ENCRYPTED
+            }
+            flags = flags or Packet.FLAG_RELAYABLE
+            val packet = Packet.build(
+                Packet.TYPE_AUDIO, channel, senderId,
+                seq.getAndIncrement(), flags, payload
+            )
+            activeTransport().send(packet)
+        } catch (_: Exception) {
+            // Drop this frame; never crash the capture thread.
+        }
+    }
+
+    private fun handlePacket(packet: Packet.Parsed, _from: InetAddress) {
+        if (!started) return
+        if (packet.senderId == ownSenderHex) return
+        if (!markSeen(packet)) return
+        // Channel 0 is room/broadcast control and is accepted on any channel.
+        // Audio and presence on other channels are noted for channel
+        // scanning but never played and never listed as peers here.
+        if (packet.channel != CONTROL_CHANNEL && packet.channel != channel) {
+            if (packet.channel in MIN_CHANNEL..MAX_CHANNEL) {
+                _heardChannels.update { it + packet.channel }
+            }
+            return
+        }
+        when (packet.type) {
+            Packet.TYPE_AUDIO -> handleAudio(packet)
+            Packet.TYPE_SOS -> {
+                recordPeer(packet.senderId, Packet.hopsOf(packet))
+                if (packet.channel in MIN_CHANNEL..MAX_CHANNEL) {
+                    _heardChannels.update { it + packet.channel }
+                }
+                onSosReceived?.invoke(packet.senderId)
+            }
+            Packet.TYPE_RING -> {
+                recordPeer(packet.senderId, Packet.hopsOf(packet))
+                if (packet.channel in MIN_CHANNEL..MAX_CHANNEL) {
+                    _heardChannels.update { it + packet.channel }
+                }
+                onRingReceived?.invoke(packet.senderId)
+            }
+            Packet.TYPE_PRESENCE, Packet.TYPE_CONTROL -> {
+                recordPeer(packet.senderId, Packet.hopsOf(packet))
+                if (packet.channel in MIN_CHANNEL..MAX_CHANNEL) {
+                    _heardChannels.update { it + packet.channel }
+                }
+            }
+
+            else -> {
+                // Unknown packet type: ignore.
+            }
+        }
+    }
+
+    /**
+     * Records (senderId, seq) and returns false when this exact packet
+     * was already handled — the mesh relay re-broadcasts every packet
+     * once per node, so without this the session would play a relayed
+     * copy of a frame it already played directly.
+     */
+    private fun markSeen(packet: Packet.Parsed): Boolean {
+        val key = packet.senderId to packet.seq
+        val now = System.currentTimeMillis()
+        synchronized(seenLock) {
+            val iterator = seenPackets.entries.iterator()
+            while (iterator.hasNext()) {
+                if (now - iterator.next().value > SEEN_WINDOW_MS) iterator.remove()
+            }
+            if (seenPackets.containsKey(key)) return false
+            seenPackets[key] = now
+            while (seenPackets.size > MAX_SEEN_ENTRIES) {
+                val eldest = seenPackets.entries.iterator()
+                if (eldest.hasNext()) {
+                    eldest.next()
+                    eldest.remove()
+                } else {
+                    break
+                }
+            }
+            return true
+        }
+    }
+
+    private fun handleAudio(packet: Packet.Parsed) {
+        var payload = packet.payload
+        if (packet.flags and Packet.FLAG_ENCRYPTED != 0) {
+            val key = roomKey ?: return
+            payload = Crypto.decrypt(key, payload) ?: return
+        }
+        val pcm: ByteArray = if (packet.flags and Packet.FLAG_OPUS != 0) {
+            opusCodec.decode(payload) ?: return
+        } else {
+            payload
+        }
+        try {
+            audioEngine.playPcm(pcm)
+        } catch (_: Exception) {
+            return
+        }
+        val hops = Packet.hopsOf(packet)
+        _lastAudioHops.value = hops
+        recordPeer(packet.senderId, hops)
+        if (packet.channel in MIN_CHANNEL..MAX_CHANNEL) {
+            _heardChannels.update { it + packet.channel }
+        }
+        onAudioReceived(packet.senderId)
+    }
+
+    private fun onAudioReceived(senderIdHex: String) {
+        if (talking) return
+        _talkState.value = TalkState.Listening(senderIdHex)
+        silenceJob?.cancel()
+        silenceJob = scope?.launch {
+            delay(LISTENING_SILENCE_MS)
+            if (_talkState.value is TalkState.Listening) {
+                _talkState.value = TalkState.Idle
+            }
+        }
+    }
+
+    private fun sendPresence() {
+        if (!started) return
+        try {
+            // Presence carries an empty payload: the sender identity and
+            // channel are already in the (unencrypted) packet header.
+            // Relayable, so far peers learn about us through the mesh.
+            val packet = Packet.build(
+                Packet.TYPE_PRESENCE, channel, senderId,
+                seq.getAndIncrement(), Packet.FLAG_RELAYABLE, ByteArray(0)
+            )
+            activeTransport().send(packet)
+        } catch (_: Exception) {
+            // Presence is best-effort.
+        }
+    }
+
+    private fun recordPeer(id: String, hops: Int = 0) {
+        // Offline packets carry no display name, so the peer id doubles as
+        // the name; the UI layer may resolve friendlier names.
+        val now = System.currentTimeMillis()
+        _peers.update { current ->
+            current.filterNot { it.id == id } +
+                Peer(id = id, name = id, lastSeenAt = now, hops = hops)
+        }
+    }
+
+    private fun pruneStalePeers() {
+        val cutoff = System.currentTimeMillis() - PEER_STALE_MS
+        _peers.update { current -> current.filter { it.lastSeenAt >= cutoff } }
+    }
+
+    companion object {
+        private const val TAG = "OfflineSession"
+        private const val MIN_CHANNEL = 1
+        private const val MAX_CHANNEL = 16
+        private const val DEFAULT_CHANNEL = 1
+        private const val CONTROL_CHANNEL = 0
+        private const val NO_FLAGS = 0
+        private const val PRESENCE_INTERVAL_MS = 5_000L
+        private const val LISTENING_SILENCE_MS = 500L
+        private const val PEER_STALE_MS = 15_000L
+        private const val SOS_REPEAT_COUNT = 3
+        private const val SOS_REPEAT_DELAY_MS = 100L
+
+        /**
+         * Dedup window for incoming packets (same values as [MeshRelay]):
+         * a relayed copy arrives within milliseconds of the original, so
+         * 2 seconds is ample; the cap bounds memory under heavy traffic.
+         */
+        private const val SEEN_WINDOW_MS = 2_000L
+        private const val MAX_SEEN_ENTRIES = 1024
+    }
+}
