@@ -1,1 +1,45 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUKCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhLlBVQkxJQ19DSEFOTkVMX0NPVU5UCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5uZXQuQ3J5cHRvCmltcG9ydCBqYXZhLnNlY3VyaXR5LlNlY3VyZVJhbmRvbQppbXBvcnQgamF2YXguY3J5cHRvLlNlY3JldEtleQoKLyoqIFByaXZhdGUtcm9vbSBjb2RlcyBhbmQga2V5cy4gQSByb29tIGNvZGUgaXMgZXhhY3RseSA0IGRpZ2l0cy4gKi8KY2xhc3MgUm9vbU1hbmFnZXIgewoKICAgIHByaXZhdGUgdmFsIHJhbmRvbSA9IFNlY3VyZVJhbmRvbSgpCgogICAgLyoqIEdlbmVyYXRlcyBhIHJhbmRvbSA0LWRpZ2l0IGNvZGU7IHRoZSBmaXJzdCBkaWdpdCBpcyBuZXZlciAnMCcuICovCiAgICBmdW4gZ2VuZXJhdGVSb29tQ29kZSgpOiBTdHJpbmcgewogICAgICAgIHZhbCBmaXJzdCA9IHJhbmRvbS5uZXh0SW50KDkpICsgMQogICAgICAgIHZhbCByZXN0ID0gcmFuZG9tLm5leHRJbnQoMTAwMCkKICAgICAgICByZXR1cm4gIiRmaXJzdCUwM2QiLmZvcm1hdChyZXN0KQogICAgfQoKICAgIC8qKiBSb29tIGlkIGZvciBhIGNvZGUsIGUuZy4gInJvb20tMTIzNCIuICovCiAgICBmdW4gcm9vbUlkRm9yQ29kZShjb2RlOiBTdHJpbmcpOiBTdHJpbmcgPSAicm9vbS0kY29kZSIKCiAgICAvKioKICAgICAqIFRoZSBwdWJsaWMgY2hhbm5lbCBhIHJvb20gc3luY3MgdG8sIHNvIGV2ZXJ5IG1lbWJlciB3aG8gam9pbnMgdGhlCiAgICAgKiBzYW1lIGNvZGUgbGFuZHMgb24gdGhlIHNhbWUgY2hhbm5lbCBhdXRvbWF0aWNhbGx5IChhdXRvIGNoYW5uZWwKICAgICAqIHN5bmMpLiBEZXRlcm1pbmlzdGljOiB0aGUgc2FtZSBjb2RlIGFsd2F5cyBtYXBzIHRvIHRoZSBzYW1lIGNoYW5uZWwKICAgICAqIDEuLjE2LiBQdXJlIGZ1bmN0aW9uIOKAlCBubyBkZXZpY2Ugc3RhdGUgaW52b2x2ZWQuCiAgICAgKi8KICAgIGZ1biByb29tQ2hhbm5lbChjb2RlOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBudW1lcmljID0gY29kZS50b0ludE9yTnVsbCgpID86IDAKICAgICAgICByZXR1cm4gKG51bWVyaWMgJSBQVUJMSUNfQ0hBTk5FTF9DT1VOVCkgKyAxCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgdGV4dCBzaGFyZWQgd2hlbiBpbnZpdGluZyBmcmllbmRzIHRvIGEgcm9vbSAoV2hhdHNBcHAsCiAgICAgKiBNZXNzZW5nZXIsIG9yIGFueSBzaGFyZSB0YXJnZXQpLiBUaGUgcm9vbSBjb2RlIGlzIHRoZSBvbmx5IHRoaW5nIGEKICAgICAqIGZyaWVuZCBuZWVkcyB0byBqb2luLgogICAgICovCiAgICBmdW4gc2hhcmVUZXh0KGNvZGU6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgIldBRkEgUmFkaW9MaW5rIHByaXZhdGUgcm9vbSBjb2RlOiAkY29kZSDigJQgam9pbiBtZSBvbiBXQUZBIFJhZGlvTGluayEiCgogICAgLyoqIERlcml2ZXMgdGhlIHJvb20ncyBBRVMga2V5IGZyb20gaXRzIGNvZGUgYW5kIHNhbHQuICovCiAgICBmdW4ga2V5Rm9yQ29kZShjb2RlOiBTdHJpbmcsIHNhbHQ6IEJ5dGVBcnJheSk6IFNlY3JldEtleSA9CiAgICAgICAgQ3J5cHRvLmRlcml2ZUtleShjb2RlLCBzYWx0KQp9Cg==
+package com.mehedi364.radiolink.online
+
+import com.mehedi364.radiolink.data.PUBLIC_CHANNEL_COUNT
+import com.mehedi364.radiolink.net.Crypto
+import java.security.SecureRandom
+import javax.crypto.SecretKey
+
+/** Private-room codes and keys. A room code is exactly 4 digits. */
+class RoomManager {
+
+    private val random = SecureRandom()
+
+    /** Generates a random 4-digit code; the first digit is never '0'. */
+    fun generateRoomCode(): String {
+        val first = random.nextInt(9) + 1
+        val rest = random.nextInt(1000)
+        return "$first%03d".format(rest)
+    }
+
+    /** Room id for a code, e.g. "room-1234". */
+    fun roomIdForCode(code: String): String = "room-$code"
+
+    /**
+     * The public channel a room syncs to, so every member who joins the
+     * same code lands on the same channel automatically (auto channel
+     * sync). Deterministic: the same code always maps to the same channel
+     * 1..16. Pure function — no device state involved.
+     */
+    fun roomChannel(code: String): Int {
+        val numeric = code.toIntOrNull() ?: 0
+        return (numeric % PUBLIC_CHANNEL_COUNT) + 1
+    }
+
+    /**
+     * The text shared when inviting friends to a room (WhatsApp,
+     * Messenger, or any share target). The room code is the only thing a
+     * friend needs to join.
+     */
+    fun shareText(code: String): String =
+        "WAFA RadioLink private room code: $code — join me on WAFA RadioLink!"
+
+    /** Derives the room's AES key from its code and salt. */
+    fun keyForCode(code: String, salt: ByteArray): SecretKey =
+        Crypto.deriveKey(code, salt)
+}
