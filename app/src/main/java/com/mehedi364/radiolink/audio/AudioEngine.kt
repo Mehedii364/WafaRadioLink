@@ -1,1 +1,394 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpbwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm1lZGlhLkF1ZGlvQXR0cmlidXRlcwppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0ZvY3VzUmVxdWVzdAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb0Zvcm1hdAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb01hbmFnZXIKaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9SZWNvcmQKaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9UcmFjawppbXBvcnQgYW5kcm9pZC5tZWRpYS5hdWRpb2Z4LkFjb3VzdGljRWNob0NhbmNlbGVyCmltcG9ydCBhbmRyb2lkLm1lZGlhLmF1ZGlvZnguTm9pc2VTdXBwcmVzc29yCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nCgovKioKICogVGhlIHZvaWNlIGF1ZGlvIGVuZ2luZTogMTYga0h6IG1vbm8gMTYtYml0IFBDTSBjYXB0dXJlIGFuZCBwbGF5YmFjay4KICoKICogLSBDYXB0dXJlOiBBdWRpb1JlY29yZCAoVk9JQ0VfQ09NTVVOSUNBVElPTikgb24gYSBkZWRpY2F0ZWQgdGhyZWFkLAogKiAgIGRlbGl2ZXJpbmcgZXhhY3QgMjAgbXMgZnJhbWVzICg2NDAgYnl0ZXMpIHRvIHRoZSBjYWxsYmFjay4gU29mdHdhcmUKICogICBtaWMgZ2FpbiBpcyBhcHBsaWVkIHRvIHRoZSBzYW1wbGVzIGJlZm9yZSBkZWxpdmVyeS4KICogLSBQbGF5YmFjazogYSBzaW5nbGUgc3RyZWFtaW5nIEF1ZGlvVHJhY2sgKHZvaWNlIGNvbW11bmljYXRpb24gdXNhZ2UpLgogKiAgIFNwZWFrZXIvZWFycGllY2Ugcm91dGluZyBnb2VzIHRocm91Z2ggW0F1ZGlvUm91dGVyXSAoQXVkaW9NYW5hZ2VyCiAqICAgTU9ERV9JTl9DT01NVU5JQ0FUSU9OICsgc3BlYWtlcnBob25lIHRvZ2dsZSkuCiAqIC0gQWNvdXN0aWMgZWNobyBjYW5jZWxsYXRpb24gKyBub2lzZSBzdXBwcmVzc2lvbiBhcmUgZW5hYmxlZCB3aGVuIHRoZQogKiAgIGRldmljZSBzdXBwb3J0cyB0aGVtOyB0aGVpciBhYnNlbmNlIGlzIG5vdCBhbiBlcnJvci4KICogLSBBdWRpbyBmb2N1cyBpcyByZXF1ZXN0ZWQgd2hpbGUgY2FwdHVyaW5nIG9yIHBsYXlpbmcgYW5kIGFiYW5kb25lZAogKiAgIHdoZW4gaWRsZS4gRXZlcnkgcHVibGljIG1ldGhvZCBpcyBmYWlsdXJlLXNhZmU6IGluaXQgZmFpbHVyZXMgcmV0dXJuCiAqICAgZmFsc2Ugb3Igbm8tb3AgaW5zdGVhZCBvZiB0aHJvd2luZy4KICovCmNsYXNzIEF1ZGlvRW5naW5lKHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQpIHsKCiAgICBwcml2YXRlIHZhbCBhdWRpb1JvdXRlciA9IEF1ZGlvUm91dGVyKGNvbnRleHQpCgogICAgcHJpdmF0ZSB2YWwgYXVkaW9NYW5hZ2VyOiBBdWRpb01hbmFnZXI/IGJ5IGxhenkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkFVRElPX1NFUlZJQ0UpIGFzPyBBdWRpb01hbmFnZXIKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgbnVsbAogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNvZnR3YXJlIG1pYyBnYWluIGFwcGxpZWQgdG8gY2FwdHVyZWQgc2FtcGxlcy4gUmFuZ2UgMC41Li4zLjAsCiAgICAgKiBkZWZhdWx0IDEuMC4gVmFsdWVzIG91dHNpZGUgdGhlIHJhbmdlIGFyZSBjbGFtcGVkLgogICAgICovCiAgICBAVm9sYXRpbGUKICAgIHZhciBtaWNHYWluOiBGbG9hdCA9IDEuMGYKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgZmllbGQgPSB2YWx1ZS5jb2VyY2VJbihNSU5fR0FJTiwgTUFYX0dBSU4pCiAgICAgICAgfQoKICAgIC8qKgogICAgICogSGFyZHdhcmUgZWNobyBjYW5jZWxsYXRpb24gLyBub2lzZSBzdXBwcmVzc2lvbi4gQm90aCBkZWZhdWx0IHRvIG9uCiAgICAgKiBhbmQgYXJlIG9ubHkgY3JlYXRlZCB3aGVuIHRoZSBkZXZpY2UgcmVwb3J0cyB0aGVtIGFzIGF2YWlsYWJsZQogICAgICogKFtBY291c3RpY0VjaG9DYW5jZWxlci5pc0F2YWlsYWJsZV0gLwogICAgICogW05vaXNlU3VwcHJlc3Nvci5pc0F2YWlsYWJsZV0pOyB0dXJuaW5nIHRoZW0gb2ZmIGhlcmUgc2ltcGx5IHNraXBzCiAgICAgKiBjcmVhdGlvbi4gUmVhZCBhdCBjYXB0dXJlIHN0YXJ0LCBzbyBhIFNldHRpbmdzIGNoYW5nZSB0YWtlcyBlZmZlY3QKICAgICAqIG9uIHRoZSBuZXh0IHRyYW5zbWlzc2lvbi4gSW50ZXJjb20gKGZ1bGwtZHVwbGV4KSBtb2RlIHdvcmtzIGJlc3QKICAgICAqIHdpdGggZWNobyBjYW5jZWxsYXRpb24gb24uCiAgICAgKi8KICAgIEBWb2xhdGlsZQogICAgdmFyIGVjaG9DYW5jZWxsYXRpb25FbmFibGVkOiBCb29sZWFuID0gdHJ1ZQoKICAgIEBWb2xhdGlsZQogICAgdmFyIG5vaXNlU3VwcHJlc3Npb25FbmFibGVkOiBCb29sZWFuID0gdHJ1ZQoKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgY2FwdHVyaW5nID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGNhcHR1cmVUaHJlYWQ6IFRocmVhZD8gPSBudWxsCiAgICBwcml2YXRlIHZhciBhdWRpb1JlY29yZDogQXVkaW9SZWNvcmQ/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZWNob0NhbmNlbGVyOiBBY291c3RpY0VjaG9DYW5jZWxlcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBub2lzZVN1cHByZXNzb3I6IE5vaXNlU3VwcHJlc3Nvcj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgcGxheWJhY2tMb2NrID0gQW55KCkKICAgIHByaXZhdGUgdmFyIGF1ZGlvVHJhY2s6IEF1ZGlvVHJhY2s/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIGZvY3VzUmVxdWVzdDogQXVkaW9Gb2N1c1JlcXVlc3Q/ID0gbnVsbAoKICAgIC8qKgogICAgICogU3RhcnRzIG1pY3JvcGhvbmUgY2FwdHVyZS4gRWFjaCBkZWxpdmVyZWQgZnJhbWUgaXMgZXhhY3RseSA2NDAgYnl0ZXMKICAgICAqICgyMCBtcyBAIDE2IGtIeiBtb25vIFBDTTE2KS4gUmV0dXJucyBmYWxzZSB3aGVuIGNhcHR1cmUgY2Fubm90IHN0YXJ0CiAgICAgKiAoZS5nLiBwZXJtaXNzaW9uIG1pc3Npbmcgb3IgdGhlIG1pYyBpcyBidXN5KSDigJQgdGhlIGNhbGxlciB0aGVuCiAgICAgKiByZXBvcnRzICJub3QgdGFsa2luZyIgaW5zdGVhZCBvZiBjcmFzaGluZy4KICAgICAqLwogICAgZnVuIHN0YXJ0Q2FwdHVyZShvbkZyYW1lOiAocGNtMTY6IEJ5dGVBcnJheSkgLT4gVW5pdCk6IEJvb2xlYW4gewogICAgICAgIGlmIChjYXB0dXJpbmcpIHJldHVybiB0cnVlCiAgICAgICAgdmFsIG1pbkJ1ZmZlciA9IHRyeSB7CiAgICAgICAgICAgIEF1ZGlvUmVjb3JkLmdldE1pbkJ1ZmZlclNpemUoCiAgICAgICAgICAgICAgICBTQU1QTEVfUkFURSwKICAgICAgICAgICAgICAgIEF1ZGlvRm9ybWF0LkNIQU5ORUxfSU5fTU9OTywKICAgICAgICAgICAgICAgIEF1ZGlvRm9ybWF0LkVOQ09ESU5HX1BDTV8xNkJJVAogICAgICAgICAgICApCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkF1ZGlvUmVjb3JkIGJ1ZmZlciBzaXplIHF1ZXJ5IGZhaWxlZCIsIGUpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBpZiAobWluQnVmZmVyIDw9IDApIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiQXVkaW9SZWNvcmQgbm90IHN1cHBvcnRlZCBvbiB0aGlzIGRldmljZSIpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICB2YWwgcmVjb3JkID0gdHJ5IHsKICAgICAgICAgICAgQXVkaW9SZWNvcmQoCiAgICAgICAgICAgICAgICBhbmRyb2lkLm1lZGlhLk1lZGlhUmVjb3JkZXIuQXVkaW9Tb3VyY2UuVk9JQ0VfQ09NTVVOSUNBVElPTiwKICAgICAgICAgICAgICAgIFNBTVBMRV9SQVRFLAogICAgICAgICAgICAgICAgQXVkaW9Gb3JtYXQuQ0hBTk5FTF9JTl9NT05PLAogICAgICAgICAgICAgICAgQXVkaW9Gb3JtYXQuRU5DT0RJTkdfUENNXzE2QklULAogICAgICAgICAgICAgICAgKG1pbkJ1ZmZlciAqIDIpLmNvZXJjZUF0TGVhc3QoRlJBTUVfQllURVMgKiA0KQogICAgICAgICAgICApCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkF1ZGlvUmVjb3JkIGNyZWF0aW9uIGZhaWxlZCAocGVybWlzc2lvbj8gbWljIGJ1c3k/KSIsIGUpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBpZiAocmVjb3JkLnN0YXRlICE9IEF1ZGlvUmVjb3JkLlNUQVRFX0lOSVRJQUxJWkVEKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkF1ZGlvUmVjb3JkIGZhaWxlZCB0byBpbml0aWFsaXNlIikKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHJlY29yZC5yZWxlYXNlKCkKICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmIChlY2hvQ2FuY2VsbGF0aW9uRW5hYmxlZCAmJiBBY291c3RpY0VjaG9DYW5jZWxlci5pc0F2YWlsYWJsZSgpKSB7CiAgICAgICAgICAgICAgICBlY2hvQ2FuY2VsZXIgPSBBY291c3RpY0VjaG9DYW5jZWxlci5jcmVhdGUocmVjb3JkLmF1ZGlvU2Vzc2lvbklkKQogICAgICAgICAgICAgICAgICAgID8uYWxzbyB7IGl0LmVuYWJsZWQgPSB0cnVlIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cuaShUQUcsICJBY291c3RpY0VjaG9DYW5jZWxlciB1bmF2YWlsYWJsZSIsIGUpCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmIChub2lzZVN1cHByZXNzaW9uRW5hYmxlZCAmJiBOb2lzZVN1cHByZXNzb3IuaXNBdmFpbGFibGUoKSkgewogICAgICAgICAgICAgICAgbm9pc2VTdXBwcmVzc29yID0gTm9pc2VTdXBwcmVzc29yLmNyZWF0ZShyZWNvcmQuYXVkaW9TZXNzaW9uSWQpCiAgICAgICAgICAgICAgICAgICAgPy5hbHNvIHsgaXQuZW5hYmxlZCA9IHRydWUgfQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy5pKFRBRywgIk5vaXNlU3VwcHJlc3NvciB1bmF2YWlsYWJsZSIsIGUpCiAgICAgICAgfQogICAgICAgIGF1ZGlvUmVjb3JkID0gcmVjb3JkCiAgICAgICAgcmVxdWVzdEZvY3VzKCkKICAgICAgICBjYXB0dXJpbmcgPSB0cnVlCiAgICAgICAgY2FwdHVyZVRocmVhZCA9IFRocmVhZCh7CiAgICAgICAgICAgIGFuZHJvaWQub3MuUHJvY2Vzcy5zZXRUaHJlYWRQcmlvcml0eSgKICAgICAgICAgICAgICAgIGFuZHJvaWQub3MuUHJvY2Vzcy5USFJFQURfUFJJT1JJVFlfVVJHRU5UX0FVRElPCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIGZyYW1lID0gQnl0ZUFycmF5KEZSQU1FX0JZVEVTKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgcmVjb3JkLnN0YXJ0UmVjb3JkaW5nKCkKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJzdGFydFJlY29yZGluZyBmYWlsZWQiLCBlKQogICAgICAgICAgICAgICAgY2FwdHVyaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgIHJldHVybkBUaHJlYWQKICAgICAgICAgICAgfQogICAgICAgICAgICB3aGlsZSAoY2FwdHVyaW5nKSB7CiAgICAgICAgICAgICAgICB2YWwgcmVhZCA9IHRyeSB7CiAgICAgICAgICAgICAgICAgICAgcmVjb3JkLnJlYWQoZnJhbWUsIDAsIEZSQU1FX0JZVEVTKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiQXVkaW9SZWNvcmQucmVhZCBmYWlsZWQiLCBlKQogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAocmVhZCA9PSBGUkFNRV9CWVRFUykgewogICAgICAgICAgICAgICAgICAgIGFwcGx5R2FpbihmcmFtZSkKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICBvbkZyYW1lKGZyYW1lLmNvcHlPZigpKQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJDYXB0dXJlIGNhbGxiYWNrIGZhaWxlZCIsIGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChyZWFkIDwgMCkgewogICAgICAgICAgICAgICAgICAgIExvZy53KFRBRywgIkF1ZGlvUmVjb3JkLnJlYWQgZXJyb3I6ICRyZWFkIikKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLy8gU2hvcnQgcmVhZHMgKDwgNjQwIGJ5dGVzKSBhcmUgZHJvcHBlZDsgdGhlIG5leHQgbG9vcAogICAgICAgICAgICAgICAgLy8gaXRlcmF0aW9uIHJlYWRzIGEgZnJlc2ggZnVsbCBmcmFtZS4KICAgICAgICAgICAgfQogICAgICAgIH0sICJyYWRpb2xpbmstY2FwdHVyZSIpCiAgICAgICAgY2FwdHVyZVRocmVhZD8uc3RhcnQoKQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIHN0b3BDYXB0dXJlKCkgewogICAgICAgIGlmICghY2FwdHVyaW5nICYmIGNhcHR1cmVUaHJlYWQgPT0gbnVsbCkgcmV0dXJuCiAgICAgICAgY2FwdHVyaW5nID0gZmFsc2UKICAgICAgICB0cnkgewogICAgICAgICAgICBjYXB0dXJlVGhyZWFkPy5qb2luKENBUFRVUkVfSk9JTl9USU1FT1VUX01TKQogICAgICAgIH0gY2F0Y2ggKF86IEludGVycnVwdGVkRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIFRocmVhZC5jdXJyZW50VGhyZWFkKCkuaW50ZXJydXB0KCkKICAgICAgICB9CiAgICAgICAgY2FwdHVyZVRocmVhZCA9IG51bGwKICAgICAgICB0cnkgewogICAgICAgICAgICBhdWRpb1JlY29yZD8uc3RvcCgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGVjaG9DYW5jZWxlcj8ucmVsZWFzZSgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIG5vaXNlU3VwcHJlc3Nvcj8ucmVsZWFzZSgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIGVjaG9DYW5jZWxlciA9IG51bGwKICAgICAgICBub2lzZVN1cHByZXNzb3IgPSBudWxsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXVkaW9SZWNvcmQ/LnJlbGVhc2UoKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICBhdWRpb1JlY29yZCA9IG51bGwKICAgICAgICBpZiAoYXVkaW9UcmFjayA9PSBudWxsKSBhYmFuZG9uRm9jdXMoKQogICAgfQoKICAgIC8qKiBDcmVhdGVzIGFuZCBzdGFydHMgdGhlIHBsYXliYWNrIHRyYWNrIChpZGVtcG90ZW50KS4gKi8KICAgIGZ1biBzdGFydFBsYXliYWNrKCkgewogICAgICAgIHN5bmNocm9uaXplZChwbGF5YmFja0xvY2spIHsKICAgICAgICAgICAgaWYgKGF1ZGlvVHJhY2sgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgICAgIHZhbCBtaW5CdWZmZXIgPSB0cnkgewogICAgICAgICAgICAgICAgQXVkaW9UcmFjay5nZXRNaW5CdWZmZXJTaXplKAogICAgICAgICAgICAgICAgICAgIFNBTVBMRV9SQVRFLAogICAgICAgICAgICAgICAgICAgIEF1ZGlvRm9ybWF0LkNIQU5ORUxfT1VUX01PTk8sCiAgICAgICAgICAgICAgICAgICAgQXVkaW9Gb3JtYXQuRU5DT0RJTkdfUENNXzE2QklUCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiQXVkaW9UcmFjayBidWZmZXIgc2l6ZSBxdWVyeSBmYWlsZWQiLCBlKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKG1pbkJ1ZmZlciA8PSAwKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJBdWRpb1RyYWNrIG5vdCBzdXBwb3J0ZWQgb24gdGhpcyBkZXZpY2UiKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHRyYWNrID0gdHJ5IHsKICAgICAgICAgICAgICAgIEF1ZGlvVHJhY2suQnVpbGRlcigpCiAgICAgICAgICAgICAgICAgICAgLnNldEF1ZGlvQXR0cmlidXRlcygKICAgICAgICAgICAgICAgICAgICAgICAgQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldFVzYWdlKEF1ZGlvQXR0cmlidXRlcy5VU0FHRV9WT0lDRV9DT01NVU5JQ0FUSU9OKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldENvbnRlbnRUeXBlKEF1ZGlvQXR0cmlidXRlcy5DT05URU5UX1RZUEVfU1BFRUNIKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgLnNldEF1ZGlvRm9ybWF0KAogICAgICAgICAgICAgICAgICAgICAgICBBdWRpb0Zvcm1hdC5CdWlsZGVyKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5zZXRTYW1wbGVSYXRlKFNBTVBMRV9SQVRFKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldENoYW5uZWxNYXNrKEF1ZGlvRm9ybWF0LkNIQU5ORUxfT1VUX01PTk8pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2V0RW5jb2RpbmcoQXVkaW9Gb3JtYXQuRU5DT0RJTkdfUENNXzE2QklUKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgLnNldEJ1ZmZlclNpemVJbkJ5dGVzKAogICAgICAgICAgICAgICAgICAgICAgICAobWluQnVmZmVyICogMikuY29lcmNlQXRMZWFzdChGUkFNRV9CWVRFUyAqIDgpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIC5zZXRUcmFuc2Zlck1vZGUoQXVkaW9UcmFjay5NT0RFX1NUUkVBTSkKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIExvZy53KFRBRywgIkF1ZGlvVHJhY2sgY3JlYXRpb24gZmFpbGVkIiwgZSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICh0cmFjay5zdGF0ZSAhPSBBdWRpb1RyYWNrLlNUQVRFX0lOSVRJQUxJWkVEKSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJBdWRpb1RyYWNrIGZhaWxlZCB0byBpbml0aWFsaXNlIikKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdHJhY2sucmVsZWFzZSgpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGF1ZGlvVHJhY2sgPSB0cmFjawogICAgICAgICAgICByZXF1ZXN0Rm9jdXMoKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdHJhY2sucGxheSgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiQXVkaW9UcmFjay5wbGF5IGZhaWxlZCIsIGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0b3BQbGF5YmFjaygpIHsKICAgICAgICBzeW5jaHJvbml6ZWQocGxheWJhY2tMb2NrKSB7CiAgICAgICAgICAgIHZhbCB0cmFjayA9IGF1ZGlvVHJhY2sgPzogcmV0dXJuCiAgICAgICAgICAgIGF1ZGlvVHJhY2sgPSBudWxsCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB0cmFjay5zdG9wKCkKICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHRyYWNrLmZsdXNoKCkKICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHRyYWNrLnJlbGVhc2UoKQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoIWNhcHR1cmluZykgYWJhbmRvbkZvY3VzKCkKICAgIH0KCiAgICAvKiogV3JpdGVzIFBDTTE2IGJ5dGVzIHRvIHRoZSBwbGF5YmFjayB0cmFjay4gTm8tb3AgaWYgcGxheWJhY2sgaXMgc3RvcHBlZC4gKi8KICAgIGZ1biBwbGF5UGNtKHBjbTogQnl0ZUFycmF5KSB7CiAgICAgICAgaWYgKHBjbS5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhbCB0cmFjayA9IHN5bmNocm9uaXplZChwbGF5YmFja0xvY2spIHsgYXVkaW9UcmFjayB9ID86IHJldHVybgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhciBvZmZzZXQgPSAwCiAgICAgICAgICAgIHdoaWxlIChvZmZzZXQgPCBwY20uc2l6ZSkgewogICAgICAgICAgICAgICAgdmFsIHdyaXR0ZW4gPSB0cmFjay53cml0ZShwY20sIG9mZnNldCwgcGNtLnNpemUgLSBvZmZzZXQpCiAgICAgICAgICAgICAgICBpZiAod3JpdHRlbiA8PSAwKSBicmVhawogICAgICAgICAgICAgICAgb2Zmc2V0ICs9IHdyaXR0ZW4KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJBdWRpb1RyYWNrLndyaXRlIGZhaWxlZCIsIGUpCiAgICAgICAgfQogICAgfQoKICAgIC8qKiB0cnVlID0gbG91ZHNwZWFrZXIsIGZhbHNlID0gZWFycGllY2UuICovCiAgICBmdW4gc2V0U3BlYWtlck1vZGUob246IEJvb2xlYW4pIHsKICAgICAgICBhdWRpb1JvdXRlci5zZXRTcGVha2VyKG9uKQogICAgfQoKICAgIC8qKiBQbGF5cyB0aGUgdHdvLXRvbmUgcm9nZXIgYmVlcCB0aHJvdWdoIHRoZSBwbGF5YmFjayB0cmFjay4gKi8KICAgIGZ1biBwbGF5Um9nZXJCZWVwKCkgewogICAgICAgIGlmIChzeW5jaHJvbml6ZWQocGxheWJhY2tMb2NrKSB7IGF1ZGlvVHJhY2sgfSA9PSBudWxsKSB7CiAgICAgICAgICAgIHN0YXJ0UGxheWJhY2soKQogICAgICAgIH0KICAgICAgICBwbGF5UGNtKFJvZ2VyQmVlcC50b25lQnl0ZXMoU0FNUExFX1JBVEUpKQogICAgfQoKICAgIC8qKgogICAgICogUGxheXMgdGhlIGxvdWQgU09TL3JpbmcgYWxlcnQgdG9uZSB0aHJvdWdoIHRoZSBwbGF5YmFjayB0cmFjay4KICAgICAqIFN0YXJ0cyBwbGF5YmFjayBmaXJzdCBpZiBpdCBpcyBub3QgcnVubmluZywgc28gYW4gYWxlcnQgaXMgaGVhcmQKICAgICAqIGV2ZW4gd2hlbiBubyB2b2ljZSBpcyBwbGF5aW5nLgogICAgICovCiAgICBmdW4gcGxheUFsZXJ0VG9uZSgpIHsKICAgICAgICBpZiAoc3luY2hyb25pemVkKHBsYXliYWNrTG9jaykgeyBhdWRpb1RyYWNrIH0gPT0gbnVsbCkgewogICAgICAgICAgICBzdGFydFBsYXliYWNrKCkKICAgICAgICB9CiAgICAgICAgcGxheVBjbShBbGVydFRvbmUudG9uZUJ5dGVzKFNBTVBMRV9SQVRFKSkKICAgIH0KCiAgICBmdW4gcmVsZWFzZSgpIHsKICAgICAgICBzdG9wQ2FwdHVyZSgpCiAgICAgICAgc3RvcFBsYXliYWNrKCkKICAgICAgICBhYmFuZG9uRm9jdXMoKQogICAgfQoKICAgIC8qKiBBcHBsaWVzIFttaWNHYWluXSB0byAxNi1iaXQgbGl0dGxlLWVuZGlhbiBzYW1wbGVzIGluIHBsYWNlLCB3aXRoIHNhdHVyYXRpb24uICovCiAgICBwcml2YXRlIGZ1biBhcHBseUdhaW4oZnJhbWU6IEJ5dGVBcnJheSkgewogICAgICAgIHZhbCBnYWluID0gbWljR2FpbgogICAgICAgIGlmIChnYWluID09IDEuMGYpIHJldHVybgogICAgICAgIHZhciBpID0gMAogICAgICAgIHdoaWxlIChpICsgMSA8IGZyYW1lLnNpemUpIHsKICAgICAgICAgICAgdmFyIHNhbXBsZSA9IChmcmFtZVtpXS50b0ludCgpIGFuZCAweEZGKSBvciAoZnJhbWVbaSArIDFdLnRvSW50KCkgc2hsIDgpCiAgICAgICAgICAgIHNhbXBsZSA9IChzYW1wbGUgKiBnYWluKS50b0ludCgpCiAgICAgICAgICAgICAgICAuY29lcmNlSW4oU2hvcnQuTUlOX1ZBTFVFLnRvSW50KCksIFNob3J0Lk1BWF9WQUxVRS50b0ludCgpKQogICAgICAgICAgICBmcmFtZVtpXSA9IChzYW1wbGUgYW5kIDB4RkYpLnRvQnl0ZSgpCiAgICAgICAgICAgIGZyYW1lW2kgKyAxXSA9ICgoc2FtcGxlIHNociA4KSBhbmQgMHhGRikudG9CeXRlKCkKICAgICAgICAgICAgaSArPSAyCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcXVlc3RGb2N1cygpIHsKICAgICAgICB2YWwgbWFuYWdlciA9IGF1ZGlvTWFuYWdlciA/OiByZXR1cm4KICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI2KSB7CiAgICAgICAgICAgIGlmIChmb2N1c1JlcXVlc3QgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgcmVxdWVzdCA9IEF1ZGlvRm9jdXNSZXF1ZXN0LkJ1aWxkZXIoQXVkaW9NYW5hZ2VyLkFVRElPRk9DVVNfR0FJTl9UUkFOU0lFTlQpCiAgICAgICAgICAgICAgICAgICAgLnNldEF1ZGlvQXR0cmlidXRlcygKICAgICAgICAgICAgICAgICAgICAgICAgQXVkaW9BdHRyaWJ1dGVzLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldFVzYWdlKEF1ZGlvQXR0cmlidXRlcy5VU0FHRV9WT0lDRV9DT01NVU5JQ0FUSU9OKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldENvbnRlbnRUeXBlKEF1ZGlvQXR0cmlidXRlcy5DT05URU5UX1RZUEVfU1BFRUNIKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgLnNldE9uQXVkaW9Gb2N1c0NoYW5nZUxpc3RlbmVyIHsgfQogICAgICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgICAgICBtYW5hZ2VyLnJlcXVlc3RBdWRpb0ZvY3VzKHJlcXVlc3QpCiAgICAgICAgICAgICAgICBmb2N1c1JlcXVlc3QgPSByZXF1ZXN0CiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgTG9nLmkoVEFHLCAiQXVkaW8gZm9jdXMgcmVxdWVzdCBmYWlsZWQiLCBlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFiYW5kb25Gb2N1cygpIHsKICAgICAgICB2YWwgbWFuYWdlciA9IGF1ZGlvTWFuYWdlciA/OiByZXR1cm4KICAgICAgICB2YWwgcmVxdWVzdCA9IGZvY3VzUmVxdWVzdCA/OiByZXR1cm4KICAgICAgICBmb2N1c1JlcXVlc3QgPSBudWxsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSAyNikgewogICAgICAgICAgICAgICAgbWFuYWdlci5hYmFuZG9uQXVkaW9Gb2N1c1JlcXVlc3QocmVxdWVzdCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cuaShUQUcsICJBdWRpbyBmb2N1cyBhYmFuZG9uIGZhaWxlZCIsIGUpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJBdWRpb0VuZ2luZSIKICAgICAgICBjb25zdCB2YWwgU0FNUExFX1JBVEUgPSAxNjAwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZSQU1FX0JZVEVTID0gNjQwIC8vIDIwIG1zIEAgMTYga0h6IG1vbm8gUENNMTYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fR0FJTiA9IDAuNWYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfR0FJTiA9IDMuMGYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBDQVBUVVJFX0pPSU5fVElNRU9VVF9NUyA9IDUwMEwKICAgIH0KfQo=
+package com.mehedi364.radiolink.audio
+
+import android.content.Context
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
+import android.media.AudioFormat
+import android.media.AudioManager
+import android.media.AudioRecord
+import android.media.AudioTrack
+import android.media.audiofx.AcousticEchoCanceler
+import android.media.audiofx.NoiseSuppressor
+import android.os.Build
+import android.util.Log
+
+/**
+ * The voice audio engine: 16 kHz mono 16-bit PCM capture and playback.
+ *
+ * - Capture: AudioRecord (VOICE_COMMUNICATION) on a dedicated thread,
+ *   delivering exact 20 ms frames (640 bytes) to the callback. Software
+ *   mic gain is applied to the samples before delivery.
+ * - Playback: a single streaming AudioTrack (voice communication usage).
+ *   Speaker/earpiece routing goes through [AudioRouter] (AudioManager
+ *   MODE_IN_COMMUNICATION + speakerphone toggle).
+ * - Acoustic echo cancellation + noise suppression are enabled when the
+ *   device supports them; their absence is not an error.
+ * - Audio focus is requested while capturing or playing and abandoned
+ *   when idle. Every public method is failure-safe: init failures return
+ *   false or no-op instead of throwing.
+ */
+class AudioEngine(private val context: Context) {
+
+    private val audioRouter = AudioRouter(context)
+
+    private val audioManager: AudioManager? by lazy {
+        try {
+            context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    /**
+     * Software mic gain applied to captured samples. Range 0.5..3.0,
+     * default 1.0. Values outside the range are clamped.
+     */
+    @Volatile
+    var micGain: Float = 1.0f
+        set(value) {
+            field = value.coerceIn(MIN_GAIN, MAX_GAIN)
+        }
+
+    /**
+     * Hardware echo cancellation / noise suppression. Both default to on
+     * and are only created when the device reports them as available
+     * ([AcousticEchoCanceler.isAvailable] /
+     * [NoiseSuppressor.isAvailable]); turning them off here simply skips
+     * creation. Read at capture start, so a Settings change takes effect
+     * on the next transmission. Intercom (full-duplex) mode works best
+     * with echo cancellation on.
+     */
+    @Volatile
+    var echoCancellationEnabled: Boolean = true
+
+    @Volatile
+    var noiseSuppressionEnabled: Boolean = true
+
+    @Volatile
+    private var capturing = false
+    private var captureThread: Thread? = null
+    private var audioRecord: AudioRecord? = null
+    private var echoCanceler: AcousticEchoCanceler? = null
+    private var noiseSuppressor: NoiseSuppressor? = null
+
+    private val playbackLock = Any()
+    private var audioTrack: AudioTrack? = null
+
+    private var focusRequest: AudioFocusRequest? = null
+
+    /**
+     * Starts microphone capture. Each delivered frame is exactly 640 bytes
+     * (20 ms @ 16 kHz mono PCM16). Returns false when capture cannot start
+     * (e.g. permission missing or the mic is busy) — the caller then
+     * reports "not talking" instead of crashing.
+     */
+    fun startCapture(onFrame: (pcm16: ByteArray) -> Unit): Boolean {
+        if (capturing) return true
+        val minBuffer = try {
+            AudioRecord.getMinBufferSize(
+                SAMPLE_RATE,
+                AudioFormat.CHANNEL_IN_MONO,
+                AudioFormat.ENCODING_PCM_16BIT
+            )
+        } catch (e: Exception) {
+            Log.w(TAG, "AudioRecord buffer size query failed", e)
+            return false
+        }
+        if (minBuffer <= 0) {
+            Log.w(TAG, "AudioRecord not supported on this device")
+            return false
+        }
+        val record = try {
+            AudioRecord(
+                android.media.MediaRecorder.AudioSource.VOICE_COMMUNICATION,
+                SAMPLE_RATE,
+                AudioFormat.CHANNEL_IN_MONO,
+                AudioFormat.ENCODING_PCM_16BIT,
+                (minBuffer * 2).coerceAtLeast(FRAME_BYTES * 4)
+            )
+        } catch (e: Exception) {
+            Log.w(TAG, "AudioRecord creation failed (permission? mic busy?)", e)
+            return false
+        }
+        if (record.state != AudioRecord.STATE_INITIALIZED) {
+            Log.w(TAG, "AudioRecord failed to initialise")
+            try {
+                record.release()
+            } catch (_: Exception) {
+            }
+            return false
+        }
+        try {
+            if (echoCancellationEnabled && AcousticEchoCanceler.isAvailable()) {
+                echoCanceler = AcousticEchoCanceler.create(record.audioSessionId)
+                    ?.also { it.enabled = true }
+            }
+        } catch (e: Exception) {
+            Log.i(TAG, "AcousticEchoCanceler unavailable", e)
+        }
+        try {
+            if (noiseSuppressionEnabled && NoiseSuppressor.isAvailable()) {
+                noiseSuppressor = NoiseSuppressor.create(record.audioSessionId)
+                    ?.also { it.enabled = true }
+            }
+        } catch (e: Exception) {
+            Log.i(TAG, "NoiseSuppressor unavailable", e)
+        }
+        audioRecord = record
+        requestFocus()
+        capturing = true
+        captureThread = Thread({
+            android.os.Process.setThreadPriority(
+                android.os.Process.THREAD_PRIORITY_URGENT_AUDIO
+            )
+            val frame = ByteArray(FRAME_BYTES)
+            try {
+                record.startRecording()
+            } catch (e: Exception) {
+                Log.w(TAG, "startRecording failed", e)
+                capturing = false
+                return@Thread
+            }
+            while (capturing) {
+                val read = try {
+                    record.read(frame, 0, FRAME_BYTES)
+                } catch (e: Exception) {
+                    Log.w(TAG, "AudioRecord.read failed", e)
+                    break
+                }
+                if (read == FRAME_BYTES) {
+                    applyGain(frame)
+                    try {
+                        onFrame(frame.copyOf())
+                    } catch (e: Exception) {
+                        Log.w(TAG, "Capture callback failed", e)
+                    }
+                } else if (read < 0) {
+                    Log.w(TAG, "AudioRecord.read error: $read")
+                    break
+                }
+                // Short reads (< 640 bytes) are dropped; the next loop
+                // iteration reads a fresh full frame.
+            }
+        }, "radiolink-capture")
+        captureThread?.start()
+        return true
+    }
+
+    fun stopCapture() {
+        if (!capturing && captureThread == null) return
+        capturing = false
+        try {
+            captureThread?.join(CAPTURE_JOIN_TIMEOUT_MS)
+        } catch (_: InterruptedException) {
+            Thread.currentThread().interrupt()
+        }
+        captureThread = null
+        try {
+            audioRecord?.stop()
+        } catch (_: Exception) {
+        }
+        try {
+            echoCanceler?.release()
+        } catch (_: Exception) {
+        }
+        try {
+            noiseSuppressor?.release()
+        } catch (_: Exception) {
+        }
+        echoCanceler = null
+        noiseSuppressor = null
+        try {
+            audioRecord?.release()
+        } catch (_: Exception) {
+        }
+        audioRecord = null
+        if (audioTrack == null) abandonFocus()
+    }
+
+    /** Creates and starts the playback track (idempotent). */
+    fun startPlayback() {
+        synchronized(playbackLock) {
+            if (audioTrack != null) return
+            val minBuffer = try {
+                AudioTrack.getMinBufferSize(
+                    SAMPLE_RATE,
+                    AudioFormat.CHANNEL_OUT_MONO,
+                    AudioFormat.ENCODING_PCM_16BIT
+                )
+            } catch (e: Exception) {
+                Log.w(TAG, "AudioTrack buffer size query failed", e)
+                return
+            }
+            if (minBuffer <= 0) {
+                Log.w(TAG, "AudioTrack not supported on this device")
+                return
+            }
+            val track = try {
+                AudioTrack.Builder()
+                    .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                            .build()
+                    )
+                    .setAudioFormat(
+                        AudioFormat.Builder()
+                            .setSampleRate(SAMPLE_RATE)
+                            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
+                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+                            .build()
+                    )
+                    .setBufferSizeInBytes(
+                        (minBuffer * 2).coerceAtLeast(FRAME_BYTES * 8)
+                    )
+                    .setTransferMode(AudioTrack.MODE_STREAM)
+                    .build()
+            } catch (e: Exception) {
+                Log.w(TAG, "AudioTrack creation failed", e)
+                return
+            }
+            if (track.state != AudioTrack.STATE_INITIALIZED) {
+                Log.w(TAG, "AudioTrack failed to initialise")
+                try {
+                    track.release()
+                } catch (_: Exception) {
+                }
+                return
+            }
+            audioTrack = track
+            requestFocus()
+            try {
+                track.play()
+            } catch (e: Exception) {
+                Log.w(TAG, "AudioTrack.play failed", e)
+            }
+        }
+    }
+
+    fun stopPlayback() {
+        synchronized(playbackLock) {
+            val track = audioTrack ?: return
+            audioTrack = null
+            try {
+                track.stop()
+            } catch (_: Exception) {
+            }
+            try {
+                track.flush()
+            } catch (_: Exception) {
+            }
+            try {
+                track.release()
+            } catch (_: Exception) {
+            }
+        }
+        if (!capturing) abandonFocus()
+    }
+
+    /** Writes PCM16 bytes to the playback track. No-op if playback is stopped. */
+    fun playPcm(pcm: ByteArray) {
+        if (pcm.isEmpty()) return
+        val track = synchronized(playbackLock) { audioTrack } ?: return
+        try {
+            var offset = 0
+            while (offset < pcm.size) {
+                val written = track.write(pcm, offset, pcm.size - offset)
+                if (written <= 0) break
+                offset += written
+            }
+        } catch (e: Exception) {
+            Log.w(TAG, "AudioTrack.write failed", e)
+        }
+    }
+
+    /** true = loudspeaker, false = earpiece. */
+    fun setSpeakerMode(on: Boolean) {
+        audioRouter.setSpeaker(on)
+    }
+
+    /** Plays the two-tone roger beep through the playback track. */
+    fun playRogerBeep() {
+        if (synchronized(playbackLock) { audioTrack } == null) {
+            startPlayback()
+        }
+        playPcm(RogerBeep.toneBytes(SAMPLE_RATE))
+    }
+
+    /**
+     * Plays the loud SOS/ring alert tone through the playback track.
+     * Starts playback first if it is not running, so an alert is heard
+     * even when no voice is playing.
+     */
+    fun playAlertTone() {
+        if (synchronized(playbackLock) { audioTrack } == null) {
+            startPlayback()
+        }
+        playPcm(AlertTone.toneBytes(SAMPLE_RATE))
+    }
+
+    fun release() {
+        stopCapture()
+        stopPlayback()
+        abandonFocus()
+    }
+
+    /** Applies [micGain] to 16-bit little-endian samples in place, with saturation. */
+    private fun applyGain(frame: ByteArray) {
+        val gain = micGain
+        if (gain == 1.0f) return
+        var i = 0
+        while (i + 1 < frame.size) {
+            var sample = (frame[i].toInt() and 0xFF) or (frame[i + 1].toInt() shl 8)
+            sample = (sample * gain).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+            frame[i] = (sample and 0xFF).toByte()
+            frame[i + 1] = ((sample shr 8) and 0xFF).toByte()
+            i += 2
+        }
+    }
+
+    private fun requestFocus() {
+        val manager = audioManager ?: return
+        if (Build.VERSION.SDK_INT >= 26) {
+            if (focusRequest != null) return
+            try {
+                val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
+                    .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_VOICE_COMMUNICATION)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                            .build()
+                    )
+                    .setOnAudioFocusChangeListener { }
+                    .build()
+                manager.requestAudioFocus(request)
+                focusRequest = request
+            } catch (e: Exception) {
+                Log.i(TAG, "Audio focus request failed", e)
+            }
+        }
+    }
+
+    private fun abandonFocus() {
+        val manager = audioManager ?: return
+        val request = focusRequest ?: return
+        focusRequest = null
+        try {
+            if (Build.VERSION.SDK_INT >= 26) {
+                manager.abandonAudioFocusRequest(request)
+            }
+        } catch (e: Exception) {
+            Log.i(TAG, "Audio focus abandon failed", e)
+        }
+    }
+
+    companion object {
+        private const val TAG = "AudioEngine"
+        const val SAMPLE_RATE = 16000
+        private const val FRAME_BYTES = 640 // 20 ms @ 16 kHz mono PCM16
+        private const val MIN_GAIN = 0.5f
+        private const val MAX_GAIN = 3.0f
+        private const val CAPTURE_JOIN_TIMEOUT_MS = 500L
+    }
+}
