@@ -1,1 +1,261 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5zY3JlZW5zCgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXREZWxlZ2F0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbGlkZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN3aXRjaAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvcmUub3MuTG9jYWxlTGlzdENvbXBhdAppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuUgppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuZGF0YS5BcHBTdGF0ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKQENvbXBvc2FibGUKZnVuIFNldHRpbmdzU2NyZWVuKGFwcFN0YXRlOiBBcHBTdGF0ZSwgb25CYWNrOiAoKSAtPiBVbml0KSB7CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3BlKCkKICAgIHZhbCBzZXR0aW5ncyA9IGFwcFN0YXRlLnNldHRpbmdzCgogICAgdmFsIGxhbmd1YWdlIGJ5IHNldHRpbmdzLmxhbmd1YWdlLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSAiYm4iKQogICAgdmFsIGNhbGxzaWduIGJ5IHNldHRpbmdzLmNhbGxzaWduLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSAiV0FGQSBSYWRpb0xpbmsiKQogICAgdmFsIG1pY0dhaW4gYnkgc2V0dGluZ3MubWljR2Fpbi5jb2xsZWN0QXNTdGF0ZShpbml0aWFsID0gMS4wZikKICAgIHZhbCBzcGVha2VyTW9kZSBieSBzZXR0aW5ncy5zcGVha2VyTW9kZS5jb2xsZWN0QXNTdGF0ZShpbml0aWFsID0gdHJ1ZSkKICAgIHZhbCB2b2x1bWVQdHRFbmFibGVkIGJ5IHNldHRpbmdzLnZvbHVtZVB0dEVuYWJsZWQuY29sbGVjdEFzU3RhdGUoaW5pdGlhbCA9IHRydWUpCiAgICB2YWwgcm9nZXJCZWVwRW5hYmxlZCBieSBzZXR0aW5ncy5yb2dlckJlZXBFbmFibGVkLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSB0cnVlKQogICAgdmFsIGVjaG9DYW5jZWxsYXRpb25FbmFibGVkIGJ5IHNldHRpbmdzLmVjaG9DYW5jZWxsYXRpb25FbmFibGVkLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSB0cnVlKQogICAgdmFsIG5vaXNlU3VwcHJlc3Npb25FbmFibGVkIGJ5IHNldHRpbmdzLm5vaXNlU3VwcHJlc3Npb25FbmFibGVkLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSB0cnVlKQoKICAgIHZhciBjYWxsc2lnblRleHQgYnkgcmVtZW1iZXIoY2FsbHNpZ24pIHsgbXV0YWJsZVN0YXRlT2YoY2FsbHNpZ24pIH0KICAgIHZhciBzbGlkZXJWYWx1ZSBieSByZW1lbWJlcihtaWNHYWluKSB7IG11dGFibGVTdGF0ZU9mKG1pY0dhaW4pIH0KCiAgICBDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAudmVydGljYWxTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKQogICAgICAgICAgICAucGFkZGluZygxNi5kcCkKICAgICkgewogICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uQmFjaykgewogICAgICAgICAgICBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jb21tb25fYmFjaykpCiAgICAgICAgfQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc190aXRsZSksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTGFyZ2UKICAgICAgICApCgogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgyNC5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX2xhbmd1YWdlKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0KICAgICAgICApCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDguZHApKQogICAgICAgIFJvdyhtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3Muc2V0TGFuZ3VhZ2UoImJuIikKICAgICAgICAgICAgICAgICAgICAgICAgQXBwQ29tcGF0RGVsZWdhdGUuc2V0QXBwbGljYXRpb25Mb2NhbGVzKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWxlTGlzdENvbXBhdC5mb3JMYW5ndWFnZVRhZ3MoImJuIikKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBsYW5ndWFnZUJ1dHRvbkNvbG9ycyhzZWxlY3RlZCA9IGxhbmd1YWdlID09ICJibiIpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfbGFuZ3VhZ2VfYm4pKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoNC5kcCkpCiAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3Muc2V0TGFuZ3VhZ2UoImVuIikKICAgICAgICAgICAgICAgICAgICAgICAgQXBwQ29tcGF0RGVsZWdhdGUuc2V0QXBwbGljYXRpb25Mb2NhbGVzKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWxlTGlzdENvbXBhdC5mb3JMYW5ndWFnZVRhZ3MoImVuIikKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBsYW5ndWFnZUJ1dHRvbkNvbG9ycyhzZWxlY3RlZCA9IGxhbmd1YWdlID09ICJlbiIpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfbGFuZ3VhZ2VfZW4pKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMjQuZHApKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19jYWxsc2lnbiksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBjYWxsc2lnblRleHQsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IGNhbGxzaWduVGV4dCA9IGl0IH0sCiAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19jYWxsc2lnbl9oaW50KSkgfSwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICApCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDguZHApKQogICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7IHNldHRpbmdzLnNldENhbGxzaWduKGNhbGxzaWduVGV4dCkgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBlbmFibGVkID0gY2FsbHNpZ25UZXh0LmlzTm90QmxhbmsoKSAmJiBjYWxsc2lnblRleHQgIT0gY2FsbHNpZ24KICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfY2FsbHNpZ25fc2F2ZSkpCiAgICAgICAgfQoKICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMjQuZHApKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19taWNfZ2FpbiksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtCiAgICAgICAgKQogICAgICAgIFNsaWRlcigKICAgICAgICAgICAgdmFsdWUgPSBzbGlkZXJWYWx1ZSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgc2xpZGVyVmFsdWUgPSBpdCB9LAogICAgICAgICAgICB2YWx1ZVJhbmdlID0gMC41Zi4uMy4wZiwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZUZpbmlzaGVkID0gewogICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsgc2V0dGluZ3Muc2V0TWljR2FpbihzbGlkZXJWYWx1ZSkgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSAiJS4xZiIuZm9ybWF0KHNsaWRlclZhbHVlKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bQogICAgICAgICkKCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDE2LmRwKSkKICAgICAgICBTZXR0aW5nU3dpdGNoUm93KAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX3NwZWFrZXJfbW9kZSksCiAgICAgICAgICAgIHZhbHVlVGV4dCA9IHN0cmluZ1Jlc291cmNlKAogICAgICAgICAgICAgICAgaWYgKHNwZWFrZXJNb2RlKSBSLnN0cmluZy5zZXR0aW5nc19zcGVha2VyX29uIGVsc2UgUi5zdHJpbmcuc2V0dGluZ3NfZWFycGllY2UKICAgICAgICAgICAgKSwKICAgICAgICAgICAgY2hlY2tlZCA9IHNwZWFrZXJNb2RlLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggeyBzZXR0aW5ncy5zZXRTcGVha2VyTW9kZShpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIFNldHRpbmdTd2l0Y2hSb3coCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3Nfdm9sdW1lX3B0dCksCiAgICAgICAgICAgIHZhbHVlVGV4dCA9ICIiLAogICAgICAgICAgICBjaGVja2VkID0gdm9sdW1lUHR0RW5hYmxlZCwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsgc2V0dGluZ3Muc2V0Vm9sdW1lUHR0RW5hYmxlZChpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIFNldHRpbmdTd2l0Y2hSb3coCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3Nfcm9nZXJfYmVlcCksCiAgICAgICAgICAgIHZhbHVlVGV4dCA9ICIiLAogICAgICAgICAgICBjaGVja2VkID0gcm9nZXJCZWVwRW5hYmxlZCwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsgc2V0dGluZ3Muc2V0Um9nZXJCZWVwRW5hYmxlZChpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIFNldHRpbmdTd2l0Y2hSb3coCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfZWNob19jYW5jZWxsYXRpb24pLAogICAgICAgICAgICB2YWx1ZVRleHQgPSAiIiwKICAgICAgICAgICAgY2hlY2tlZCA9IGVjaG9DYW5jZWxsYXRpb25FbmFibGVkLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggeyBzZXR0aW5ncy5zZXRFY2hvQ2FuY2VsbGF0aW9uRW5hYmxlZChpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIFNldHRpbmdTd2l0Y2hSb3coCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3Nfbm9pc2Vfc3VwcHJlc3Npb24pLAogICAgICAgICAgICB2YWx1ZVRleHQgPSAiIiwKICAgICAgICAgICAgY2hlY2tlZCA9IG5vaXNlU3VwcHJlc3Npb25FbmFibGVkLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggeyBzZXR0aW5ncy5zZXROb2lzZVN1cHByZXNzaW9uRW5hYmxlZChpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgKQoKICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMTYuZHApKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19hdWRpb19lbmdpbmUpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLAogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgICAgICkKCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDI0LmRwKSkKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYWJvdXRfdGl0bGUpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bQogICAgICAgICkKICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoOC5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnNldHRpbmdzX2Fib3V0X3ZlcnNpb24pLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtCiAgICAgICAgKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19hYm91dF9kZXZlbG9wZXIpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtCiAgICAgICAgKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZXR0aW5nc19hYm91dF9ub19hZHMpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2V0dGluZ3NfYWJvdXRfbGltaXRhdGlvbnMpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgxNi5kcCkpCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIGxhbmd1YWdlQnV0dG9uQ29sb3JzKHNlbGVjdGVkOiBCb29sZWFuKSA9IGlmIChzZWxlY3RlZCkgewogICAgQnV0dG9uRGVmYXVsdHMuYnV0dG9uQ29sb3JzKCkKfSBlbHNlIHsKICAgIEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycygKICAgICAgICBjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZVZhcmlhbnQsCiAgICAgICAgY29udGVudENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICApCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFNldHRpbmdTd2l0Y2hSb3coCiAgICBsYWJlbDogU3RyaW5nLAogICAgdmFsdWVUZXh0OiBTdHJpbmcsCiAgICBjaGVja2VkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdAopIHsKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAucGFkZGluZyh2ZXJ0aWNhbCA9IDguZHApLAogICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICkgewogICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gbGFiZWwsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSkKICAgICAgICAgICAgaWYgKHZhbHVlVGV4dC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHZhbHVlVGV4dCwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU3dpdGNoKGNoZWNrZWQgPSBjaGVja2VkLCBvbkNoZWNrZWRDaGFuZ2UgPSBvbkNoZWNrZWRDaGFuZ2UpCiAgICB9Cn0K
+package com.mehedi364.radiolink.ui.screens
+
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Slider
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.core.os.LocaleListCompat
+import com.mehedi364.radiolink.R
+import com.mehedi364.radiolink.data.AppState
+import kotlinx.coroutines.launch
+
+@Composable
+fun SettingsScreen(appState: AppState, onBack: () -> Unit) {
+    val scope = rememberCoroutineScope()
+    val settings = appState.settings
+
+    val language by settings.language.collectAsState(initial = "bn")
+    val callsign by settings.callsign.collectAsState(initial = "WAFA RadioLink")
+    val micGain by settings.micGain.collectAsState(initial = 1.0f)
+    val speakerMode by settings.speakerMode.collectAsState(initial = true)
+    val volumePttEnabled by settings.volumePttEnabled.collectAsState(initial = true)
+    val rogerBeepEnabled by settings.rogerBeepEnabled.collectAsState(initial = true)
+    val echoCancellationEnabled by settings.echoCancellationEnabled.collectAsState(initial = true)
+    val noiseSuppressionEnabled by settings.noiseSuppressionEnabled.collectAsState(initial = true)
+
+    var callsignText by remember(callsign) { mutableStateOf(callsign) }
+    var sliderValue by remember(micGain) { mutableStateOf(micGain) }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(16.dp)
+    ) {
+        TextButton(onClick = onBack) {
+            Text(text = stringResource(R.string.common_back))
+        }
+        Text(
+            text = stringResource(R.string.settings_title),
+            style = MaterialTheme.typography.titleLarge
+        )
+
+        Spacer(modifier = Modifier.height(24.dp))
+        Text(
+            text = stringResource(R.string.settings_language),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        Row(modifier = Modifier.fillMaxWidth()) {
+            Button(
+                onClick = {
+                    scope.launch {
+                        settings.setLanguage("bn")
+                        AppCompatDelegate.setApplicationLocales(
+                            LocaleListCompat.forLanguageTags("bn")
+                        )
+                    }
+                },
+                colors = languageButtonColors(selected = language == "bn"),
+                modifier = Modifier.weight(1f)
+            ) {
+                Text(text = stringResource(R.string.settings_language_bn))
+            }
+            Spacer(modifier = Modifier.padding(4.dp))
+            Button(
+                onClick = {
+                    scope.launch {
+                        settings.setLanguage("en")
+                        AppCompatDelegate.setApplicationLocales(
+                            LocaleListCompat.forLanguageTags("en")
+                        )
+                    }
+                },
+                colors = languageButtonColors(selected = language == "en"),
+                modifier = Modifier.weight(1f)
+            ) {
+                Text(text = stringResource(R.string.settings_language_en))
+            }
+        }
+
+        Spacer(modifier = Modifier.height(24.dp))
+        Text(
+            text = stringResource(R.string.settings_callsign),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        OutlinedTextField(
+            value = callsignText,
+            onValueChange = { callsignText = it },
+            label = { Text(text = stringResource(R.string.settings_callsign_hint)) },
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth()
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        Button(
+            onClick = {
+                scope.launch { settings.setCallsign(callsignText) }
+            },
+            enabled = callsignText.isNotBlank() && callsignText != callsign
+        ) {
+            Text(text = stringResource(R.string.settings_callsign_save))
+        }
+
+        Spacer(modifier = Modifier.height(24.dp))
+        Text(
+            text = stringResource(R.string.settings_mic_gain),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Slider(
+            value = sliderValue,
+            onValueChange = { sliderValue = it },
+            valueRange = 0.5f..3.0f,
+            onValueChangeFinished = {
+                scope.launch { settings.setMicGain(sliderValue) }
+            },
+            modifier = Modifier.fillMaxWidth()
+        )
+        Text(
+            text = "%.1f".format(sliderValue),
+            style = MaterialTheme.typography.bodyMedium
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+        SettingSwitchRow(
+            label = stringResource(R.string.settings_speaker_mode),
+            valueText = stringResource(
+                if (speakerMode) R.string.settings_speaker_on else R.string.settings_earpiece
+            ),
+            checked = speakerMode,
+            onCheckedChange = {
+                scope.launch { settings.setSpeakerMode(it) }
+            }
+        )
+        SettingSwitchRow(
+            label = stringResource(R.string.settings_volume_ptt),
+            valueText = "",
+            checked = volumePttEnabled,
+            onCheckedChange = {
+                scope.launch { settings.setVolumePttEnabled(it) }
+            }
+        )
+        SettingSwitchRow(
+            label = stringResource(R.string.settings_roger_beep),
+            valueText = "",
+            checked = rogerBeepEnabled,
+            onCheckedChange = {
+                scope.launch { settings.setRogerBeepEnabled(it) }
+            }
+        )
+        SettingSwitchRow(
+            label = stringResource(R.string.settings_echo_cancellation),
+            valueText = "",
+            checked = echoCancellationEnabled,
+            onCheckedChange = {
+                scope.launch { settings.setEchoCancellationEnabled(it) }
+            }
+        )
+        SettingSwitchRow(
+            label = stringResource(R.string.settings_noise_suppression),
+            valueText = "",
+            checked = noiseSuppressionEnabled,
+            onCheckedChange = {
+                scope.launch { settings.setNoiseSuppressionEnabled(it) }
+            }
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+        Text(
+            text = stringResource(R.string.settings_audio_engine),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+
+        Spacer(modifier = Modifier.height(24.dp))
+        Text(
+            text = stringResource(R.string.settings_about_title),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        Text(
+            text = stringResource(R.string.settings_about_version),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Text(
+            text = stringResource(R.string.settings_about_developer),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Text(
+            text = stringResource(R.string.settings_about_no_ads),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+        Text(
+            text = stringResource(R.string.settings_about_limitations),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Spacer(modifier = Modifier.height(16.dp))
+    }
+}
+
+@Composable
+private fun languageButtonColors(selected: Boolean) = if (selected) {
+    ButtonDefaults.buttonColors()
+} else {
+    ButtonDefaults.buttonColors(
+        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+        contentColor = MaterialTheme.colorScheme.onSurfaceVariant
+    )
+}
+
+@Composable
+private fun SettingSwitchRow(
+    label: String,
+    valueText: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = label, style = MaterialTheme.typography.bodyLarge)
+            if (valueText.isNotEmpty()) {
+                Text(
+                    text = valueText,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+        Switch(checked = checked, onCheckedChange = onCheckedChange)
+    }
+}
