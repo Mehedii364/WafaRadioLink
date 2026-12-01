@@ -1,1 +1,159 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5uZXQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUGFja2V0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBidWlsZFBhcnNlUm91bmRUcmlwUHJlc2VydmVzQWxsRmllbGRzKCkgewogICAgICAgIHZhbCBwYXlsb2FkID0gYnl0ZUFycmF5T2YoMSwgMiwgMywgNCwgNSkKICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICB0eXBlID0gUGFja2V0LlRZUEVfQVVESU8sCiAgICAgICAgICAgIGNoYW5uZWwgPSA3LAogICAgICAgICAgICBzZW5kZXJJZCA9ICJkZXZpY2UtdXVpZC0xMjM0IiwKICAgICAgICAgICAgc2VxID0gMTIzNDU2Nzg5TCwKICAgICAgICAgICAgZmxhZ3MgPSBQYWNrZXQuRkxBR19FTkNSWVBURUQgb3IgUGFja2V0LkZMQUdfT1BVUywKICAgICAgICAgICAgcGF5bG9hZCA9IHBheWxvYWQKICAgICAgICApCiAgICAgICAgdmFsIHBhcnNlZCA9IFBhY2tldC5wYXJzZShwYWNrZXQsIHBhY2tldC5zaXplKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhY2tldC5UWVBFX0FVRElPLCBwYXJzZWQudHlwZSkKICAgICAgICBhc3NlcnRFcXVhbHMoNywgcGFyc2VkLmNoYW5uZWwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCI2NDY1NzY2OTYzNjUyZDc1IiwgcGFyc2VkLnNlbmRlcklkKQogICAgICAgIGFzc2VydEVxdWFscygxMjM0NTY3ODlMLCBwYXJzZWQuc2VxKQogICAgICAgIGFzc2VydEVxdWFscyhQYWNrZXQuRkxBR19FTkNSWVBURUQgb3IgUGFja2V0LkZMQUdfT1BVUywgcGFyc2VkLmZsYWdzKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKHBheWxvYWQsIHBhcnNlZC5wYXlsb2FkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYmFkTWFnaWNSZWplY3RlZCgpIHsKICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgImRldmljZS11dWlkLTEyMzQiLCAxTCwgMCwgYnl0ZUFycmF5T2YoOSkKICAgICAgICApCiAgICAgICAgcGFja2V0WzBdID0gMHgwMAogICAgICAgIGFzc2VydE51bGwoUGFja2V0LnBhcnNlKHBhY2tldCwgcGFja2V0LnNpemUpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYmFkVmVyc2lvblJlamVjdGVkKCkgewogICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgIFBhY2tldC5UWVBFX0FVRElPLCAxLCAiZGV2aWNlLXV1aWQtMTIzNCIsIDFMLCAwLCBieXRlQXJyYXlPZig5KQogICAgICAgICkKICAgICAgICBwYWNrZXRbMV0gPSAweDAyCiAgICAgICAgYXNzZXJ0TnVsbChQYWNrZXQucGFyc2UocGFja2V0LCBwYWNrZXQuc2l6ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0cnVuY2F0ZWRQYWNrZXRSZWplY3RlZCgpIHsKICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgImRldmljZS11dWlkLTEyMzQiLCAxTCwgMCwgYnl0ZUFycmF5T2YoMSwgMiwgMywgNCkKICAgICAgICApCiAgICAgICAgLy8gSGVhZGVyIHNheXMgNCBwYXlsb2FkIGJ5dGVzOyBvbmx5IDIgYXJlIHByZXNlbnQuCiAgICAgICAgYXNzZXJ0TnVsbChQYWNrZXQucGFyc2UocGFja2V0LCBQYWNrZXQuSEVBREVSX1NJWkUgKyAyKSkKICAgICAgICAvLyBTaG9ydGVyIHRoYW4gdGhlIGhlYWRlciBpdHNlbGYuCiAgICAgICAgYXNzZXJ0TnVsbChQYWNrZXQucGFyc2UocGFja2V0LCAxMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBlbXB0eVBheWxvYWRSb3VuZFRyaXAoKSB7CiAgICAgICAgdmFsIHBhY2tldCA9IFBhY2tldC5idWlsZCgKICAgICAgICAgICAgUGFja2V0LlRZUEVfU09TLCAwLCAiZGV2aWNlLXV1aWQtMTIzNCIsIDQyTCwgMCwgYnl0ZUFycmF5T2YoKQogICAgICAgICkKICAgICAgICB2YWwgcGFyc2VkID0gUGFja2V0LnBhcnNlKHBhY2tldCwgcGFja2V0LnNpemUpISEKICAgICAgICBhc3NlcnRFcXVhbHMoUGFja2V0LlRZUEVfU09TLCBwYXJzZWQudHlwZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgcGFyc2VkLmNoYW5uZWwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQyTCwgcGFyc2VkLnNlcSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgcGFyc2VkLnBheWxvYWQuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRlZmF1bHRUdGxJc01heFR0bCgpIHsKICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgImRldmljZS11dWlkLTEyMzQiLCAxTCwgMCwgYnl0ZUFycmF5T2YoOSkKICAgICAgICApCiAgICAgICAgdmFsIHBhcnNlZCA9IFBhY2tldC5wYXJzZShwYWNrZXQsIHBhY2tldC5zaXplKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhY2tldC5NQVhfVFRMLCBwYXJzZWQudHRsKQogICAgICAgIGFzc2VydEVxdWFscygwLCBQYWNrZXQuaG9wc09mKHBhcnNlZCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0dGxSb3VuZFRyaXBBbmRIb3BDb3VudCgpIHsKICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgImRldmljZS11dWlkLTEyMzQiLCA3TCwKICAgICAgICAgICAgUGFja2V0LkZMQUdfUkVMQVlBQkxFLCBieXRlQXJyYXlPZig5KSwgdHRsID0gMgogICAgICAgICkKICAgICAgICB2YWwgcGFyc2VkID0gUGFja2V0LnBhcnNlKHBhY2tldCwgcGFja2V0LnNpemUpISEKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcGFyc2VkLnR0bCkKICAgICAgICBhc3NlcnRFcXVhbHMoUGFja2V0LkZMQUdfUkVMQVlBQkxFLCBwYXJzZWQuZmxhZ3MpCiAgICAgICAgLy8gU2VudCB3aXRoIFRUTCAzLCBub3cgYXQgVFRMIDI6IG9uZSByZWxheSBob3AgdGFrZW4uCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIFBhY2tldC5ob3BzT2YocGFyc2VkKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHdpdGhUdGxSZXdyaXRlc09ubHlUaGVUdGxCeXRlKCkgewogICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgIFBhY2tldC5UWVBFX0FVRElPLCA3LCAiZGV2aWNlLXV1aWQtMTIzNCIsIDEyMzQ1Njc4OUwsCiAgICAgICAgICAgIFBhY2tldC5GTEFHX0VOQ1JZUFRFRCBvciBQYWNrZXQuRkxBR19PUFVTIG9yIFBhY2tldC5GTEFHX1JFTEFZQUJMRSwKICAgICAgICAgICAgYnl0ZUFycmF5T2YoMSwgMiwgMywgNCwgNSkKICAgICAgICApCiAgICAgICAgdmFsIGRlY3JlbWVudGVkID0gUGFja2V0LndpdGhUdGwocGFja2V0LCAyKQogICAgICAgIGFzc2VydEVxdWFscyhwYWNrZXQuc2l6ZSwgZGVjcmVtZW50ZWQuc2l6ZSkKICAgICAgICAvLyBFdmVyeSBieXRlIGlkZW50aWNhbCBleGNlcHQgdGhlIFRUTCBieXRlIChpbmRleCAyMykuCiAgICAgICAgZm9yIChpIGluIHBhY2tldC5pbmRpY2VzKSB7CiAgICAgICAgICAgIGlmIChpID09IFBhY2tldC5UVExfSU5ERVgpIGNvbnRpbnVlCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhwYWNrZXRbaV0sIGRlY3JlbWVudGVkW2ldKQogICAgICAgIH0KICAgICAgICB2YWwgcGFyc2VkID0gUGFja2V0LnBhcnNlKGRlY3JlbWVudGVkLCBkZWNyZW1lbnRlZC5zaXplKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHBhcnNlZC50dGwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCI2NDY1NzY2OTYzNjUyZDc1IiwgcGFyc2VkLnNlbmRlcklkKQogICAgICAgIGFzc2VydEVxdWFscygxMjM0NTY3ODlMLCBwYXJzZWQuc2VxKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVBcnJheU9mKDEsIDIsIDMsIDQsIDUpLCBwYXJzZWQucGF5bG9hZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHdpdGhUdGxDbGFtcHNUb1JhbmdlKCkgewogICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgIFBhY2tldC5UWVBFX0FVRElPLCAxLCAiZGV2aWNlLXV1aWQtMTIzNCIsIDFMLCAwLCBieXRlQXJyYXlPZig5KQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoUGFja2V0Lk1BWF9UVEwsIFBhY2tldC5wYXJzZShQYWNrZXQud2l0aFR0bChwYWNrZXQsIDk5KSwgcGFja2V0LnNpemUpISEudHRsKQogICAgICAgIGFzc2VydEVxdWFscygwLCBQYWNrZXQucGFyc2UoUGFja2V0LndpdGhUdGwocGFja2V0LCAtNSksIHBhY2tldC5zaXplKSEhLnR0bCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGxlZ2FjeVBhY2tldEhhc05vSG9wSW5mb3JtYXRpb24oKSB7CiAgICAgICAgLy8gdjEuMC4wIHNlbmRlcnMgd3JvdGUgVFRMIGJ5dGUgMCBhbmQgbm8gcmVsYXkgZmxhZy4KICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgImRldmljZS11dWlkLTEyMzQiLCAxTCwgMCwgYnl0ZUFycmF5T2YoOSksIHR0bCA9IDAKICAgICAgICApCiAgICAgICAgdmFsIHBhcnNlZCA9IFBhY2tldC5wYXJzZShwYWNrZXQsIHBhY2tldC5zaXplKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHBhcnNlZC50dGwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHBhcnNlZC5mbGFncyBhbmQgUGFja2V0LkZMQUdfUkVMQVlBQkxFKQogICAgICAgIGFzc2VydEVxdWFscygwLCBQYWNrZXQuaG9wc09mKHBhcnNlZCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByaW5nUGFja2V0Um91bmRUcmlwKCkgewogICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgIFBhY2tldC5UWVBFX1JJTkcsIDUsICJkZXZpY2UtdXVpZC0xMjM0IiwgNzdMLAogICAgICAgICAgICBQYWNrZXQuRkxBR19SRUxBWUFCTEUsIEJ5dGVBcnJheSgwKQogICAgICAgICkKICAgICAgICB2YWwgcGFyc2VkID0gUGFja2V0LnBhcnNlKHBhY2tldCwgcGFja2V0LnNpemUpISEKICAgICAgICBhc3NlcnRFcXVhbHMoUGFja2V0LlRZUEVfUklORywgcGFyc2VkLnR5cGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIHBhcnNlZC5jaGFubmVsKQogICAgICAgIGFzc2VydEVxdWFscyg3N0wsIHBhcnNlZC5zZXEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHBhcnNlZC5wYXlsb2FkLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhY2tldC5NQVhfVFRMLCBwYXJzZWQudHRsKQogICAgICAgIGFzc2VydEVxdWFscygwLCBQYWNrZXQuaG9wc09mKHBhcnNlZCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzZW5kZXJJZEhleE1hdGNoZXNCdWlsZEFuZFBhcnNlKCkgewogICAgICAgIHZhbCBoZXggPSBQYWNrZXQuc2VuZGVySWRIZXgoImRldmljZS11dWlkLTEyMzQiKQogICAgICAgIHZhbCBwYWNrZXQgPSBQYWNrZXQuYnVpbGQoCiAgICAgICAgICAgIFBhY2tldC5UWVBFX0FVRElPLCAxLCAiZGV2aWNlLXV1aWQtMTIzNCIsIDFMLCAwLCBieXRlQXJyYXlPZig5KQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoaGV4LCBQYWNrZXQucGFyc2UocGFja2V0LCBwYWNrZXQuc2l6ZSkhIS5zZW5kZXJJZCkKICAgIH0KfQo=
+package com.mehedi364.radiolink.net
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class PacketTest {
+
+    @Test
+    fun buildParseRoundTripPreservesAllFields() {
+        val payload = byteArrayOf(1, 2, 3, 4, 5)
+        val packet = Packet.build(
+            type = Packet.TYPE_AUDIO,
+            channel = 7,
+            senderId = "device-uuid-1234",
+            seq = 123456789L,
+            flags = Packet.FLAG_ENCRYPTED or Packet.FLAG_OPUS,
+            payload = payload
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(Packet.TYPE_AUDIO, parsed.type)
+        assertEquals(7, parsed.channel)
+        assertEquals("6465766963652d75", parsed.senderId)
+        assertEquals(123456789L, parsed.seq)
+        assertEquals(Packet.FLAG_ENCRYPTED or Packet.FLAG_OPUS, parsed.flags)
+        assertArrayEquals(payload, parsed.payload)
+    }
+
+    @Test
+    fun badMagicRejected() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9)
+        )
+        packet[0] = 0x00
+        assertNull(Packet.parse(packet, packet.size))
+    }
+
+    @Test
+    fun badVersionRejected() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9)
+        )
+        packet[1] = 0x02
+        assertNull(Packet.parse(packet, packet.size))
+    }
+
+    @Test
+    fun truncatedPacketRejected() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(1, 2, 3, 4)
+        )
+        // Header says 4 payload bytes; only 2 are present.
+        assertNull(Packet.parse(packet, Packet.HEADER_SIZE + 2))
+        // Shorter than the header itself.
+        assertNull(Packet.parse(packet, 10))
+    }
+
+    @Test
+    fun emptyPayloadRoundTrip() {
+        val packet = Packet.build(
+            Packet.TYPE_SOS, 0, "device-uuid-1234", 42L, 0, byteArrayOf()
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(Packet.TYPE_SOS, parsed.type)
+        assertEquals(0, parsed.channel)
+        assertEquals(42L, parsed.seq)
+        assertEquals(0, parsed.payload.size)
+    }
+
+    @Test
+    fun defaultTtlIsMaxTtl() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9)
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(Packet.MAX_TTL, parsed.ttl)
+        assertEquals(0, Packet.hopsOf(parsed))
+    }
+
+    @Test
+    fun ttlRoundTripAndHopCount() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 7L,
+            Packet.FLAG_RELAYABLE, byteArrayOf(9), ttl = 2
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(2, parsed.ttl)
+        assertEquals(Packet.FLAG_RELAYABLE, parsed.flags)
+        // Sent with TTL 3, now at TTL 2: one relay hop taken.
+        assertEquals(1, Packet.hopsOf(parsed))
+    }
+
+    @Test
+    fun withTtlRewritesOnlyTheTtlByte() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 7, "device-uuid-1234", 123456789L,
+            Packet.FLAG_ENCRYPTED or Packet.FLAG_OPUS or Packet.FLAG_RELAYABLE,
+            byteArrayOf(1, 2, 3, 4, 5)
+        )
+        val decremented = Packet.withTtl(packet, 2)
+        assertEquals(packet.size, decremented.size)
+        // Every byte identical except the TTL byte (index 23).
+        for (i in packet.indices) {
+            if (i == Packet.TTL_INDEX) continue
+            assertEquals(packet[i], decremented[i])
+        }
+        val parsed = Packet.parse(decremented, decremented.size)!!
+        assertEquals(2, parsed.ttl)
+        assertEquals("6465766963652d75", parsed.senderId)
+        assertEquals(123456789L, parsed.seq)
+        assertArrayEquals(byteArrayOf(1, 2, 3, 4, 5), parsed.payload)
+    }
+
+    @Test
+    fun withTtlClampsToRange() {
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9)
+        )
+        assertEquals(Packet.MAX_TTL, Packet.parse(Packet.withTtl(packet, 99), packet.size)!!.ttl)
+        assertEquals(0, Packet.parse(Packet.withTtl(packet, -5), packet.size)!!.ttl)
+    }
+
+    @Test
+    fun legacyPacketHasNoHopInformation() {
+        // v1.0.0 senders wrote TTL byte 0 and no relay flag.
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9), ttl = 0
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(0, parsed.ttl)
+        assertEquals(0, parsed.flags and Packet.FLAG_RELAYABLE)
+        assertEquals(0, Packet.hopsOf(parsed))
+    }
+
+    @Test
+    fun ringPacketRoundTrip() {
+        val packet = Packet.build(
+            Packet.TYPE_RING, 5, "device-uuid-1234", 77L,
+            Packet.FLAG_RELAYABLE, ByteArray(0)
+        )
+        val parsed = Packet.parse(packet, packet.size)!!
+        assertEquals(Packet.TYPE_RING, parsed.type)
+        assertEquals(5, parsed.channel)
+        assertEquals(77L, parsed.seq)
+        assertEquals(0, parsed.payload.size)
+        assertEquals(Packet.MAX_TTL, parsed.ttl)
+        assertEquals(0, Packet.hopsOf(parsed))
+    }
+
+    @Test
+    fun senderIdHexMatchesBuildAndParse() {
+        val hex = Packet.senderIdHex("device-uuid-1234")
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "device-uuid-1234", 1L, 0, byteArrayOf(9)
+        )
+        assertEquals(hex, Packet.parse(packet, packet.size)!!.senderId)
+    }
+}
