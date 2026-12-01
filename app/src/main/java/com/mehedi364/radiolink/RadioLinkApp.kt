@@ -1,1 +1,90 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluawoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFwcENvbXBhdERlbGVnYXRlCmltcG9ydCBhbmRyb2lkeC5jb3JlLm9zLkxvY2FsZUxpc3RDb21wYXQKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmF1ZGlvLkF1ZGlvRW5naW5lCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpby5PcHVzQ29kZWMKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuQXBwU3RhdGUKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuU2V0dGluZ3NTdG9yZQppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuZ3VhcmQuR3VhcmREdXR5TWFuYWdlcgppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsubmV0LlBhY2tldAppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsub2ZmbGluZS5NZXNoUmVsYXkKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLm9mZmxpbmUuTnNkRGlzY292ZXJ5CmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lLk9mZmxpbmVTZXNzaW9uCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lLlVkcFZvaWNlVHJhbnNwb3J0CmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lLldpZmlEaXJlY3RNYW5hZ2VyCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUuQ2hhbm5lbFJlcG9zaXRvcnkKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLm9ubGluZS5GaXJlYmFzZVNpZ25hbGluZwppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsub25saW5lLlJvb21NYW5hZ2VyCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUuV2ViUnRjTWFuYWdlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5TdXBlcnZpc29ySm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCgpjbGFzcyBSYWRpb0xpbmtBcHAgOiBBcHBsaWNhdGlvbigpIHsKCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBfYXBwU3RhdGU6IEFwcFN0YXRlCiAgICB2YWwgYXBwU3RhdGU6IEFwcFN0YXRlIGdldCgpID0gX2FwcFN0YXRlCgogICAgcHJpdmF0ZSB2YWwgYXBwU2NvcGUgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5NYWluKQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZSgpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZSgpCgogICAgICAgIHZhbCBzZXR0aW5ncyA9IFNldHRpbmdzU3RvcmUoYXBwbGljYXRpb25Db250ZXh0KQogICAgICAgIHZhbCBhdWRpb0VuZ2luZSA9IEF1ZGlvRW5naW5lKGFwcGxpY2F0aW9uQ29udGV4dCkKICAgICAgICB2YWwgb3B1c0NvZGVjID0gT3B1c0NvZGVjKCkKICAgICAgICB2YWwgc2lnbmFsaW5nID0gRmlyZWJhc2VTaWduYWxpbmcoKQogICAgICAgIHZhbCB3ZWJSdGNNYW5hZ2VyID0gV2ViUnRjTWFuYWdlcihhcHBsaWNhdGlvbkNvbnRleHQsIHNpZ25hbGluZykKICAgICAgICB2YWwgY2hhbm5lbFJlcG9zaXRvcnkgPSBDaGFubmVsUmVwb3NpdG9yeShzaWduYWxpbmcpCiAgICAgICAgdmFsIHJvb21NYW5hZ2VyID0gUm9vbU1hbmFnZXIoKQogICAgICAgIHZhbCBsYW5UcmFuc3BvcnQgPSBVZHBWb2ljZVRyYW5zcG9ydCgpCiAgICAgICAgdmFsIHAycFRyYW5zcG9ydCA9IFVkcFZvaWNlVHJhbnNwb3J0KCkKICAgICAgICB2YWwgbnNkRGlzY292ZXJ5ID0gTnNkRGlzY292ZXJ5KGFwcGxpY2F0aW9uQ29udGV4dCkKICAgICAgICB2YWwgd2lmaURpcmVjdE1hbmFnZXIgPSBXaWZpRGlyZWN0TWFuYWdlcihhcHBsaWNhdGlvbkNvbnRleHQpCiAgICAgICAgLy8gT2ZmbGluZVNlc3Npb24gbmVlZHMgdGhlIGRldmljZSBpZCBhdCBjb25zdHJ1Y3Rpb24sIHNvIHJlc29sdmUgaXQKICAgICAgICAvLyBzeW5jaHJvbm91c2x5IG9uY2UgaGVyZSAoYSBEYXRhU3RvcmUgZmlyc3QgcmVhZDsgZW5zdXJlRGV2aWNlSWQgaXMKICAgICAgICAvLyBpZGVtcG90ZW50LCBzbyB0aGlzIGlzIHNhZmUgYW5kIGZhc3QpLgogICAgICAgIHZhbCBkZXZpY2VJZCA9IHJ1bkJsb2NraW5nKERpc3BhdGNoZXJzLklPKSB7IHNldHRpbmdzLmVuc3VyZURldmljZUlkKCkgfQogICAgICAgIC8vIE11bHRpLWhvcCByZWxheSArIGF1dG8tYnJpZGdlICh2MS4xLjApLiBUaGUgcmVsYXkgbmVlZHMgb3VyIG93bgogICAgICAgIC8vIHNlbmRlciBpZCBpbiBoZXggZm9ybSB0byByZWNvZ25pc2UgKGFuZCBub3QgcmUtYnJvYWRjYXN0KSBvdXIKICAgICAgICAvLyBvd24gcGFja2V0cy4KICAgICAgICB2YWwgbWVzaFJlbGF5ID0gTWVzaFJlbGF5KAogICAgICAgICAgICBsYW5UcmFuc3BvcnQsIHAycFRyYW5zcG9ydCwgUGFja2V0LnNlbmRlcklkSGV4KGRldmljZUlkKQogICAgICAgICkKICAgICAgICB2YWwgb2ZmbGluZVNlc3Npb24gPSBPZmZsaW5lU2Vzc2lvbigKICAgICAgICAgICAgYXVkaW9FbmdpbmUsCiAgICAgICAgICAgIG9wdXNDb2RlYywKICAgICAgICAgICAgbGFuVHJhbnNwb3J0LAogICAgICAgICAgICBwMnBUcmFuc3BvcnQsCiAgICAgICAgICAgIGRldmljZUlkCiAgICAgICAgKQogICAgICAgIHZhbCBndWFyZER1dHlNYW5hZ2VyID0gR3VhcmREdXR5TWFuYWdlcihzZXR0aW5ncykKICAgICAgICBfYXBwU3RhdGUgPSBBcHBTdGF0ZSgKICAgICAgICAgICAgc2V0dGluZ3MsCiAgICAgICAgICAgIGF1ZGlvRW5naW5lLAogICAgICAgICAgICBvcHVzQ29kZWMsCiAgICAgICAgICAgIHdlYlJ0Y01hbmFnZXIsCiAgICAgICAgICAgIHNpZ25hbGluZywKICAgICAgICAgICAgY2hhbm5lbFJlcG9zaXRvcnksCiAgICAgICAgICAgIHJvb21NYW5hZ2VyLAogICAgICAgICAgICBvZmZsaW5lU2Vzc2lvbiwKICAgICAgICAgICAgbnNkRGlzY292ZXJ5LAogICAgICAgICAgICB3aWZpRGlyZWN0TWFuYWdlciwKICAgICAgICAgICAgbWVzaFJlbGF5LAogICAgICAgICAgICBndWFyZER1dHlNYW5hZ2VyLAogICAgICAgICAgICBhcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICApCgogICAgICAgIGFwcFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBsYW5ndWFnZSA9IHNldHRpbmdzLmxhbmd1YWdlLmZpcnN0KCkKICAgICAgICAgICAgQXBwQ29tcGF0RGVsZWdhdGUuc2V0QXBwbGljYXRpb25Mb2NhbGVzKAogICAgICAgICAgICAgICAgTG9jYWxlTGlzdENvbXBhdC5mb3JMYW5ndWFnZVRhZ3MobGFuZ3VhZ2UpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package com.mehedi364.radiolink
+
+import android.app.Application
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
+import com.mehedi364.radiolink.audio.AudioEngine
+import com.mehedi364.radiolink.audio.OpusCodec
+import com.mehedi364.radiolink.data.AppState
+import com.mehedi364.radiolink.data.SettingsStore
+import com.mehedi364.radiolink.guard.GuardDutyManager
+import com.mehedi364.radiolink.net.Packet
+import com.mehedi364.radiolink.offline.MeshRelay
+import com.mehedi364.radiolink.offline.NsdDiscovery
+import com.mehedi364.radiolink.offline.OfflineSession
+import com.mehedi364.radiolink.offline.UdpVoiceTransport
+import com.mehedi364.radiolink.offline.WifiDirectManager
+import com.mehedi364.radiolink.online.ChannelRepository
+import com.mehedi364.radiolink.online.FirebaseSignaling
+import com.mehedi364.radiolink.online.RoomManager
+import com.mehedi364.radiolink.online.WebRtcManager
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+
+class RadioLinkApp : Application() {
+
+    private lateinit var _appState: AppState
+    val appState: AppState get() = _appState
+
+    private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+
+    override fun onCreate() {
+        super.onCreate()
+
+        val settings = SettingsStore(applicationContext)
+        val audioEngine = AudioEngine(applicationContext)
+        val opusCodec = OpusCodec()
+        val signaling = FirebaseSignaling()
+        val webRtcManager = WebRtcManager(applicationContext, signaling)
+        val channelRepository = ChannelRepository(signaling)
+        val roomManager = RoomManager()
+        val lanTransport = UdpVoiceTransport()
+        val p2pTransport = UdpVoiceTransport()
+        val nsdDiscovery = NsdDiscovery(applicationContext)
+        val wifiDirectManager = WifiDirectManager(applicationContext)
+        // OfflineSession needs the device id at construction, so resolve it
+        // synchronously once here (a DataStore first read; ensureDeviceId is
+        // idempotent, so this is safe and fast).
+        val deviceId = runBlocking(Dispatchers.IO) { settings.ensureDeviceId() }
+        // Multi-hop relay + auto-bridge (v1.1.0). The relay needs our own
+        // sender id in hex form to recognise (and not re-broadcast) our
+        // own packets.
+        val meshRelay = MeshRelay(
+            lanTransport, p2pTransport, Packet.senderIdHex(deviceId)
+        )
+        val offlineSession = OfflineSession(
+            audioEngine,
+            opusCodec,
+            lanTransport,
+            p2pTransport,
+            deviceId
+        )
+        val guardDutyManager = GuardDutyManager(settings)
+        _appState = AppState(
+            settings,
+            audioEngine,
+            opusCodec,
+            webRtcManager,
+            signaling,
+            channelRepository,
+            roomManager,
+            offlineSession,
+            nsdDiscovery,
+            wifiDirectManager,
+            meshRelay,
+            guardDutyManager,
+            applicationContext
+        )
+
+        appScope.launch {
+            val language = settings.language.first()
+            AppCompatDelegate.setApplicationLocales(
+                LocaleListCompat.forLanguageTags(language)
+            )
+        }
+    }
+}
