@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5uZXQKCmltcG9ydCBqYXZhLnNlY3VyaXR5LlNlY3VyZVJhbmRvbQppbXBvcnQgamF2YXguY3J5cHRvLkNpcGhlcgppbXBvcnQgamF2YXguY3J5cHRvLlNlY3JldEtleQppbXBvcnQgamF2YXguY3J5cHRvLlNlY3JldEtleUZhY3RvcnkKaW1wb3J0IGphdmF4LmNyeXB0by5zcGVjLkdDTVBhcmFtZXRlclNwZWMKaW1wb3J0IGphdmF4LmNyeXB0by5zcGVjLlBCRUtleVNwZWMKaW1wb3J0IGphdmF4LmNyeXB0by5zcGVjLlNlY3JldEtleVNwZWMKCi8qKgogKiBQcml2YXRlLXJvb20gdm9pY2UgZW5jcnlwdGlvbjogQUVTLTI1Ni1HQ00gd2l0aCBhIFBCS0RGMi1ITUFDLVNIQTI1NgogKiBkZXJpdmVkIGtleS4gVGhlIHJvb20gY29kZSAoNCBkaWdpdHMpIHBsdXMgYSByYW5kb20gc2FsdCBkZXJpdmUgdGhlIGtleTsKICogdGhlIHNhbHQgaXMgc2hhcmVkIG91dC1vZi1iYW5kIHdpdGggdGhlIHJvb20gY29kZSBieSB0aGUgcm9vbSBjcmVhdG9yLgogKi8Kb2JqZWN0IENyeXB0byB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBQQktERjJfQUxHT1JJVEhNID0gIlBCS0RGMldpdGhIbWFjU0hBMjU2IgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUEJLREYyX0lURVJBVElPTlMgPSAxMF8wMDAKICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9MRU5HVEhfQklUUyA9IDI1NgogICAgcHJpdmF0ZSBjb25zdCB2YWwgU0FMVF9MRU5HVEhfQllURVMgPSAxNgogICAgcHJpdmF0ZSBjb25zdCB2YWwgR0NNX0lWX0xFTkdUSF9CWVRFUyA9IDEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBHQ01fVEFHX0xFTkdUSF9CSVRTID0gMTI4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBDSVBIRVJfQUxHT1JJVEhNID0gIkFFUy9HQ00vTm9QYWRkaW5nIgoKICAgIHByaXZhdGUgdmFsIHNlY3VyZVJhbmRvbSA9IFNlY3VyZVJhbmRvbSgpCgogICAgLyoqIERlcml2ZXMgYSAyNTYtYml0IEFFUyBrZXkgZnJvbSBhIHJvb20gY29kZSBhbmQgc2FsdCAoUEJLREYyLUhNQUMtU0hBMjU2KS4gKi8KICAgIGZ1biBkZXJpdmVLZXkocm9vbUNvZGU6IFN0cmluZywgc2FsdDogQnl0ZUFycmF5KTogU2VjcmV0S2V5IHsKICAgICAgICB2YWwgc3BlYyA9IFBCRUtleVNwZWMocm9vbUNvZGUudG9DaGFyQXJyYXkoKSwgc2FsdCwgUEJLREYyX0lURVJBVElPTlMsIEtFWV9MRU5HVEhfQklUUykKICAgICAgICB2YWwgZmFjdG9yeSA9IFNlY3JldEtleUZhY3RvcnkuZ2V0SW5zdGFuY2UoUEJLREYyX0FMR09SSVRITSkKICAgICAgICB2YWwgZGVyaXZlZCA9IGZhY3RvcnkuZ2VuZXJhdGVTZWNyZXQoc3BlYykKICAgICAgICByZXR1cm4gU2VjcmV0S2V5U3BlYyhkZXJpdmVkLmVuY29kZWQsICJBRVMiKQogICAgfQoKICAgIC8qKiBHZW5lcmF0ZXMgMTYgcmFuZG9tIHNhbHQgYnl0ZXMuICovCiAgICBmdW4gZ2VuZXJhdGVTYWx0KCk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHNhbHQgPSBCeXRlQXJyYXkoU0FMVF9MRU5HVEhfQllURVMpCiAgICAgICAgc2VjdXJlUmFuZG9tLm5leHRCeXRlcyhzYWx0KQogICAgICAgIHJldHVybiBzYWx0CiAgICB9CgogICAgLyoqCiAgICAgKiBFbmNyeXB0cyB3aXRoIEFFUy0yNTYtR0NNLiBSZXR1cm5zIElWICgxMiBieXRlcykgfHwgY2lwaGVydGV4dCt0YWcuCiAgICAgKiBBIGZyZXNoIHJhbmRvbSBJViBpcyBnZW5lcmF0ZWQgZm9yIGV2ZXJ5IGNhbGwuCiAgICAgKi8KICAgIGZ1biBlbmNyeXB0KGtleTogU2VjcmV0S2V5LCBwbGFpbnRleHQ6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGl2ID0gQnl0ZUFycmF5KEdDTV9JVl9MRU5HVEhfQllURVMpCiAgICAgICAgc2VjdXJlUmFuZG9tLm5leHRCeXRlcyhpdikKICAgICAgICB2YWwgY2lwaGVyID0gQ2lwaGVyLmdldEluc3RhbmNlKENJUEhFUl9BTEdPUklUSE0pCiAgICAgICAgY2lwaGVyLmluaXQoQ2lwaGVyLkVOQ1JZUFRfTU9ERSwga2V5LCBHQ01QYXJhbWV0ZXJTcGVjKEdDTV9UQUdfTEVOR1RIX0JJVFMsIGl2KSkKICAgICAgICB2YWwgY2lwaGVydGV4dCA9IGNpcGhlci5kb0ZpbmFsKHBsYWludGV4dCkKICAgICAgICByZXR1cm4gaXYgKyBjaXBoZXJ0ZXh0CiAgICB9CgogICAgLyoqCiAgICAgKiBEZWNyeXB0cyBkYXRhIHByb2R1Y2VkIGJ5IFtlbmNyeXB0XS4gUmV0dXJucyBudWxsIG9uIGFueSBmYWlsdXJlCiAgICAgKiAoYmFkIGtleSwgdGFtcGVyZWQgZGF0YSwgbWFsZm9ybWVkIGlucHV0KS4gTmV2ZXIgdGhyb3dzLgogICAgICovCiAgICBmdW4gZGVjcnlwdChrZXk6IFNlY3JldEtleSwgZGF0YTogQnl0ZUFycmF5KTogQnl0ZUFycmF5PyB7CiAgICAgICAgLy8gTWluaW11bSBsZW5ndGg6IDEyLWJ5dGUgSVYgKyAxNi1ieXRlIEdDTSB0YWcgKGVtcHR5IHBsYWludGV4dCkuCiAgICAgICAgaWYgKGRhdGEuc2l6ZSA8IEdDTV9JVl9MRU5HVEhfQllURVMgKyBHQ01fVEFHX0xFTkdUSF9CSVRTIC8gOCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGl2ID0gZGF0YS5jb3B5T2ZSYW5nZSgwLCBHQ01fSVZfTEVOR1RIX0JZVEVTKQogICAgICAgICAgICB2YWwgY2lwaGVydGV4dCA9IGRhdGEuY29weU9mUmFuZ2UoR0NNX0lWX0xFTkdUSF9CWVRFUywgZGF0YS5zaXplKQogICAgICAgICAgICB2YWwgY2lwaGVyID0gQ2lwaGVyLmdldEluc3RhbmNlKENJUEhFUl9BTEdPUklUSE0pCiAgICAgICAgICAgIGNpcGhlci5pbml0KENpcGhlci5ERUNSWVBUX01PREUsIGtleSwgR0NNUGFyYW1ldGVyU3BlYyhHQ01fVEFHX0xFTkdUSF9CSVRTLCBpdikpCiAgICAgICAgICAgIGNpcGhlci5kb0ZpbmFsKGNpcGhlcnRleHQpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICB9Cn0K
+package com.mehedi364.radiolink.net
+
+import java.security.SecureRandom
+import javax.crypto.Cipher
+import javax.crypto.SecretKey
+import javax.crypto.SecretKeyFactory
+import javax.crypto.spec.GCMParameterSpec
+import javax.crypto.spec.PBEKeySpec
+import javax.crypto.spec.SecretKeySpec
+
+/**
+ * Private-room voice encryption: AES-256-GCM with a PBKDF2-HMAC-SHA256
+ * derived key. The room code (4 digits) plus a random salt derive the key;
+ * the salt is shared out-of-band with the room code by the room creator.
+ */
+object Crypto {
+    private const val PBKDF2_ALGORITHM = "PBKDF2WithHmacSHA256"
+    private const val PBKDF2_ITERATIONS = 10_000
+    private const val KEY_LENGTH_BITS = 256
+    private const val SALT_LENGTH_BYTES = 16
+    private const val GCM_IV_LENGTH_BYTES = 12
+    private const val GCM_TAG_LENGTH_BITS = 128
+    private const val CIPHER_ALGORITHM = "AES/GCM/NoPadding"
+
+    private val secureRandom = SecureRandom()
+
+    /** Derives a 256-bit AES key from a room code and salt (PBKDF2-HMAC-SHA256). */
+    fun deriveKey(roomCode: String, salt: ByteArray): SecretKey {
+        val spec = PBEKeySpec(roomCode.toCharArray(), salt, PBKDF2_ITERATIONS, KEY_LENGTH_BITS)
+        val factory = SecretKeyFactory.getInstance(PBKDF2_ALGORITHM)
+        val derived = factory.generateSecret(spec)
+        return SecretKeySpec(derived.encoded, "AES")
+    }
+
+    /** Generates 16 random salt bytes. */
+    fun generateSalt(): ByteArray {
+        val salt = ByteArray(SALT_LENGTH_BYTES)
+        secureRandom.nextBytes(salt)
+        return salt
+    }
+
+    /**
+     * Encrypts with AES-256-GCM. Returns IV (12 bytes) || ciphertext+tag.
+     * A fresh random IV is generated for every call.
+     */
+    fun encrypt(key: SecretKey, plaintext: ByteArray): ByteArray {
+        val iv = ByteArray(GCM_IV_LENGTH_BYTES)
+        secureRandom.nextBytes(iv)
+        val cipher = Cipher.getInstance(CIPHER_ALGORITHM)
+        cipher.init(Cipher.ENCRYPT_MODE, key, GCMParameterSpec(GCM_TAG_LENGTH_BITS, iv))
+        val ciphertext = cipher.doFinal(plaintext)
+        return iv + ciphertext
+    }
+
+    /**
+     * Decrypts data produced by [encrypt]. Returns null on any failure
+     * (bad key, tampered data, malformed input). Never throws.
+     */
+    fun decrypt(key: SecretKey, data: ByteArray): ByteArray? {
+        // Minimum length: 12-byte IV + 16-byte GCM tag (empty plaintext).
+        if (data.size < GCM_IV_LENGTH_BYTES + GCM_TAG_LENGTH_BITS / 8) return null
+        return try {
+            val iv = data.copyOfRange(0, GCM_IV_LENGTH_BYTES)
+            val ciphertext = data.copyOfRange(GCM_IV_LENGTH_BYTES, data.size)
+            val cipher = Cipher.getInstance(CIPHER_ALGORITHM)
+            cipher.init(Cipher.DECRYPT_MODE, key, GCMParameterSpec(GCM_TAG_LENGTH_BITS, iv))
+            cipher.doFinal(ciphertext)
+        } catch (e: Exception) {
+            null
+        }
+    }
+}
