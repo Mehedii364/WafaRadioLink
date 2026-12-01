@@ -1,1 +1,75 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uYW5kcm9pZCkKICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkKfQoKLy8gVGhlIEdvb2dsZSBTZXJ2aWNlcyBwbHVnaW4gb25seSBhcHBsaWVzIHdoZW4gYSBnb29nbGUtc2VydmljZXMuanNvbiBpcwovLyBwcmVzZW50LCBzbyB0aGUgcHJvamVjdCBzdGlsbCBidWlsZHMgd2l0aG91dCBGaXJlYmFzZSBjb25maWd1cmVkIChvbmxpbmUKLy8gbW9kZSB0aGVuIHNhZmVseSBuby1vcHMpLiBUaGUgcmVwbyBzaGlwcyBhIGNsZWFybHktbWFya2VkIHBsYWNlaG9sZGVyCi8vIGZpbGU7IHJlcGxhY2UgaXQgd2l0aCB0aGUgcmVhbCBvbmUgZnJvbSB5b3VyIEZpcmViYXNlIHByb2plY3QgKFNFVFVQLm1kKS4KaWYgKGZpbGUoImdvb2dsZS1zZXJ2aWNlcy5qc29uIikuZXhpc3RzKCkpIHsKICAgIGFwcGx5KHBsdWdpbiA9ICJjb20uZ29vZ2xlLmdtcy5nb29nbGUtc2VydmljZXMiKQp9CgphbmRyb2lkIHsKICAgIG5hbWVzcGFjZSA9ICJjb20ubWVoZWRpMzY0LnJhZGlvbGluayIKICAgIGNvbXBpbGVTZGsgPSAzNQoKICAgIGRlZmF1bHRDb25maWcgewogICAgICAgIGFwcGxpY2F0aW9uSWQgPSAiY29tLm1laGVkaTM2NC5yYWRpb2xpbmsiCiAgICAgICAgbWluU2RrID0gMjYKICAgICAgICB0YXJnZXRTZGsgPSAzNQogICAgICAgIHZlcnNpb25Db2RlID0gNAogICAgICAgIHZlcnNpb25OYW1lID0gIjEuMy4wIgogICAgICAgIHRlc3RJbnN0cnVtZW50YXRpb25SdW5uZXIgPSAiYW5kcm9pZHgudGVzdC5ydW5uZXIuQW5kcm9pZEpVbml0UnVubmVyIgogICAgfQoKICAgIGJ1aWxkVHlwZXMgewogICAgICAgIHJlbGVhc2UgewogICAgICAgICAgICBpc01pbmlmeUVuYWJsZWQgPSBmYWxzZQogICAgICAgICAgICBwcm9ndWFyZEZpbGVzKAogICAgICAgICAgICAgICAgZ2V0RGVmYXVsdFByb2d1YXJkRmlsZSgicHJvZ3VhcmQtYW5kcm9pZC1vcHRpbWl6ZS50eHQiKSwKICAgICAgICAgICAgICAgICJwcm9ndWFyZC1ydWxlcy5wcm8iCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgfQogICAga290bGluT3B0aW9ucyB7CiAgICAgICAganZtVGFyZ2V0ID0gIjE3IgogICAgfQogICAgYnVpbGRGZWF0dXJlcyB7CiAgICAgICAgY29tcG9zZSA9IHRydWUKICAgIH0KICAgIHBhY2thZ2luZyB7CiAgICAgICAgcmVzb3VyY2VzIHsKICAgICAgICAgICAgZXhjbHVkZXMgKz0gIi9NRVRBLUlORi97QUwyLjAsTEdQTDIuMX0iCiAgICAgICAgfQogICAgfQp9CgpkZXBlbmRlbmNpZXMgewogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb3JlLmt0eCkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguYXBwY29tcGF0KQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5rdHgpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmxpZmVjeWNsZS52aWV3bW9kZWwuY29tcG9zZSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzKQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UpCiAgICBpbXBsZW1lbnRhdGlvbihwbGF0Zm9ybShsaWJzLmNvbXBvc2UuYm9tKSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS51aSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS51aS5ncmFwaGljcykKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS51aS50b29saW5nLnByZXZpZXcpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UubWF0ZXJpYWwzKQogICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLmZvdW5kYXRpb24pCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UucnVudGltZSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMua290bGlueC5jb3JvdXRpbmVzLmFuZHJvaWQpCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLndlYnJ0YykKICAgIGltcGxlbWVudGF0aW9uKHBsYXRmb3JtKGxpYnMuZmlyZWJhc2UuYm9tKSkKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuZmlyZWJhc2UuZGF0YWJhc2Uua3R4KQogICAgdGVzdEltcGxlbWVudGF0aW9uKGxpYnMuanVuaXQpCiAgICB0ZXN0SW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LmNvcm91dGluZXMudGVzdCkKfQo=
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
+
+// The Google Services plugin only applies when a google-services.json is
+// present, so the project still builds without Firebase configured (online
+// mode then safely no-ops). The repo ships a clearly-marked placeholder
+// file; replace it with the real one from your Firebase project (SETUP.md).
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
+android {
+    namespace = "com.mehedi364.radiolink"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.mehedi364.radiolink"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 4
+        versionName = "1.3.0"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        compose = true
+    }
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.navigation.compose)
+    implementation(platform(libs.compose.bom))
+    implementation(libs.compose.ui)
+    implementation(libs.compose.ui.graphics)
+    implementation(libs.compose.ui.tooling.preview)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.runtime)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.webrtc)
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.database.ktx)
+    testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
+}
