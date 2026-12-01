@@ -1,1 +1,123 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5zZXJ2aWNlCgppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmFwcC5TZXJ2aWNlCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlNlcnZpY2VJbmZvCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXIKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuU2VydmljZUNvbXBhdAppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuTWFpbkFjdGl2aXR5CmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5SCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5SYWRpb0xpbmtBcHAKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuUmFkaW9Nb2RlCgpjbGFzcyBSYWRpb1NlcnZpY2UgOiBTZXJ2aWNlKCkgewoKICAgIG92ZXJyaWRlIGZ1biBvbkJpbmQoaW50ZW50OiBJbnRlbnQ/KTogSUJpbmRlcj8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCkKICAgICAgICBjcmVhdGVDaGFubmVsKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydENvbW1hbmQoaW50ZW50OiBJbnRlbnQ/LCBmbGFnczogSW50LCBzdGFydElkOiBJbnQpOiBJbnQgewogICAgICAgIHdoZW4gKGludGVudD8uYWN0aW9uKSB7CiAgICAgICAgICAgIEFDVElPTl9TVE9QIC0+IHsKICAgICAgICAgICAgICAgIHN0b3BGb3JlZ3JvdW5kKFNUT1BfRk9SRUdST1VORF9SRU1PVkUpCiAgICAgICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQUNUSU9OX1NUQVJUIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBub3RpZmljYXRpb24gPSBidWlsZE5vdGlmaWNhdGlvbigpCiAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI5KSB7CiAgICAgICAgICAgICAgICAgICAgU2VydmljZUNvbXBhdC5zdGFydEZvcmVncm91bmQoCiAgICAgICAgICAgICAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgICAgICAgICAgICAgIE5PVElGSUNBVElPTl9JRCwKICAgICAgICAgICAgICAgICAgICAgICAgbm90aWZpY2F0aW9uLAogICAgICAgICAgICAgICAgICAgICAgICBTZXJ2aWNlSW5mby5GT1JFR1JPVU5EX1NFUlZJQ0VfVFlQRV9NSUNST1BIT05FCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBzdGFydEZvcmVncm91bmQoTk9USUZJQ0FUSU9OX0lELCBub3RpZmljYXRpb24pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIFNUQVJUX1NUSUNLWQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUNoYW5uZWwoKSB7CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA8IDI2KSByZXR1cm4KICAgICAgICB2YWwgbWFuYWdlciA9IGdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5OT1RJRklDQVRJT05fU0VSVklDRSkgYXMgTm90aWZpY2F0aW9uTWFuYWdlcgogICAgICAgIHZhbCBjaGFubmVsID0gTm90aWZpY2F0aW9uQ2hhbm5lbCgKICAgICAgICAgICAgQ0hBTk5FTF9JRCwKICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLnNlcnZpY2VfY2hhbm5lbF9uYW1lKSwKICAgICAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0xPVwogICAgICAgICkKICAgICAgICBtYW5hZ2VyLmNyZWF0ZU5vdGlmaWNhdGlvbkNoYW5uZWwoY2hhbm5lbCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBidWlsZE5vdGlmaWNhdGlvbigpOiBOb3RpZmljYXRpb24gewogICAgICAgIHZhbCBhcHBTdGF0ZSA9IChhcHBsaWNhdGlvbiBhcyBSYWRpb0xpbmtBcHApLmFwcFN0YXRlCiAgICAgICAgdmFsIGNoYW5uZWxOdW1iZXIgPSBhcHBTdGF0ZS5jaGFubmVsLnZhbHVlCiAgICAgICAgdmFsIG1vZGVMYWJlbCA9IG1vZGVMYWJlbChhcHBTdGF0ZS5tb2RlLnZhbHVlKQoKICAgICAgICB2YWwgY29udGVudEludGVudCA9IFBlbmRpbmdJbnRlbnQuZ2V0QWN0aXZpdHkoCiAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIEludGVudCh0aGlzLCBNYWluQWN0aXZpdHk6OmNsYXNzLmphdmEpLAogICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVAogICAgICAgICkKICAgICAgICB2YWwgc3RvcEludGVudCA9IFBlbmRpbmdJbnRlbnQuZ2V0U2VydmljZSgKICAgICAgICAgICAgdGhpcywKICAgICAgICAgICAgMCwKICAgICAgICAgICAgSW50ZW50KHRoaXMsIFJhZGlvU2VydmljZTo6Y2xhc3MuamF2YSkuc2V0QWN0aW9uKEFDVElPTl9TVE9QKSwKICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRSBvciBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQKICAgICAgICApCgogICAgICAgIHJldHVybiBOb3RpZmljYXRpb25Db21wYXQuQnVpbGRlcih0aGlzLCBDSEFOTkVMX0lEKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKGFuZHJvaWQuUi5kcmF3YWJsZS5pY19idG5fc3BlYWtfbm93KQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKGdldFN0cmluZyhSLnN0cmluZy5zZXJ2aWNlX25vdGlmaWNhdGlvbl90aXRsZSkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dCgKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zZXJ2aWNlX25vdGlmaWNhdGlvbl90ZXh0LCBjaGFubmVsTnVtYmVyLCBtb2RlTGFiZWwpCiAgICAgICAgICAgICkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoY29udGVudEludGVudCkKICAgICAgICAgICAgLnNldE9uZ29pbmcodHJ1ZSkKICAgICAgICAgICAgLmFkZEFjdGlvbigKICAgICAgICAgICAgICAgIGFuZHJvaWQuUi5kcmF3YWJsZS5pY19tZW51X2Nsb3NlX2NsZWFyX2NhbmNlbCwKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zZXJ2aWNlX3N0b3ApLAogICAgICAgICAgICAgICAgc3RvcEludGVudAogICAgICAgICAgICApCiAgICAgICAgICAgIC5idWlsZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbW9kZUxhYmVsKG1vZGU6IFJhZGlvTW9kZSk6IFN0cmluZyA9IHdoZW4gKG1vZGUpIHsKICAgICAgICBSYWRpb01vZGUuT05MSU5FIC0+IGdldFN0cmluZyhSLnN0cmluZy5tb2RlX29ubGluZSkKICAgICAgICBSYWRpb01vZGUuT0ZGTElORV9MQU4gLT4gZ2V0U3RyaW5nKFIuc3RyaW5nLm1vZGVfd2lmaV9sYW4pCiAgICAgICAgUmFkaW9Nb2RlLk9GRkxJTkVfUDJQIC0+IGdldFN0cmluZyhSLnN0cmluZy5tb2RlX3dpZmlfZGlyZWN0KQogICAgICAgIFJhZGlvTW9kZS5PRkZMSU5FX0JSSURHRSAtPiBnZXRTdHJpbmcoUi5zdHJpbmcubW9kZV9icmlkZ2UpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEFDVElPTl9TVEFSVCA9ICJjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hY3Rpb24uU1RBUlQiCiAgICAgICAgY29uc3QgdmFsIEFDVElPTl9TVE9QID0gImNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmFjdGlvbi5TVE9QIgogICAgICAgIGNvbnN0IHZhbCBDSEFOTkVMX0lEID0gInJhZGlvbGlua19zZXJ2aWNlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE5PVElGSUNBVElPTl9JRCA9IDEKCiAgICAgICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBSYWRpb1NlcnZpY2U6OmNsYXNzLmphdmEpLnNldEFjdGlvbihBQ1RJT05fU1RBUlQpCiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjYpIHsKICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZShpbnRlbnQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjb250ZXh0LnN0YXJ0U2VydmljZShpbnRlbnQpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZ1biBzdG9wKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICAgICAgY29udGV4dC5zdG9wU2VydmljZShJbnRlbnQoY29udGV4dCwgUmFkaW9TZXJ2aWNlOjpjbGFzcy5qYXZhKSkKICAgICAgICB9CiAgICB9Cn0K
+package com.mehedi364.radiolink.service
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ServiceInfo
+import android.os.Build
+import android.os.IBinder
+import androidx.core.app.NotificationCompat
+import androidx.core.app.ServiceCompat
+import com.mehedi364.radiolink.MainActivity
+import com.mehedi364.radiolink.R
+import com.mehedi364.radiolink.RadioLinkApp
+import com.mehedi364.radiolink.data.RadioMode
+
+class RadioService : Service() {
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onCreate() {
+        super.onCreate()
+        createChannel()
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            ACTION_STOP -> {
+                stopForeground(STOP_FOREGROUND_REMOVE)
+                stopSelf()
+            }
+            ACTION_START -> {
+                val notification = buildNotification()
+                if (Build.VERSION.SDK_INT >= 29) {
+                    ServiceCompat.startForeground(
+                        this,
+                        NOTIFICATION_ID,
+                        notification,
+                        ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE
+                    )
+                } else {
+                    startForeground(NOTIFICATION_ID, notification)
+                }
+            }
+        }
+        return START_STICKY
+    }
+
+    private fun createChannel() {
+        if (Build.VERSION.SDK_INT < 26) return
+        val manager = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        val channel = NotificationChannel(
+            CHANNEL_ID,
+            getString(R.string.service_channel_name),
+            NotificationManager.IMPORTANCE_LOW
+        )
+        manager.createNotificationChannel(channel)
+    }
+
+    private fun buildNotification(): Notification {
+        val appState = (application as RadioLinkApp).appState
+        val channelNumber = appState.channel.value
+        val modeLabel = modeLabel(appState.mode.value)
+
+        val contentIntent = PendingIntent.getActivity(
+            this,
+            0,
+            Intent(this, MainActivity::class.java),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+        )
+        val stopIntent = PendingIntent.getService(
+            this,
+            0,
+            Intent(this, RadioService::class.java).setAction(ACTION_STOP),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+        )
+
+        return NotificationCompat.Builder(this, CHANNEL_ID)
+            .setSmallIcon(android.R.drawable.ic_btn_speak_now)
+            .setContentTitle(getString(R.string.service_notification_title))
+            .setContentText(
+                getString(R.string.service_notification_text, channelNumber, modeLabel)
+            )
+            .setContentIntent(contentIntent)
+            .setOngoing(true)
+            .addAction(
+                android.R.drawable.ic_menu_close_clear_cancel,
+                getString(R.string.service_stop),
+                stopIntent
+            )
+            .build()
+    }
+
+    private fun modeLabel(mode: RadioMode): String = when (mode) {
+        RadioMode.ONLINE -> getString(R.string.mode_online)
+        RadioMode.OFFLINE_LAN -> getString(R.string.mode_wifi_lan)
+        RadioMode.OFFLINE_P2P -> getString(R.string.mode_wifi_direct)
+        RadioMode.OFFLINE_BRIDGE -> getString(R.string.mode_bridge)
+    }
+
+    companion object {
+        const val ACTION_START = "com.mehedi364.radiolink.action.START"
+        const val ACTION_STOP = "com.mehedi364.radiolink.action.STOP"
+        const val CHANNEL_ID = "radiolink_service"
+        private const val NOTIFICATION_ID = 1
+
+        fun start(context: Context) {
+            val intent = Intent(context, RadioService::class.java).setAction(ACTION_START)
+            if (Build.VERSION.SDK_INT >= 26) {
+                context.startForegroundService(intent)
+            } else {
+                context.startService(intent)
+            }
+        }
+
+        fun stop(context: Context) {
+            context.stopService(Intent(context, RadioService::class.java))
+        }
+    }
+}
