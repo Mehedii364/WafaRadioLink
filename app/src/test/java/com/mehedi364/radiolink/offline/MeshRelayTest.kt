@@ -1,1 +1,179 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsubmV0LlBhY2tldAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCi8qKgogKiBVbml0IHRlc3RzIGZvciBbTWVzaFJlbGF5LmRlY2lkZV0g4oCUIHRoZSBwdXJlIHJlbGF5IGRlY2lzaW9uLCB0ZXN0ZWQKICogd2l0aG91dCBzb2NrZXRzLiBBIHNlcGFyYXRlIHNvY2tldC1sZXZlbCB0ZXN0CiAqIChbTWVzaFJlbGF5U29ja2V0VGVzdF0pIGNvdmVycyB0aGUgcmVhbCBtdWx0aWNhc3QgcGF0aCB3aGVuIHRoZQogKiBlbnZpcm9ubWVudCBzdXBwb3J0cyBtdWx0aWNhc3QgbG9vcGJhY2suCiAqLwpjbGFzcyBNZXNoUmVsYXlUZXN0IHsKCiAgICBwcml2YXRlIHZhbCBvd25IZXggPSBQYWNrZXQuc2VuZGVySWRIZXgoIm93bi1kZXZpY2UtdXVpZCIpCiAgICBwcml2YXRlIHZhbCBvdGhlckhleCA9IFBhY2tldC5zZW5kZXJJZEhleCgib3RoZXItZGV2aWNlLXV1aWQiKQoKICAgIHByaXZhdGUgZnVuIHJlbGF5KAogICAgICAgIHJlbGF5RW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgYnJpZGdlRW5hYmxlZDogQm9vbGVhbiA9IHRydWUKICAgICk6IE1lc2hSZWxheSB7CiAgICAgICAgLy8gVHJhbnNwb3J0cyBhcmUgbmV2ZXIgc3RhcnRlZCBoZXJlOyBkZWNpZGUoKSBuZXZlciB0b3VjaGVzIHRoZW0uCiAgICAgICAgcmV0dXJuIE1lc2hSZWxheShVZHBWb2ljZVRyYW5zcG9ydCgpLCBVZHBWb2ljZVRyYW5zcG9ydCgpLCBvd25IZXgpLmFwcGx5IHsKICAgICAgICAgICAgdGhpcy5yZWxheUVuYWJsZWQgPSByZWxheUVuYWJsZWQKICAgICAgICAgICAgdGhpcy5icmlkZ2VFbmFibGVkID0gYnJpZGdlRW5hYmxlZAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhdWRpb1BhY2tldCgKICAgICAgICBzZW5kZXJJZDogU3RyaW5nID0gIm90aGVyLWRldmljZS11dWlkIiwKICAgICAgICBzZXE6IExvbmcgPSAxTCwKICAgICAgICBmbGFnczogSW50ID0gUGFja2V0LkZMQUdfUkVMQVlBQkxFLAogICAgICAgIHR0bDogSW50ID0gUGFja2V0Lk1BWF9UVEwKICAgICk6IEJ5dGVBcnJheSA9IFBhY2tldC5idWlsZCgKICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgc2VuZGVySWQsIHNlcSwgZmxhZ3MsIGJ5dGVBcnJheU9mKDEwLCAyMCwgMzApLCB0dGwKICAgICkKCiAgICBwcml2YXRlIGZ1biB0dGxPZihyYXc6IEJ5dGVBcnJheSk6IEludCA9CiAgICAgICAgUGFja2V0LnBhcnNlKHJhdywgcmF3LnNpemUpISEudHRsCgogICAgQFRlc3QKICAgIGZ1biByZWxheWFibGVQYWNrZXRJc0JyaWRnZWRBbmRSZWJyb2FkY2FzdFdpdGhEZWNyZW1lbnRlZFR0bCgpIHsKICAgICAgICB2YWwgciA9IHJlbGF5KCkKICAgICAgICB2YWwgYWN0aW9ucyA9IHIuZGVjaWRlKGF1ZGlvUGFja2V0KCksIGZyb21MYW4gPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscygyLCBhY3Rpb25zLnNpemUpCiAgICAgICAgLy8gQnJpZGdlIHRvIHRoZSBvdGhlciBzZWdtZW50IGFuZCByZS1icm9hZGNhc3Qgb24gdGhlIHNhbWUgb25lLAogICAgICAgIC8vIGJvdGggd2l0aCBUVEwgZGVjcmVtZW50ZWQgYnkgZXhhY3RseSAxLgogICAgICAgIGFzc2VydFRydWUoYWN0aW9ucy5hbnkgeyBpdC5maXJzdCA9PSBNZXNoUmVsYXkuU2VnbWVudC5QMlAgJiYgdHRsT2YoaXQuc2Vjb25kKSA9PSAyIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShhY3Rpb25zLmFueSB7IGl0LmZpcnN0ID09IE1lc2hSZWxheS5TZWdtZW50LkxBTiAmJiB0dGxPZihpdC5zZWNvbmQpID09IDIgfSkKICAgICAgICAvLyBQYXlsb2FkIGFuZCBzZW5kZXIgaWRlbnRpdHkgc3Vydml2ZSB0aGUgcmVsYXkgdW50b3VjaGVkLgogICAgICAgIHZhbCBmb3J3YXJkZWQgPSBhY3Rpb25zLmZpcnN0KCkuc2Vjb25kCiAgICAgICAgdmFsIHBhcnNlZCA9IFBhY2tldC5wYXJzZShmb3J3YXJkZWQsIGZvcndhcmRlZC5zaXplKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKG90aGVySGV4LCBwYXJzZWQuc2VuZGVySWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFMLCBwYXJzZWQuc2VxKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2Y8Qnl0ZT4oMTAsIDIwLCAzMCksIHBhcnNlZC5wYXlsb2FkLnRvTGlzdCgpKQogICAgICAgIGFzc2VydEVxdWFscygxTCwgci5zdGF0cygpLnJlbGF5ZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBsZWdhY3lQYWNrZXRJc0JyaWRnZWRPbmx5TmV2ZXJSZWJyb2FkY2FzdCgpIHsKICAgICAgICB2YWwgciA9IHJlbGF5KCkKICAgICAgICAvLyB2MS4wLjAgcGFja2V0OiBubyByZWxheSBmbGFnLCBUVEwgYnl0ZSAwLgogICAgICAgIHZhbCBsZWdhY3kgPSBhdWRpb1BhY2tldChmbGFncyA9IDAsIHR0bCA9IDApCiAgICAgICAgdmFsIGFjdGlvbnMgPSByLmRlY2lkZShsZWdhY3ksIGZyb21MYW4gPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscygxLCBhY3Rpb25zLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1lc2hSZWxheS5TZWdtZW50LlAyUCwgYWN0aW9uc1swXS5maXJzdCkKICAgICAgICAvLyBCcmlkZ2VkIGJ5dGUtZm9yLWJ5dGU6IFRUTCBzdGF5cyAwLCBub3RoaW5nIHJld3JpdHRlbi4KICAgICAgICBhc3NlcnRUcnVlKGxlZ2FjeS5jb250ZW50RXF1YWxzKGFjdGlvbnNbMF0uc2Vjb25kKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMUwsIHIuc3RhdHMoKS5sZWdhY3lCcmlkZ2VkKQogICAgICAgIGFzc2VydEVxdWFscygwTCwgci5zdGF0cygpLnJlbGF5ZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBsZWdhY3lQYWNrZXRJc05vdEJyaWRnZWRXaGVuQnJpZGdlT2ZmKCkgewogICAgICAgIHZhbCByID0gcmVsYXkoYnJpZGdlRW5hYmxlZCA9IGZhbHNlKQogICAgICAgIHZhbCBhY3Rpb25zID0gci5kZWNpZGUoYXVkaW9QYWNrZXQoZmxhZ3MgPSAwLCB0dGwgPSAwKSwgZnJvbUxhbiA9IGZhbHNlKQogICAgICAgIGFzc2VydFRydWUoYWN0aW9ucy5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0dGxaZXJvUmVsYXlhYmxlUGFja2V0SXNEcm9wcGVkKCkgewogICAgICAgIHZhbCByID0gcmVsYXkoKQogICAgICAgIHZhbCBhY3Rpb25zID0gci5kZWNpZGUoYXVkaW9QYWNrZXQodHRsID0gMCksIGZyb21MYW4gPSB0cnVlKQogICAgICAgIGFzc2VydFRydWUoYWN0aW9ucy5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFMLCByLnN0YXRzKCkudHRsRXhwaXJlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGR1cGxpY2F0ZVBhY2tldElzRm9yd2FyZGVkT25seU9uY2UoKSB7CiAgICAgICAgdmFsIHIgPSByZWxheSgpCiAgICAgICAgdmFsIHBhY2tldCA9IGF1ZGlvUGFja2V0KCkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgci5kZWNpZGUocGFja2V0LCBmcm9tTGFuID0gdHJ1ZSkuc2l6ZSkKICAgICAgICAvLyBTYW1lIHBhY2tldCBhZ2FpbiDigJQgZnJvbSBlaXRoZXIgc2VnbWVudCDigJQgaXMgZHJvcHBlZC4KICAgICAgICBhc3NlcnRUcnVlKHIuZGVjaWRlKHBhY2tldCwgZnJvbUxhbiA9IHRydWUpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRUcnVlKHIuZGVjaWRlKHBhY2tldCwgZnJvbUxhbiA9IGZhbHNlKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDJMLCByLnN0YXRzKCkuZHVwbGljYXRlc0Ryb3BwZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBvd25QYWNrZXRJc0JyaWRnZWRCdXROZXZlclJlYnJvYWRjYXN0KCkgewogICAgICAgIHZhbCByID0gcmVsYXkoKQogICAgICAgIHZhbCBvd24gPSBhdWRpb1BhY2tldChzZW5kZXJJZCA9ICJvd24tZGV2aWNlLXV1aWQiKQogICAgICAgIHZhbCBhY3Rpb25zID0gci5kZWNpZGUob3duLCBmcm9tTGFuID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgYWN0aW9ucy5zaXplKQogICAgICAgIGFzc2VydEVxdWFscyhNZXNoUmVsYXkuU2VnbWVudC5QMlAsIGFjdGlvbnNbMF0uZmlyc3QpCiAgICAgICAgLy8gT3VyIG93biB2b2ljZSBjcm9zc2VzIHNlZ21lbnRzIHVuY2hhbmdlZCAoVFRMIHN0YXlzIDMpLgogICAgICAgIGFzc2VydEVxdWFscyhQYWNrZXQuTUFYX1RUTCwgdHRsT2YoYWN0aW9uc1swXS5zZWNvbmQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gb3duUGFja2V0SXNEcm9wcGVkV2hlbkJyaWRnZU9mZigpIHsKICAgICAgICB2YWwgciA9IHJlbGF5KGJyaWRnZUVuYWJsZWQgPSBmYWxzZSkKICAgICAgICB2YWwgb3duID0gYXVkaW9QYWNrZXQoc2VuZGVySWQgPSAib3duLWRldmljZS11dWlkIikKICAgICAgICBhc3NlcnRUcnVlKHIuZGVjaWRlKG93biwgZnJvbUxhbiA9IHRydWUpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlbGF5T2ZmU3RvcHNSZWJyb2FkY2FzdEJ1dE5vdEJyaWRnZSgpIHsKICAgICAgICB2YWwgciA9IHJlbGF5KHJlbGF5RW5hYmxlZCA9IGZhbHNlKQogICAgICAgIHZhbCBhY3Rpb25zID0gci5kZWNpZGUoYXVkaW9QYWNrZXQoKSwgZnJvbUxhbiA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGFjdGlvbnMuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoTWVzaFJlbGF5LlNlZ21lbnQuUDJQLCBhY3Rpb25zWzBdLmZpcnN0KQogICAgICAgIGFzc2VydEVxdWFscygyLCB0dGxPZihhY3Rpb25zWzBdLnNlY29uZCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBicmlkZ2VPZmZTdG9wc0JyaWRnZUJ1dE5vdFJlYnJvYWRjYXN0KCkgewogICAgICAgIHZhbCByID0gcmVsYXkoYnJpZGdlRW5hYmxlZCA9IGZhbHNlKQogICAgICAgIHZhbCBhY3Rpb25zID0gci5kZWNpZGUoYXVkaW9QYWNrZXQoKSwgZnJvbUxhbiA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGFjdGlvbnMuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoTWVzaFJlbGF5LlNlZ21lbnQuTEFOLCBhY3Rpb25zWzBdLmZpcnN0KQogICAgICAgIGFzc2VydEVxdWFscygyLCB0dGxPZihhY3Rpb25zWzBdLnNlY29uZCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBib3RoT2ZmRm9yd2FyZHNOb3RoaW5nKCkgewogICAgICAgIHZhbCByID0gcmVsYXkocmVsYXlFbmFibGVkID0gZmFsc2UsIGJyaWRnZUVuYWJsZWQgPSBmYWxzZSkKICAgICAgICBhc3NlcnRUcnVlKHIuZGVjaWRlKGF1ZGlvUGFja2V0KCksIGZyb21MYW4gPSB0cnVlKS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB1bmtub3duQnl0ZXNBcmVEcm9wcGVkKCkgewogICAgICAgIHZhbCByID0gcmVsYXkoKQogICAgICAgIGFzc2VydFRydWUoci5kZWNpZGUoYnl0ZUFycmF5T2YoMSwgMiwgMyksIGZyb21MYW4gPSB0cnVlKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShyLmRlY2lkZShCeXRlQXJyYXkoMjQpLCBmcm9tTGFuID0gZmFsc2UpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRocmVlSG9wQ2hhaW5FbmRzQXRUdGxaZXJvKCkgewogICAgICAgIC8vIFNpbXVsYXRlIEEgLT4gQiAtPiBDIC0+IEQ6IHRocmVlIHNlcGFyYXRlIHJlbGF5IG5vZGVzLCBlYWNoIHdpdGgKICAgICAgICAvLyBpdHMgb3duIGRlZHVwIGNhY2hlLCBleGFjdGx5IGxpa2UgdGhyZWUgcmVhbCBwaG9uZXMgaW4gYSBsaW5lLgogICAgICAgIHZhbCBub2RlQiA9IHJlbGF5KCkKICAgICAgICB2YWwgbm9kZUMgPSByZWxheSgpCiAgICAgICAgdmFsIG5vZGVEID0gcmVsYXkoKQogICAgICAgIHZhbCBub2RlRSA9IHJlbGF5KCkKCiAgICAgICAgdmFsIGZyb21BID0gYXVkaW9QYWNrZXQoKQogICAgICAgIHZhbCBob3AxID0gbm9kZUIuZGVjaWRlKGZyb21BLCBmcm9tTGFuID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgaG9wMS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygyLCB0dGxPZihob3AxLmZpcnN0IHsgaXQuZmlyc3QgPT0gTWVzaFJlbGF5LlNlZ21lbnQuTEFOIH0uc2Vjb25kKSkKCiAgICAgICAgdmFsIGhvcDFCeXRlcyA9IGhvcDEuZmlyc3QgeyBpdC5maXJzdCA9PSBNZXNoUmVsYXkuU2VnbWVudC5MQU4gfS5zZWNvbmQKICAgICAgICB2YWwgaG9wMiA9IG5vZGVDLmRlY2lkZShob3AxQnl0ZXMsIGZyb21MYW4gPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscygyLCBob3AyLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHR0bE9mKGhvcDIuZmlyc3QgeyBpdC5maXJzdCA9PSBNZXNoUmVsYXkuU2VnbWVudC5MQU4gfS5zZWNvbmQpKQoKICAgICAgICB2YWwgaG9wMkJ5dGVzID0gaG9wMi5maXJzdCB7IGl0LmZpcnN0ID09IE1lc2hSZWxheS5TZWdtZW50LkxBTiB9LnNlY29uZAogICAgICAgIHZhbCBob3AzID0gbm9kZUQuZGVjaWRlKGhvcDJCeXRlcywgZnJvbUxhbiA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGhvcDMuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgdHRsT2YoaG9wMy5maXJzdCB7IGl0LmZpcnN0ID09IE1lc2hSZWxheS5TZWdtZW50LkxBTiB9LnNlY29uZCkpCgogICAgICAgIC8vIFRUTCBpcyBub3cgMDogdGhlIGZvdXJ0aCBub2RlIGRyb3BzIGl0IOKAlCB0aGUgcGFja2V0IHdlbnQgZXhhY3RseQogICAgICAgIC8vIDMgaG9wcyBhbmQgbm8gZnVydGhlci4KICAgICAgICB2YWwgaG9wM0J5dGVzID0gaG9wMy5maXJzdCB7IGl0LmZpcnN0ID09IE1lc2hSZWxheS5TZWdtZW50LkxBTiB9LnNlY29uZAogICAgICAgIGFzc2VydFRydWUobm9kZUUuZGVjaWRlKGhvcDNCeXRlcywgZnJvbUxhbiA9IHRydWUpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMUwsIG5vZGVFLnN0YXRzKCkudHRsRXhwaXJlZCkKICAgIH0KfQo=
+package com.mehedi364.radiolink.offline
+
+import com.mehedi364.radiolink.net.Packet
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/**
+ * Unit tests for [MeshRelay.decide] — the pure relay decision, tested
+ * without sockets. A separate socket-level test
+ * ([MeshRelaySocketTest]) covers the real multicast path when the
+ * environment supports multicast loopback.
+ */
+class MeshRelayTest {
+
+    private val ownHex = Packet.senderIdHex("own-device-uuid")
+    private val otherHex = Packet.senderIdHex("other-device-uuid")
+
+    private fun relay(
+        relayEnabled: Boolean = true,
+        bridgeEnabled: Boolean = true
+    ): MeshRelay {
+        // Transports are never started here; decide() never touches them.
+        return MeshRelay(UdpVoiceTransport(), UdpVoiceTransport(), ownHex).apply {
+            this.relayEnabled = relayEnabled
+            this.bridgeEnabled = bridgeEnabled
+        }
+    }
+
+    private fun audioPacket(
+        senderId: String = "other-device-uuid",
+        seq: Long = 1L,
+        flags: Int = Packet.FLAG_RELAYABLE,
+        ttl: Int = Packet.MAX_TTL
+    ): ByteArray = Packet.build(
+        Packet.TYPE_AUDIO, 1, senderId, seq, flags, byteArrayOf(10, 20, 30), ttl
+    )
+
+    private fun ttlOf(raw: ByteArray): Int =
+        Packet.parse(raw, raw.size)!!.ttl
+
+    @Test
+    fun relayablePacketIsBridgedAndRebroadcastWithDecrementedTtl() {
+        val r = relay()
+        val actions = r.decide(audioPacket(), fromLan = true)
+        assertEquals(2, actions.size)
+        // Bridge to the other segment and re-broadcast on the same one,
+        // both with TTL decremented by exactly 1.
+        assertTrue(actions.any { it.first == MeshRelay.Segment.P2P && ttlOf(it.second) == 2 })
+        assertTrue(actions.any { it.first == MeshRelay.Segment.LAN && ttlOf(it.second) == 2 })
+        // Payload and sender identity survive the relay untouched.
+        val forwarded = actions.first().second
+        val parsed = Packet.parse(forwarded, forwarded.size)!!
+        assertEquals(otherHex, parsed.senderId)
+        assertEquals(1L, parsed.seq)
+        assertEquals(listOf<Byte>(10, 20, 30), parsed.payload.toList())
+        assertEquals(1L, r.stats().relayed)
+    }
+
+    @Test
+    fun legacyPacketIsBridgedOnlyNeverRebroadcast() {
+        val r = relay()
+        // v1.0.0 packet: no relay flag, TTL byte 0.
+        val legacy = audioPacket(flags = 0, ttl = 0)
+        val actions = r.decide(legacy, fromLan = true)
+        assertEquals(1, actions.size)
+        assertEquals(MeshRelay.Segment.P2P, actions[0].first)
+        // Bridged byte-for-byte: TTL stays 0, nothing rewritten.
+        assertTrue(legacy.contentEquals(actions[0].second))
+        assertEquals(1L, r.stats().legacyBridged)
+        assertEquals(0L, r.stats().relayed)
+    }
+
+    @Test
+    fun legacyPacketIsNotBridgedWhenBridgeOff() {
+        val r = relay(bridgeEnabled = false)
+        val actions = r.decide(audioPacket(flags = 0, ttl = 0), fromLan = false)
+        assertTrue(actions.isEmpty())
+    }
+
+    @Test
+    fun ttlZeroRelayablePacketIsDropped() {
+        val r = relay()
+        val actions = r.decide(audioPacket(ttl = 0), fromLan = true)
+        assertTrue(actions.isEmpty())
+        assertEquals(1L, r.stats().ttlExpired)
+    }
+
+    @Test
+    fun duplicatePacketIsForwardedOnlyOnce() {
+        val r = relay()
+        val packet = audioPacket()
+        assertEquals(2, r.decide(packet, fromLan = true).size)
+        // Same packet again — from either segment — is dropped.
+        assertTrue(r.decide(packet, fromLan = true).isEmpty())
+        assertTrue(r.decide(packet, fromLan = false).isEmpty())
+        assertEquals(2L, r.stats().duplicatesDropped)
+    }
+
+    @Test
+    fun ownPacketIsBridgedButNeverRebroadcast() {
+        val r = relay()
+        val own = audioPacket(senderId = "own-device-uuid")
+        val actions = r.decide(own, fromLan = true)
+        assertEquals(1, actions.size)
+        assertEquals(MeshRelay.Segment.P2P, actions[0].first)
+        // Our own voice crosses segments unchanged (TTL stays 3).
+        assertEquals(Packet.MAX_TTL, ttlOf(actions[0].second))
+    }
+
+    @Test
+    fun ownPacketIsDroppedWhenBridgeOff() {
+        val r = relay(bridgeEnabled = false)
+        val own = audioPacket(senderId = "own-device-uuid")
+        assertTrue(r.decide(own, fromLan = true).isEmpty())
+    }
+
+    @Test
+    fun relayOffStopsRebroadcastButNotBridge() {
+        val r = relay(relayEnabled = false)
+        val actions = r.decide(audioPacket(), fromLan = true)
+        assertEquals(1, actions.size)
+        assertEquals(MeshRelay.Segment.P2P, actions[0].first)
+        assertEquals(2, ttlOf(actions[0].second))
+    }
+
+    @Test
+    fun bridgeOffStopsBridgeButNotRebroadcast() {
+        val r = relay(bridgeEnabled = false)
+        val actions = r.decide(audioPacket(), fromLan = true)
+        assertEquals(1, actions.size)
+        assertEquals(MeshRelay.Segment.LAN, actions[0].first)
+        assertEquals(2, ttlOf(actions[0].second))
+    }
+
+    @Test
+    fun bothOffForwardsNothing() {
+        val r = relay(relayEnabled = false, bridgeEnabled = false)
+        assertTrue(r.decide(audioPacket(), fromLan = true).isEmpty())
+    }
+
+    @Test
+    fun unknownBytesAreDropped() {
+        val r = relay()
+        assertTrue(r.decide(byteArrayOf(1, 2, 3), fromLan = true).isEmpty())
+        assertTrue(r.decide(ByteArray(24), fromLan = false).isEmpty())
+    }
+
+    @Test
+    fun threeHopChainEndsAtTtlZero() {
+        // Simulate A -> B -> C -> D: three separate relay nodes, each with
+        // its own dedup cache, exactly like three real phones in a line.
+        val nodeB = relay()
+        val nodeC = relay()
+        val nodeD = relay()
+        val nodeE = relay()
+
+        val fromA = audioPacket()
+        val hop1 = nodeB.decide(fromA, fromLan = true)
+        assertEquals(2, hop1.size)
+        assertEquals(2, ttlOf(hop1.first { it.first == MeshRelay.Segment.LAN }.second))
+
+        val hop1Bytes = hop1.first { it.first == MeshRelay.Segment.LAN }.second
+        val hop2 = nodeC.decide(hop1Bytes, fromLan = true)
+        assertEquals(2, hop2.size)
+        assertEquals(1, ttlOf(hop2.first { it.first == MeshRelay.Segment.LAN }.second))
+
+        val hop2Bytes = hop2.first { it.first == MeshRelay.Segment.LAN }.second
+        val hop3 = nodeD.decide(hop2Bytes, fromLan = true)
+        assertEquals(2, hop3.size)
+        assertEquals(0, ttlOf(hop3.first { it.first == MeshRelay.Segment.LAN }.second))
+
+        // TTL is now 0: the fourth node drops it — the packet went exactly
+        // 3 hops and no further.
+        val hop3Bytes = hop3.first { it.first == MeshRelay.Segment.LAN }.second
+        assertTrue(nodeE.decide(hop3Bytes, fromLan = true).isEmpty())
+        assertEquals(1L, nodeE.stats().ttlExpired)
+    }
+}
