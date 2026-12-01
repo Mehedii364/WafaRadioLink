@@ -1,1 +1,205 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpbwoKaW1wb3J0IGFuZHJvaWQubWVkaWEuTWVkaWFDb2RlYwppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYUZvcm1hdAppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgoKLyoqCiAqIE9wdXMgZW5jb2RlL2RlY29kZSB0aHJvdWdoIHRoZSBkZXZpY2UncyBoYXJkd2FyZS9zb2Z0d2FyZSBNZWRpYUNvZGVjCiAqICgiYXVkaW8vb3B1cyIsIDE2IGtIeiBtb25vLCAyMCBrYnBzKS4gT25lIGZyYW1lID0gMjAgbXMgPSAzMjAgc2FtcGxlcwogKiA9IDY0MCBieXRlcyBvZiBQQ00xNi4KICoKICogT3B1cyBzdHJlYW1zIGNhcnJ5IGEgc3RhbmRhcmQgaWRlbnRpZmljYXRpb24gaGVhZGVyIChPcHVzSGVhZCkgdGhhdCB0aGUKICogZGVjb2RlciBuZWVkcyBiZWZvcmUgYW55IGF1ZGlvIHBhY2tldC4gQmVjYXVzZSBlbmNvZGVyIGFuZCBkZWNvZGVyIGxpdmUKICogb24gZGlmZmVyZW50IHBob25lcyBpbiB0aGlzIGFwcCwgdGhlIGRlY29kZXIgaXMgY29uZmlndXJlZCB3aXRoIGEKICogbG9jYWxseS1jb25zdHJ1Y3RlZCBzdGFuZGFyZCBPcHVzSGVhZCAoNDgga0h6IGludGVybmFsIHJhdGUsIDEgY2hhbm5lbCkKICogcGx1cyBhIG1pbmltYWwgT3B1c1RhZ3MgYmxvY2sg4oCUIG5vIGhlYWRlciBleGNoYW5nZSBvdmVyIHRoZSBuZXR3b3JrLgogKgogKiBJZiBlaXRoZXIgdGhlIGVuY29kZXIgb3IgdGhlIGRlY29kZXIgZmFpbHMgdG8gaW5pdGlhbGlzZSBvbiBhIGRldmljZSwKICogW2F2YWlsYWJsZV0gaXMgZmFsc2UgYW5kIGNhbGxlcnMgZmFsbCBiYWNrIHRvIHJhdyBQQ00uIE5ldmVyIGNyYXNoZXMuCiAqLwpjbGFzcyBPcHVzQ29kZWMgewoKICAgIEBWb2xhdGlsZQogICAgdmFyIGF2YWlsYWJsZTogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBwcml2YXRlIHZhbCBlbmNvZGVMb2NrID0gQW55KCkKICAgIHByaXZhdGUgdmFsIGRlY29kZUxvY2sgPSBBbnkoKQoKICAgIHByaXZhdGUgdmFyIGVuY29kZXI6IE1lZGlhQ29kZWM/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZGVjb2RlcjogTWVkaWFDb2RlYz8gPSBudWxsCgogICAgaW5pdCB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGVuYyA9IE1lZGlhQ29kZWMuY3JlYXRlRW5jb2RlckJ5VHlwZShNSU1FX09QVVMpCiAgICAgICAgICAgIHZhbCBlbmNGb3JtYXQgPSBNZWRpYUZvcm1hdC5jcmVhdGVBdWRpb0Zvcm1hdChNSU1FX09QVVMsIFNBTVBMRV9SQVRFLCBDSEFOTkVMUykKICAgICAgICAgICAgZW5jRm9ybWF0LnNldEludGVnZXIoTWVkaWFGb3JtYXQuS0VZX0JJVF9SQVRFLCBCSVRSQVRFX0JQUykKICAgICAgICAgICAgZW5jRm9ybWF0LnNldEludGVnZXIoTWVkaWFGb3JtYXQuS0VZX01BWF9JTlBVVF9TSVpFLCBGUkFNRV9CWVRFUykKICAgICAgICAgICAgZW5jLmNvbmZpZ3VyZShlbmNGb3JtYXQsIG51bGwsIG51bGwsIE1lZGlhQ29kZWMuQ09ORklHVVJFX0ZMQUdfRU5DT0RFKQogICAgICAgICAgICBlbmMuc3RhcnQoKQoKICAgICAgICAgICAgdmFsIGRlYyA9IE1lZGlhQ29kZWMuY3JlYXRlRGVjb2RlckJ5VHlwZShNSU1FX09QVVMpCiAgICAgICAgICAgIHZhbCBkZWNGb3JtYXQgPSBNZWRpYUZvcm1hdC5jcmVhdGVBdWRpb0Zvcm1hdChNSU1FX09QVVMsIFNBTVBMRV9SQVRFLCBDSEFOTkVMUykKICAgICAgICAgICAgZGVjRm9ybWF0LnNldEJ5dGVCdWZmZXIoImNzZC0wIiwgQnl0ZUJ1ZmZlci53cmFwKG9wdXNIZWFkKCkpKQogICAgICAgICAgICBkZWNGb3JtYXQuc2V0Qnl0ZUJ1ZmZlcigiY3NkLTEiLCBCeXRlQnVmZmVyLndyYXAob3B1c1RhZ3MoKSkpCiAgICAgICAgICAgIGRlYy5jb25maWd1cmUoZGVjRm9ybWF0LCBudWxsLCBudWxsLCAwKQogICAgICAgICAgICBkZWMuc3RhcnQoKQoKICAgICAgICAgICAgZW5jb2RlciA9IGVuYwogICAgICAgICAgICBkZWNvZGVyID0gZGVjCiAgICAgICAgICAgIGF2YWlsYWJsZSA9IHRydWUKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiT3B1cyBjb2RlYyB1bmF2YWlsYWJsZSBvbiB0aGlzIGRldmljZSwgUENNIGZhbGxiYWNrIHdpbGwgYmUgdXNlZCIsIGUpCiAgICAgICAgICAgIHJlbGVhc2VRdWlldGx5KGVuY29kZXIpCiAgICAgICAgICAgIHJlbGVhc2VRdWlldGx5KGRlY29kZXIpCiAgICAgICAgICAgIGVuY29kZXIgPSBudWxsCiAgICAgICAgICAgIGRlY29kZXIgPSBudWxsCiAgICAgICAgICAgIGF2YWlsYWJsZSA9IGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogRW5jb2RlcyBleGFjdGx5IG9uZSAyMCBtcyBQQ00xNiBmcmFtZSAoNjQwIGJ5dGVzKS4gUmV0dXJucyB0aGUgT3B1cwogICAgICogcGFja2V0LCBvciBudWxsIHdoZW4gdGhlIGNvZGVjIGlzIHVuYXZhaWxhYmxlLCB0aGUgaW5wdXQgaXMgbm90IG9uZQogICAgICogZnJhbWUsIG9yIGVuY29kaW5nIHByb2R1Y2VkIG5vIG91dHB1dC4gUmV0dXJucyBudWxsIChuZXZlciB0aHJvd3MpCiAgICAgKiBvbiBhbnkgY29kZWMgZXJyb3I7IHRoZSBjYWxsZXIgdGhlbiBmYWxscyBiYWNrIHRvIHJhdyBQQ00gZm9yIHRoYXQKICAgICAqIGZyYW1lIGFuZCBtYXJrcyB0aGUgY29kZWMgdW5hdmFpbGFibGUgaWYgdGhlIGZhaWx1cmUgcmVwZWF0cy4KICAgICAqLwogICAgZnVuIGVuY29kZShwY206IEJ5dGVBcnJheSk6IEJ5dGVBcnJheT8gewogICAgICAgIGlmICghYXZhaWxhYmxlIHx8IHBjbS5zaXplICE9IEZSQU1FX0JZVEVTKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjb2RlYyA9IGVuY29kZXIgPzogcmV0dXJuIG51bGwKICAgICAgICBzeW5jaHJvbml6ZWQoZW5jb2RlTG9jaykgewogICAgICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBpbnB1dEluZGV4ID0gY29kZWMuZGVxdWV1ZUlucHV0QnVmZmVyKEJVRkZFUl9USU1FT1VUX1VTKQogICAgICAgICAgICAgICAgaWYgKGlucHV0SW5kZXggPCAwKSByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgdmFsIGlucHV0QnVmZmVyID0gY29kZWMuZ2V0SW5wdXRCdWZmZXIoaW5wdXRJbmRleCkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgIGlucHV0QnVmZmVyLmNsZWFyKCkKICAgICAgICAgICAgICAgIGlucHV0QnVmZmVyLnB1dChwY20pCiAgICAgICAgICAgICAgICBjb2RlYy5xdWV1ZUlucHV0QnVmZmVyKAogICAgICAgICAgICAgICAgICAgIGlucHV0SW5kZXgsIDAsIHBjbS5zaXplLCBwcmVzZW50YXRpb25UaW1lVXMoKSwgMAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZHJhaW5PdXRwdXQoY29kZWMsIHNraXBDb2RlY0NvbmZpZyA9IHRydWUpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiT3B1cyBlbmNvZGUgZmFpbGVkIiwgZSkKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKiogRGVjb2RlcyBvbmUgT3B1cyBwYWNrZXQgYmFjayB0byBQQ00xNiAodXN1YWxseSA2NDAgYnl0ZXMpLiBOdWxsIG9uIGFueSBmYWlsdXJlLiAqLwogICAgZnVuIGRlY29kZShvcHVzOiBCeXRlQXJyYXkpOiBCeXRlQXJyYXk/IHsKICAgICAgICBpZiAoIWF2YWlsYWJsZSB8fCBvcHVzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgY29kZWMgPSBkZWNvZGVyID86IHJldHVybiBudWxsCiAgICAgICAgc3luY2hyb25pemVkKGRlY29kZUxvY2spIHsKICAgICAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgaW5wdXRJbmRleCA9IGNvZGVjLmRlcXVldWVJbnB1dEJ1ZmZlcihCVUZGRVJfVElNRU9VVF9VUykKICAgICAgICAgICAgICAgIGlmIChpbnB1dEluZGV4IDwgMCkgcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgIHZhbCBpbnB1dEJ1ZmZlciA9IGNvZGVjLmdldElucHV0QnVmZmVyKGlucHV0SW5kZXgpID86IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICBpbnB1dEJ1ZmZlci5jbGVhcigpCiAgICAgICAgICAgICAgICBpbnB1dEJ1ZmZlci5wdXQob3B1cykKICAgICAgICAgICAgICAgIGNvZGVjLnF1ZXVlSW5wdXRCdWZmZXIoCiAgICAgICAgICAgICAgICAgICAgaW5wdXRJbmRleCwgMCwgb3B1cy5zaXplLCBwcmVzZW50YXRpb25UaW1lVXMoKSwgMAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZHJhaW5PdXRwdXQoY29kZWMsIHNraXBDb2RlY0NvbmZpZyA9IGZhbHNlKQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIExvZy53KFRBRywgIk9wdXMgZGVjb2RlIGZhaWxlZCIsIGUpCiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlbGVhc2UoKSB7CiAgICAgICAgYXZhaWxhYmxlID0gZmFsc2UKICAgICAgICBzeW5jaHJvbml6ZWQoZW5jb2RlTG9jaykgewogICAgICAgICAgICByZWxlYXNlUXVpZXRseShlbmNvZGVyKQogICAgICAgICAgICBlbmNvZGVyID0gbnVsbAogICAgICAgIH0KICAgICAgICBzeW5jaHJvbml6ZWQoZGVjb2RlTG9jaykgewogICAgICAgICAgICByZWxlYXNlUXVpZXRseShkZWNvZGVyKQogICAgICAgICAgICBkZWNvZGVyID0gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmFpbk91dHB1dChjb2RlYzogTWVkaWFDb2RlYywgc2tpcENvZGVjQ29uZmlnOiBCb29sZWFuKTogQnl0ZUFycmF5PyB7CiAgICAgICAgdmFsIGluZm8gPSBNZWRpYUNvZGVjLkJ1ZmZlckluZm8oKQogICAgICAgIHZhbCBjb2xsZWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEJ5dGU+KCkKICAgICAgICAvLyBBIHNpbmdsZSBpbnB1dCBmcmFtZSBub3JtYWxseSB5aWVsZHMgYXQgbW9zdCBvbmUgb3V0cHV0IGJ1ZmZlcjsKICAgICAgICAvLyBsb29wIGJyaWVmbHkgdG8gY29sbGVjdCBhbnkgc3BsaXQgb3V0cHV0LCB0aGVuIHN0b3AuCiAgICAgICAgcmVwZWF0KE1BWF9EUkFJTl9MT09QUykgewogICAgICAgICAgICB2YWwgb3V0SW5kZXggPSBjb2RlYy5kZXF1ZXVlT3V0cHV0QnVmZmVyKGluZm8sIEJVRkZFUl9USU1FT1VUX1VTKQogICAgICAgICAgICBpZiAob3V0SW5kZXggPCAwKSByZXR1cm5AcmVwZWF0CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBpZiAoaW5mby5zaXplID4gMCkgewogICAgICAgICAgICAgICAgICAgIHZhbCBpc0NvbmZpZyA9IChpbmZvLmZsYWdzIGFuZCBNZWRpYUNvZGVjLkJVRkZFUl9GTEFHX0NPREVDX0NPTkZJRykgIT0gMAogICAgICAgICAgICAgICAgICAgIGlmICghc2tpcENvZGVjQ29uZmlnIHx8ICFpc0NvbmZpZykgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gY29kZWMuZ2V0T3V0cHV0QnVmZmVyKG91dEluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYnVmZmVyICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjaHVuayA9IEJ5dGVBcnJheShpbmZvLnNpemUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBidWZmZXIucG9zaXRpb24oaW5mby5vZmZzZXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBidWZmZXIuZ2V0KGNodW5rKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sbGVjdGVkLmFkZEFsbChjaHVuay5hc0xpc3QoKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGNvZGVjLnJlbGVhc2VPdXRwdXRCdWZmZXIob3V0SW5kZXgsIGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChpbmZvLnNpemUgPiAwKSByZXR1cm5AcmVwZWF0CiAgICAgICAgfQogICAgICAgIHJldHVybiBpZiAoY29sbGVjdGVkLmlzRW1wdHkoKSkgbnVsbCBlbHNlIGNvbGxlY3RlZC50b0J5dGVBcnJheSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJlc2VudGF0aW9uVGltZVVzKCk6IExvbmcgPSBTeXN0ZW0ubmFub1RpbWUoKSAvIDEwMDBMCgogICAgcHJpdmF0ZSBmdW4gcmVsZWFzZVF1aWV0bHkoY29kZWM6IE1lZGlhQ29kZWM/KSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY29kZWM/LnN0b3AoKQogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBjb2RlYz8ucmVsZWFzZSgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogU3RhbmRhcmQgMTktYnl0ZSBPcHVzIGlkZW50aWZpY2F0aW9uIGhlYWRlciAoIk9wdXNIZWFkIik6IHZlcnNpb24gMSwKICAgICAqIDEgY2hhbm5lbCwgcHJlLXNraXAgMCwgNDgwMDAgSHogaW5wdXQgc2FtcGxlIHJhdGUgKHRoZSBPcHVzIHN0cmVhbQogICAgICogcmF0ZSDigJQgT3B1cyBhbHdheXMgb3BlcmF0ZXMgYXQgNDgga0h6IGludGVybmFsbHkpLCBvdXRwdXQgZ2FpbiAwLAogICAgICogY2hhbm5lbCBtYXBwaW5nIGZhbWlseSAwLgogICAgICovCiAgICBwcml2YXRlIGZ1biBvcHVzSGVhZCgpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBoZWFkID0gQnl0ZUFycmF5KDE5KQogICAgICAgICJPcHVzSGVhZCIudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVNfQVNDSUkpLmNvcHlJbnRvKGhlYWQsIDApCiAgICAgICAgaGVhZFs4XSA9IDEgLy8gdmVyc2lvbgogICAgICAgIGhlYWRbOV0gPSAxIC8vIGNoYW5uZWwgY291bnQKICAgICAgICAvLyBieXRlcyAxMC0xMTogcHJlLXNraXAgKDApCiAgICAgICAgLy8gYnl0ZXMgMTItMTU6IGlucHV0IHNhbXBsZSByYXRlLCBsaXR0bGUtZW5kaWFuIDQ4MDAwCiAgICAgICAgaGVhZFsxMl0gPSAoNDgwMDAgYW5kIDB4RkYpLnRvQnl0ZSgpCiAgICAgICAgaGVhZFsxM10gPSAoKDQ4MDAwIHNociA4KSBhbmQgMHhGRikudG9CeXRlKCkKICAgICAgICBoZWFkWzE0XSA9ICgoNDgwMDAgc2hyIDE2KSBhbmQgMHhGRikudG9CeXRlKCkKICAgICAgICBoZWFkWzE1XSA9ICgoNDgwMDAgc2hyIDI0KSBhbmQgMHhGRikudG9CeXRlKCkKICAgICAgICAvLyBieXRlcyAxNi0xNzogb3V0cHV0IGdhaW4gKDApOyBieXRlIDE4OiBtYXBwaW5nIGZhbWlseSAoMCkKICAgICAgICByZXR1cm4gaGVhZAogICAgfQoKICAgIC8qKiBNaW5pbWFsIDE2LWJ5dGUgT3B1c1RhZ3MgYmxvY2s6ICJPcHVzVGFncyIgKyBlbXB0eSB2ZW5kb3IgKyAwIGNvbW1lbnRzLiAqLwogICAgcHJpdmF0ZSBmdW4gb3B1c1RhZ3MoKTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgdGFncyA9IEJ5dGVBcnJheSgxNikKICAgICAgICAiT3B1c1RhZ3MiLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVTX0FTQ0lJKS5jb3B5SW50byh0YWdzLCAwKQogICAgICAgIHJldHVybiB0YWdzCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFHID0gIk9wdXNDb2RlYyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU1FX09QVVMgPSAiYXVkaW8vb3B1cyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBTQU1QTEVfUkFURSA9IDE2MDAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQ0hBTk5FTFMgPSAxCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQklUUkFURV9CUFMgPSAyMDAwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZSQU1FX0JZVEVTID0gNjQwIC8vIDIwIG1zIEAgMTYga0h6IG1vbm8gUENNMTYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBCVUZGRVJfVElNRU9VVF9VUyA9IDEwXzAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfRFJBSU5fTE9PUFMgPSA0CiAgICB9Cn0K
+package com.mehedi364.radiolink.audio
+
+import android.media.MediaCodec
+import android.media.MediaFormat
+import android.util.Log
+import java.nio.ByteBuffer
+
+/**
+ * Opus encode/decode through the device's hardware/software MediaCodec
+ * ("audio/opus", 16 kHz mono, 20 kbps). One frame = 20 ms = 320 samples
+ * = 640 bytes of PCM16.
+ *
+ * Opus streams carry a standard identification header (OpusHead) that the
+ * decoder needs before any audio packet. Because encoder and decoder live
+ * on different phones in this app, the decoder is configured with a
+ * locally-constructed standard OpusHead (48 kHz internal rate, 1 channel)
+ * plus a minimal OpusTags block — no header exchange over the network.
+ *
+ * If either the encoder or the decoder fails to initialise on a device,
+ * [available] is false and callers fall back to raw PCM. Never crashes.
+ */
+class OpusCodec {
+
+    @Volatile
+    var available: Boolean = false
+        private set
+
+    private val encodeLock = Any()
+    private val decodeLock = Any()
+
+    private var encoder: MediaCodec? = null
+    private var decoder: MediaCodec? = null
+
+    init {
+        try {
+            val enc = MediaCodec.createEncoderByType(MIME_OPUS)
+            val encFormat = MediaFormat.createAudioFormat(MIME_OPUS, SAMPLE_RATE, CHANNELS)
+            encFormat.setInteger(MediaFormat.KEY_BIT_RATE, BITRATE_BPS)
+            encFormat.setInteger(MediaFormat.KEY_MAX_INPUT_SIZE, FRAME_BYTES)
+            enc.configure(encFormat, null, null, MediaCodec.CONFIGURE_FLAG_ENCODE)
+            enc.start()
+
+            val dec = MediaCodec.createDecoderByType(MIME_OPUS)
+            val decFormat = MediaFormat.createAudioFormat(MIME_OPUS, SAMPLE_RATE, CHANNELS)
+            decFormat.setByteBuffer("csd-0", ByteBuffer.wrap(opusHead()))
+            decFormat.setByteBuffer("csd-1", ByteBuffer.wrap(opusTags()))
+            dec.configure(decFormat, null, null, 0)
+            dec.start()
+
+            encoder = enc
+            decoder = dec
+            available = true
+        } catch (e: Exception) {
+            Log.w(TAG, "Opus codec unavailable on this device, PCM fallback will be used", e)
+            releaseQuietly(encoder)
+            releaseQuietly(decoder)
+            encoder = null
+            decoder = null
+            available = false
+        }
+    }
+
+    /**
+     * Encodes exactly one 20 ms PCM16 frame (640 bytes). Returns the Opus
+     * packet, or null when the codec is unavailable, the input is not one
+     * frame, or encoding produced no output. Returns null (never throws)
+     * on any codec error; the caller then falls back to raw PCM for that
+     * frame and marks the codec unavailable if the failure repeats.
+     */
+    fun encode(pcm: ByteArray): ByteArray? {
+        if (!available || pcm.size != FRAME_BYTES) return null
+        val codec = encoder ?: return null
+        synchronized(encodeLock) {
+            return try {
+                val inputIndex = codec.dequeueInputBuffer(BUFFER_TIMEOUT_US)
+                if (inputIndex < 0) return null
+                val inputBuffer = codec.getInputBuffer(inputIndex) ?: return null
+                inputBuffer.clear()
+                inputBuffer.put(pcm)
+                codec.queueInputBuffer(
+                    inputIndex, 0, pcm.size, presentationTimeUs(), 0
+                )
+                drainOutput(codec, skipCodecConfig = true)
+            } catch (e: Exception) {
+                Log.w(TAG, "Opus encode failed", e)
+                null
+            }
+        }
+    }
+
+    /** Decodes one Opus packet back to PCM16 (usually 640 bytes). Null on any failure. */
+    fun decode(opus: ByteArray): ByteArray? {
+        if (!available || opus.isEmpty()) return null
+        val codec = decoder ?: return null
+        synchronized(decodeLock) {
+            return try {
+                val inputIndex = codec.dequeueInputBuffer(BUFFER_TIMEOUT_US)
+                if (inputIndex < 0) return null
+                val inputBuffer = codec.getInputBuffer(inputIndex) ?: return null
+                inputBuffer.clear()
+                inputBuffer.put(opus)
+                codec.queueInputBuffer(
+                    inputIndex, 0, opus.size, presentationTimeUs(), 0
+                )
+                drainOutput(codec, skipCodecConfig = false)
+            } catch (e: Exception) {
+                Log.w(TAG, "Opus decode failed", e)
+                null
+            }
+        }
+    }
+
+    fun release() {
+        available = false
+        synchronized(encodeLock) {
+            releaseQuietly(encoder)
+            encoder = null
+        }
+        synchronized(decodeLock) {
+            releaseQuietly(decoder)
+            decoder = null
+        }
+    }
+
+    private fun drainOutput(codec: MediaCodec, skipCodecConfig: Boolean): ByteArray? {
+        val info = MediaCodec.BufferInfo()
+        val collected = mutableListOf<Byte>()
+        // A single input frame normally yields at most one output buffer;
+        // loop briefly to collect any split output, then stop.
+        repeat(MAX_DRAIN_LOOPS) {
+            val outIndex = codec.dequeueOutputBuffer(info, BUFFER_TIMEOUT_US)
+            if (outIndex < 0) return@repeat
+            try {
+                if (info.size > 0) {
+                    val isConfig = (info.flags and MediaCodec.BUFFER_FLAG_CODEC_CONFIG) != 0
+                    if (!skipCodecConfig || !isConfig) {
+                        val buffer = codec.getOutputBuffer(outIndex)
+                        if (buffer != null) {
+                            val chunk = ByteArray(info.size)
+                            buffer.position(info.offset)
+                            buffer.get(chunk)
+                            collected.addAll(chunk.asList())
+                        }
+                    }
+                }
+            } finally {
+                codec.releaseOutputBuffer(outIndex, false)
+            }
+            if (info.size > 0) return@repeat
+        }
+        return if (collected.isEmpty()) null else collected.toByteArray()
+    }
+
+    private fun presentationTimeUs(): Long = System.nanoTime() / 1000L
+
+    private fun releaseQuietly(codec: MediaCodec?) {
+        try {
+            codec?.stop()
+        } catch (_: Exception) {
+        }
+        try {
+            codec?.release()
+        } catch (_: Exception) {
+        }
+    }
+
+    /**
+     * Standard 19-byte Opus identification header ("OpusHead"): version 1,
+     * 1 channel, pre-skip 0, 48000 Hz input sample rate (the Opus stream
+     * rate — Opus always operates at 48 kHz internally), output gain 0,
+     * channel mapping family 0.
+     */
+    private fun opusHead(): ByteArray {
+        val head = ByteArray(19)
+        "OpusHead".toByteArray(Charsets.US_ASCII).copyInto(head, 0)
+        head[8] = 1 // version
+        head[9] = 1 // channel count
+        // bytes 10-11: pre-skip (0)
+        // bytes 12-15: input sample rate, little-endian 48000
+        head[12] = (48000 and 0xFF).toByte()
+        head[13] = ((48000 shr 8) and 0xFF).toByte()
+        head[14] = ((48000 shr 16) and 0xFF).toByte()
+        head[15] = ((48000 shr 24) and 0xFF).toByte()
+        // bytes 16-17: output gain (0); byte 18: mapping family (0)
+        return head
+    }
+
+    /** Minimal 16-byte OpusTags block: "OpusTags" + empty vendor + 0 comments. */
+    private fun opusTags(): ByteArray {
+        val tags = ByteArray(16)
+        "OpusTags".toByteArray(Charsets.US_ASCII).copyInto(tags, 0)
+        return tags
+    }
+
+    companion object {
+        private const val TAG = "OpusCodec"
+        private const val MIME_OPUS = "audio/opus"
+        private const val SAMPLE_RATE = 16000
+        private const val CHANNELS = 1
+        private const val BITRATE_BPS = 20000
+        private const val FRAME_BYTES = 640 // 20 ms @ 16 kHz mono PCM16
+        private const val BUFFER_TIMEOUT_US = 10_000L
+        private const val MAX_DRAIN_LOOPS = 4
+    }
+}
