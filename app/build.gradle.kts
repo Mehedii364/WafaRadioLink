@@ -25,8 +25,29 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        // Stable signing for direct installs: CI decodes
+        // radiolink-debug.keystore.b64 (standard Android debug key,
+        // password "android") so every build shares one signature and
+        // updates install over older versions. Not a Play Store key.
+        create("release") {
+            val ks = file("../radiolink-debug.keystore")
+            if (ks.exists()) {
+                storeFile = ks
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
+        }
+    }
+
     buildTypes {
+        debug {
+            val ks = file("../radiolink-debug.keystore")
+            if (ks.exists()) signingConfig = signingConfigs.getByName("release")
+        }
         release {
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
