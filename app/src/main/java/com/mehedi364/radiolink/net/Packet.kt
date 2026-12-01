@@ -1,1 +1,201 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5uZXQKCi8qKgogKiBXaXJlIHBhY2tldCBmb3JtYXQgc2hhcmVkIGJ5IHRoZSBvbmxpbmUgYW5kIG9mZmxpbmUgdHJhbnNwb3J0cy4KICoKICogMjQtYnl0ZSBiaWctZW5kaWFuIGhlYWRlcjoKICogICBbMF0gICAgbWFnaWMgMHg1MiAoJ1InKQogKiAgIFsxXSAgICB2ZXJzaW9uIDB4MDEKICogICBbMl0gICAgdHlwZQogKiAgIFszXSAgICBjaGFubmVsICgxLi4xNiwgMCA9IHJvb20vYnJvYWRjYXN0IGNvbnRyb2wpCiAqICAgWzQuLjExXSAgc2VuZGVySWQgKDggYnl0ZXM6IGZpcnN0IDggYnl0ZXMgb2YgdGhlIFVURi04IGRldmljZSBVVUlEKQogKiAgIFsxMi4uMTVdIHNlcXVlbmNlICh1aW50MzIgQkUpCiAqICAgWzE2Li4xOV0gcmVzZXJ2ZWQgKDApCiAqICAgWzIwLi4yMV0gcGF5bG9hZCBsZW5ndGggKHVpbnQxNiBCRSkKICogICBbMjJdICAgZmxhZ3MKICogICBbMjNdICAgVFRMIOKAlCByZW1haW5pbmcgcmVsYXkgaG9wcyAoMC4uW01BWF9UVExdKQogKgogKiBGbGFncyAoYnl0ZSBbMjJdKToKICogICBGTEFHX0VOQ1JZUFRFRCAgcGF5bG9hZCBpcyBBRVMtMjU2LUdDTSBjaXBoZXJ0ZXh0IChDcnlwdG8uZW5jcnlwdCBvdXRwdXQpCiAqICAgRkxBR19PUFVTICAgICAgIHBheWxvYWQgaXMgT3B1cy1lbmNvZGVkIGF1ZGlvIChvdGhlcndpc2UgcmF3IFBDTSkKICogICBGTEFHX1JFTEFZQUJMRSAgdGhpcyBwYWNrZXQgbWF5IGJlIG11bHRpLWhvcCByZWxheWVkIGJ5IFtNZXNoUmVsYXldLgogKiAgICAgICAgICAgICAgICAgICBQYWNrZXRzIHdpdGhvdXQgdGhlIGZsYWcgYXJlIHYxLjAuMCAoImxlZ2FjeSIpIHBhY2tldHM6CiAqICAgICAgICAgICAgICAgICAgIGEgcmVsYXkgYnJpZGdlcyB0aGVtIHRvIHRoZSBvdGhlciBzZWdtZW50LCBieXRlLWZvci1ieXRlLAogKiAgICAgICAgICAgICAgICAgICBidXQgbmV2ZXIgcmUtYnJvYWRjYXN0cyB0aGVtIG9uIHRoZSBzYW1lIHNlZ21lbnQuCiAqCiAqIFRUTCBydWxlcyAoc2VlIE1lc2hSZWxheSk6CiAqICAgLSBUaGUgb3JpZ2luYXRvciBzZW5kcyBUVEwgPSBbTUFYX1RUTF0gKDMpLiBBIGRpcmVjdGx5IHJlY2VpdmVkIHBhY2tldAogKiAgICAgdGhlcmVmb3JlIGhhcyBUVEwgMyAoMCBob3BzKTsgZWFjaCByZWxheSBkZWNyZW1lbnRzIFRUTCBieSAxLCBzbyB0aGUKICogICAgIGhvcCBjb3VudCBvZiBhIHJlY2VpdmVkIHBhY2tldCBpcyBNQVhfVFRMIC0gVFRMLgogKiAgIC0gQSByZWxheSBkcm9wcyBhIHJlbGF5YWJsZSBwYWNrZXQgd2hvc2UgVFRMIGlzIGFscmVhZHkgMC4KICogICAtIExlZ2FjeSBwYWNrZXRzIChubyBGTEFHX1JFTEFZQUJMRSkgY2FycnkgVFRMIDAgZnJvbSB2MS4wLjAgc2VuZGVycwogKiAgICAgYW5kIGFyZSBicmlkZ2VkLCBuZXZlciByZS1icm9hZGNhc3Qg4oCUIHRoYXQga2VlcHMgdjEuMS4wIGNvbXBhdGlibGUKICogICAgIHdpdGggdjEuMC4wIHBob25lcy4KICoKICogRW5jcnlwdGVkIHBheWxvYWRzIGFyZSBDcnlwdG8uZW5jcnlwdCBvdXRwdXQgKElWIHByZXBlbmRlZCkuIFJlbGF5IG5vZGVzCiAqIG5ldmVyIGRlY3J5cHQ7IHRoZXkgZm9yd2FyZCB0aGUgcGFja2V0IGJ5dGVzIGFzLWlzIChvbmx5IHRoZSBUVEwgYnl0ZSBpcwogKiByZXdyaXR0ZW4gb24gYSByZWxheWVkIGNvcHkpLCBzbyBhIHJlbGF5IGNhbm5vdCBoZWFyIHByaXZhdGUtcm9vbSBhdWRpby4KICovCm9iamVjdCBQYWNrZXQgewogICAgY29uc3QgdmFsIE1BR0lDOiBCeXRlID0gMHg1MgogICAgY29uc3QgdmFsIFZFUlNJT046IEJ5dGUgPSAweDAxCiAgICBjb25zdCB2YWwgVFlQRV9BVURJTzogQnl0ZSA9IDB4MDEKICAgIGNvbnN0IHZhbCBUWVBFX1NPUzogQnl0ZSA9IDB4MDIKICAgIGNvbnN0IHZhbCBUWVBFX1BSRVNFTkNFOiBCeXRlID0gMHgwMwogICAgY29uc3QgdmFsIFRZUEVfQ09OVFJPTDogQnl0ZSA9IDB4MDQKICAgIC8qKgogICAgICogUmluZyBhbGVydCAodjEuMi4wKTogYSAxLXRhcCAicmluZyIgZnJvbSBhIGd1YXJkIG9uIGR1dHkg4oCUIGFuCiAgICAgKiBhdHRlbnRpb24gc2lnbmFsLCBub3Qgdm9pY2UuIFJlY2VpdmVycyBwbGF5IGEgbG91ZCBhbGVydCB0b25lLgogICAgICogU2VudCB1bmVuY3J5cHRlZCBsaWtlIFNPUyBzbyBhbnkgcGVlciBvbiB0aGUgY2hhbm5lbCBoZWFycyBpdCwKICAgICAqIHJlbGF5YWJsZSB1cCB0byBbTUFYX1RUTF0gaG9wcy4KICAgICAqLwogICAgY29uc3QgdmFsIFRZUEVfUklORzogQnl0ZSA9IDB4MDUKICAgIGNvbnN0IHZhbCBIRUFERVJfU0laRTogSW50ID0gMjQKICAgIGNvbnN0IHZhbCBGTEFHX0VOQ1JZUFRFRDogSW50ID0gMHgwMQogICAgY29uc3QgdmFsIEZMQUdfT1BVUzogSW50ID0gMHgwMgogICAgY29uc3QgdmFsIEZMQUdfUkVMQVlBQkxFOiBJbnQgPSAweDA0CgogICAgLyoqIE1heGltdW0gcmVsYXkgaG9wcyBmb3Igb25lIHBhY2tldCAob3JpZ2luYXRvciBUVEwpLiAqLwogICAgY29uc3QgdmFsIE1BWF9UVEw6IEludCA9IDMKCiAgICAvKiogSGVhZGVyIGJ5dGUgaW5kZXggb2YgdGhlIFRUTCBmaWVsZC4gKi8KICAgIGNvbnN0IHZhbCBUVExfSU5ERVg6IEludCA9IDIzCgogICAgZGF0YSBjbGFzcyBQYXJzZWQoCiAgICAgICAgdmFsIHR5cGU6IEJ5dGUsCiAgICAgICAgdmFsIGNoYW5uZWw6IEludCwKICAgICAgICB2YWwgc2VuZGVySWQ6IFN0cmluZywKICAgICAgICB2YWwgc2VxOiBMb25nLAogICAgICAgIHZhbCBmbGFnczogSW50LAogICAgICAgIHZhbCB0dGw6IEludCwKICAgICAgICB2YWwgcGF5bG9hZDogQnl0ZUFycmF5CiAgICApIHsKICAgICAgICBvdmVycmlkZSBmdW4gZXF1YWxzKG90aGVyOiBBbnk/KTogQm9vbGVhbiB7CiAgICAgICAgICAgIGlmICh0aGlzID09PSBvdGhlcikgcmV0dXJuIHRydWUKICAgICAgICAgICAgaWYgKG90aGVyICFpcyBQYXJzZWQpIHJldHVybiBmYWxzZQogICAgICAgICAgICByZXR1cm4gdHlwZSA9PSBvdGhlci50eXBlICYmIGNoYW5uZWwgPT0gb3RoZXIuY2hhbm5lbCAmJgogICAgICAgICAgICAgICAgc2VuZGVySWQgPT0gb3RoZXIuc2VuZGVySWQgJiYgc2VxID09IG90aGVyLnNlcSAmJgogICAgICAgICAgICAgICAgZmxhZ3MgPT0gb3RoZXIuZmxhZ3MgJiYgdHRsID09IG90aGVyLnR0bCAmJgogICAgICAgICAgICAgICAgcGF5bG9hZC5jb250ZW50RXF1YWxzKG90aGVyLnBheWxvYWQpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsKICAgICAgICAgICAgdmFyIHJlc3VsdCA9IHR5cGUudG9JbnQoKQogICAgICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIGNoYW5uZWwKICAgICAgICAgICAgcmVzdWx0ID0gMzEgKiByZXN1bHQgKyBzZW5kZXJJZC5oYXNoQ29kZSgpCiAgICAgICAgICAgIHJlc3VsdCA9IDMxICogcmVzdWx0ICsgc2VxLmhhc2hDb2RlKCkKICAgICAgICAgICAgcmVzdWx0ID0gMzEgKiByZXN1bHQgKyBmbGFncwogICAgICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIHR0bAogICAgICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIHBheWxvYWQuY29udGVudEhhc2hDb2RlKCkKICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEJ1aWxkcyBhIHBhY2tldC4gW3R0bF0gaXMgY2xhbXBlZCB0byAwLi5bTUFYX1RUTF0gYW5kIGRlZmF1bHRzIHRvCiAgICAgKiBbTUFYX1RUTF0sIHNvIGV2ZXJ5IHBhY2tldCBhIHYxLjEuMCBzZW5kZXIgZW1pdHMgaXMgcmVsYXlhYmxlIGZvciB1cAogICAgICogdG8gMyBob3BzIChjYWxsZXJzIG11c3QgYWxzbyBzZXQgW0ZMQUdfUkVMQVlBQkxFXSBpbiBbZmxhZ3NdIGZvciB0aGUKICAgICAqIHJlbGF5IHRvIG11bHRpLWhvcCBpdCDigJQgc2VlIFtGTEFHX1JFTEFZQUJMRV0pLgogICAgICovCiAgICBmdW4gYnVpbGQoCiAgICAgICAgdHlwZTogQnl0ZSwKICAgICAgICBjaGFubmVsOiBJbnQsCiAgICAgICAgc2VuZGVySWQ6IFN0cmluZywKICAgICAgICBzZXE6IExvbmcsCiAgICAgICAgZmxhZ3M6IEludCwKICAgICAgICBwYXlsb2FkOiBCeXRlQXJyYXksCiAgICAgICAgdHRsOiBJbnQgPSBNQVhfVFRMCiAgICApOiBCeXRlQXJyYXkgewogICAgICAgIHJlcXVpcmUocGF5bG9hZC5zaXplIDw9IDB4RkZGRikgeyAiUGF5bG9hZCBleGNlZWRzIHVpbnQxNiBsZW5ndGgiIH0KICAgICAgICB2YWwgb3V0ID0gQnl0ZUFycmF5KEhFQURFUl9TSVpFICsgcGF5bG9hZC5zaXplKQogICAgICAgIG91dFswXSA9IE1BR0lDCiAgICAgICAgb3V0WzFdID0gVkVSU0lPTgogICAgICAgIG91dFsyXSA9IHR5cGUKICAgICAgICBvdXRbM10gPSBjaGFubmVsLnRvQnl0ZSgpCiAgICAgICAgdmFsIGlkQnl0ZXMgPSBzZW5kZXJJZC50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICB2YWwgY29weUxlbiA9IG1pbk9mKGlkQnl0ZXMuc2l6ZSwgOCkKICAgICAgICBpZEJ5dGVzLmNvcHlJbnRvKG91dCwgNCwgMCwgY29weUxlbikKICAgICAgICAvLyBSZW1haW5pbmcgc2VuZGVySWQgYnl0ZXMgc3RheSAwIHdoZW4gdGhlIGlkIGlzIHNob3J0ZXIgdGhhbiA4IGJ5dGVzLgogICAgICAgIG91dFsxMl0gPSAoc2VxIHNociAyNCkudG9CeXRlKCkKICAgICAgICBvdXRbMTNdID0gKHNlcSBzaHIgMTYpLnRvQnl0ZSgpCiAgICAgICAgb3V0WzE0XSA9IChzZXEgc2hyIDgpLnRvQnl0ZSgpCiAgICAgICAgb3V0WzE1XSA9IHNlcS50b0J5dGUoKQogICAgICAgIC8vIFsxNi4uMTldIHJlc2VydmVkIDAuCiAgICAgICAgb3V0WzIwXSA9IChwYXlsb2FkLnNpemUgc2hyIDgpLnRvQnl0ZSgpCiAgICAgICAgb3V0WzIxXSA9IHBheWxvYWQuc2l6ZS50b0J5dGUoKQogICAgICAgIG91dFsyMl0gPSBmbGFncy50b0J5dGUoKQogICAgICAgIG91dFtUVExfSU5ERVhdID0gdHRsLmNvZXJjZUluKDAsIE1BWF9UVEwpLnRvQnl0ZSgpCiAgICAgICAgcGF5bG9hZC5jb3B5SW50byhvdXQsIEhFQURFUl9TSVpFKQogICAgICAgIHJldHVybiBvdXQKICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgYSBjb3B5IG9mIFtyYXddIHdpdGggdGhlIFRUTCBieXRlIHJlcGxhY2VkIGJ5IFt0dGxdCiAgICAgKiAoY2xhbXBlZCB0byAwLi5bTUFYX1RUTF0pLiBSZWxheXMgdXNlIHRoaXMgdG8gZGVjcmVtZW50IFRUTCB3aXRob3V0CiAgICAgKiByZWJ1aWxkaW5nIHRoZSBwYWNrZXQsIHNvIHRoZSBzZW5kZXJJZCBoZWFkZXIgYnl0ZXMgc3Vydml2ZSBleGFjdGx5IOKAlAogICAgICogcmVidWlsZGluZyB0aHJvdWdoIFtidWlsZF0gd291bGQgY29ycnVwdCB0aGVtLCBiZWNhdXNlIFtQYXJzZWRdCiAgICAgKiBjYXJyaWVzIHRoZSBzZW5kZXJJZCBoZXgtZW5jb2RlZCB3aGlsZSBidWlsZCgpIHJlLWVuY29kZXMgdGhlIHN0cmluZwogICAgICogZm9ybS4gUmV0dXJucyBhIGNvcHkgb2YgW3Jhd10gdW5jaGFuZ2VkIHdoZW4gaXQgaXMgbm90IGEgdmFsaWQKICAgICAqIHBhY2tldC4KICAgICAqLwogICAgZnVuIHdpdGhUdGwocmF3OiBCeXRlQXJyYXksIHR0bDogSW50KTogQnl0ZUFycmF5IHsKICAgICAgICBpZiAocmF3LnNpemUgPCBIRUFERVJfU0laRSkgcmV0dXJuIHJhdy5jb3B5T2YoKQogICAgICAgIGlmIChyYXdbMF0gIT0gTUFHSUMgfHwgcmF3WzFdICE9IFZFUlNJT04pIHJldHVybiByYXcuY29weU9mKCkKICAgICAgICB2YWwgY29weSA9IHJhdy5jb3B5T2YoKQogICAgICAgIGNvcHlbVFRMX0lOREVYXSA9IHR0bC5jb2VyY2VJbigwLCBNQVhfVFRMKS50b0J5dGUoKQogICAgICAgIHJldHVybiBjb3B5CiAgICB9CgogICAgLyoqCiAgICAgKiBQYXJzZXMgW2xlbmd0aF0gYnl0ZXMgb2YgW2RhdGFdLiBSZXR1cm5zIG51bGwgb24gYmFkIG1hZ2ljLCBiYWQKICAgICAqIHZlcnNpb24sIG9yIGEgbGVuZ3RoIHNob3J0ZXIgdGhhbiB0aGUgaGVhZGVyIHBsdXMgZGVjbGFyZWQgcGF5bG9hZC4KICAgICAqIE5ldmVyIHRocm93cyBvbiBiYWQgaW5wdXQuCiAgICAgKi8KICAgIGZ1biBwYXJzZShkYXRhOiBCeXRlQXJyYXksIGxlbmd0aDogSW50KTogUGFyc2VkPyB7CiAgICAgICAgaWYgKGxlbmd0aCA8IEhFQURFUl9TSVpFIHx8IGxlbmd0aCA+IGRhdGEuc2l6ZSkgcmV0dXJuIG51bGwKICAgICAgICBpZiAoZGF0YVswXSAhPSBNQUdJQykgcmV0dXJuIG51bGwKICAgICAgICBpZiAoZGF0YVsxXSAhPSBWRVJTSU9OKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwYXlsb2FkTGVuZ3RoID0gKChkYXRhWzIwXS50b0ludCgpIGFuZCAweEZGKSBzaGwgOCkgb3IKICAgICAgICAgICAgKGRhdGFbMjFdLnRvSW50KCkgYW5kIDB4RkYpCiAgICAgICAgaWYgKGxlbmd0aCA8IEhFQURFUl9TSVpFICsgcGF5bG9hZExlbmd0aCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgdHlwZSA9IGRhdGFbMl0KICAgICAgICB2YWwgY2hhbm5lbCA9IGRhdGFbM10udG9JbnQoKSBhbmQgMHhGRgogICAgICAgIHZhbCBzZW5kZXJJZCA9IGRhdGEuY29weU9mUmFuZ2UoNCwgMTIpLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CiAgICAgICAgdmFsIHNlcSA9ICgoZGF0YVsxMl0udG9Mb25nKCkgYW5kIDB4RkYpIHNobCAyNCkgb3IKICAgICAgICAgICAgKChkYXRhWzEzXS50b0xvbmcoKSBhbmQgMHhGRikgc2hsIDE2KSBvcgogICAgICAgICAgICAoKGRhdGFbMTRdLnRvTG9uZygpIGFuZCAweEZGKSBzaGwgOCkgb3IKICAgICAgICAgICAgKGRhdGFbMTVdLnRvTG9uZygpIGFuZCAweEZGKQogICAgICAgIHZhbCBmbGFncyA9IGRhdGFbMjJdLnRvSW50KCkgYW5kIDB4RkYKICAgICAgICB2YWwgdHRsID0gZGF0YVtUVExfSU5ERVhdLnRvSW50KCkgYW5kIDB4RkYKICAgICAgICB2YWwgcGF5bG9hZCA9IGRhdGEuY29weU9mUmFuZ2UoSEVBREVSX1NJWkUsIEhFQURFUl9TSVpFICsgcGF5bG9hZExlbmd0aCkKICAgICAgICByZXR1cm4gUGFyc2VkKHR5cGUsIGNoYW5uZWwsIHNlbmRlcklkLCBzZXEsIGZsYWdzLCB0dGwsIHBheWxvYWQpCiAgICB9CgogICAgLyoqCiAgICAgKiBIZXgtZW5jb2RlcyB0aGUgZmlyc3QgOCBVVEYtOCBieXRlcyBvZiBbc2VuZGVySWRdICh6ZXJvLXBhZGRlZCksCiAgICAgKiBtYXRjaGluZyBob3cgW2J1aWxkXSB3cml0ZXMgdGhlIHNlbmRlcklkIGhlYWRlciBmaWVsZCBhbmQgaG93CiAgICAgKiBbcGFyc2VdIHJlcG9ydHMgaXQsIHNvIGEgZGV2aWNlIGNhbiByZWNvZ25pc2UgaXRzIG93biBwYWNrZXRzLgogICAgICovCiAgICBmdW4gc2VuZGVySWRIZXgoc2VuZGVySWQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHJhdyA9IHNlbmRlcklkLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KQogICAgICAgIHZhbCBieXRlcyA9IEJ5dGVBcnJheSg4KSB7IGluZGV4IC0+IGlmIChpbmRleCA8IHJhdy5zaXplKSByYXdbaW5kZXhdIGVsc2UgMCB9CiAgICAgICAgdmFsIGhleENoYXJzID0gIjAxMjM0NTY3ODlhYmNkZWYiCiAgICAgICAgcmV0dXJuIGJ1aWxkU3RyaW5nKDE2KSB7CiAgICAgICAgICAgIGZvciAoYnl0ZSBpbiBieXRlcykgewogICAgICAgICAgICAgICAgdmFsIHZhbHVlID0gYnl0ZS50b0ludCgpIGFuZCAweEZGCiAgICAgICAgICAgICAgICBhcHBlbmQoaGV4Q2hhcnNbdmFsdWUgc2hyIDRdKQogICAgICAgICAgICAgICAgYXBwZW5kKGhleENoYXJzW3ZhbHVlIGFuZCAweDBGXSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEhvcCBjb3VudCBvZiBhIHJlY2VpdmVkIHBhY2tldDogaG93IG1hbnkgcmVsYXlzIGl0IGFscmVhZHkgcGFzc2VkLgogICAgICogQSBkaXJlY3RseSByZWNlaXZlZCBwYWNrZXQgaGFzIFRUTCBbTUFYX1RUTF0gKDAgaG9wcykuIExlZ2FjeQogICAgICogKHYxLjAuMCkgcGFja2V0cyBjYXJyeSBubyBob3AgaW5mb3JtYXRpb24gYW5kIHJlcG9ydCAwLgogICAgICovCiAgICBmdW4gaG9wc09mKHBhcnNlZDogUGFyc2VkKTogSW50IHsKICAgICAgICBpZiAocGFyc2VkLmZsYWdzIGFuZCBGTEFHX1JFTEFZQUJMRSA9PSAwKSByZXR1cm4gMAogICAgICAgIHJldHVybiAoTUFYX1RUTCAtIHBhcnNlZC50dGwpLmNvZXJjZUluKDAsIE1BWF9UVEwpCiAgICB9Cn0K
+package com.mehedi364.radiolink.net
+
+/**
+ * Wire packet format shared by the online and offline transports.
+ *
+ * 24-byte big-endian header:
+ *   [0]    magic 0x52 ('R')
+ *   [1]    version 0x01
+ *   [2]    type
+ *   [3]    channel (1..16, 0 = room/broadcast control)
+ *   [4..11]  senderId (8 bytes: first 8 bytes of the UTF-8 device UUID)
+ *   [12..15] sequence (uint32 BE)
+ *   [16..19] reserved (0)
+ *   [20..21] payload length (uint16 BE)
+ *   [22]   flags
+ *   [23]   TTL — remaining relay hops (0..[MAX_TTL])
+ *
+ * Flags (byte [22]):
+ *   FLAG_ENCRYPTED  payload is AES-256-GCM ciphertext (Crypto.encrypt output)
+ *   FLAG_OPUS       payload is Opus-encoded audio (otherwise raw PCM)
+ *   FLAG_RELAYABLE  this packet may be multi-hop relayed by [MeshRelay].
+ *                   Packets without the flag are v1.0.0 ("legacy") packets:
+ *                   a relay bridges them to the other segment, byte-for-byte,
+ *                   but never re-broadcasts them on the same segment.
+ *
+ * TTL rules (see MeshRelay):
+ *   - The originator sends TTL = [MAX_TTL] (3). A directly received packet
+ *     therefore has TTL 3 (0 hops); each relay decrements TTL by 1, so the
+ *     hop count of a received packet is MAX_TTL - TTL.
+ *   - A relay drops a relayable packet whose TTL is already 0.
+ *   - Legacy packets (no FLAG_RELAYABLE) carry TTL 0 from v1.0.0 senders
+ *     and are bridged, never re-broadcast — that keeps v1.1.0 compatible
+ *     with v1.0.0 phones.
+ *
+ * Encrypted payloads are Crypto.encrypt output (IV prepended). Relay nodes
+ * never decrypt; they forward the packet bytes as-is (only the TTL byte is
+ * rewritten on a relayed copy), so a relay cannot hear private-room audio.
+ */
+object Packet {
+    const val MAGIC: Byte = 0x52
+    const val VERSION: Byte = 0x01
+    const val TYPE_AUDIO: Byte = 0x01
+    const val TYPE_SOS: Byte = 0x02
+    const val TYPE_PRESENCE: Byte = 0x03
+    const val TYPE_CONTROL: Byte = 0x04
+    /**
+     * Ring alert (v1.2.0): a 1-tap "ring" from a guard on duty — an
+     * attention signal, not voice. Receivers play a loud alert tone.
+     * Sent unencrypted like SOS so any peer on the channel hears it,
+     * relayable up to [MAX_TTL] hops.
+     */
+    const val TYPE_RING: Byte = 0x05
+    const val HEADER_SIZE: Int = 24
+    const val FLAG_ENCRYPTED: Int = 0x01
+    const val FLAG_OPUS: Int = 0x02
+    const val FLAG_RELAYABLE: Int = 0x04
+
+    /** Maximum relay hops for one packet (originator TTL). */
+    const val MAX_TTL: Int = 3
+
+    /** Header byte index of the TTL field. */
+    const val TTL_INDEX: Int = 23
+
+    data class Parsed(
+        val type: Byte,
+        val channel: Int,
+        val senderId: String,
+        val seq: Long,
+        val flags: Int,
+        val ttl: Int,
+        val payload: ByteArray
+    ) {
+        override fun equals(other: Any?): Boolean {
+            if (this === other) return true
+            if (other !is Parsed) return false
+            return type == other.type && channel == other.channel &&
+                senderId == other.senderId && seq == other.seq &&
+                flags == other.flags && ttl == other.ttl &&
+                payload.contentEquals(other.payload)
+        }
+
+        override fun hashCode(): Int {
+            var result = type.toInt()
+            result = 31 * result + channel
+            result = 31 * result + senderId.hashCode()
+            result = 31 * result + seq.hashCode()
+            result = 31 * result + flags
+            result = 31 * result + ttl
+            result = 31 * result + payload.contentHashCode()
+            return result
+        }
+    }
+
+    /**
+     * Builds a packet. [ttl] is clamped to 0..[MAX_TTL] and defaults to
+     * [MAX_TTL], so every packet a v1.1.0 sender emits is relayable for up
+     * to 3 hops (callers must also set [FLAG_RELAYABLE] in [flags] for the
+     * relay to multi-hop it — see [FLAG_RELAYABLE]).
+     */
+    fun build(
+        type: Byte,
+        channel: Int,
+        senderId: String,
+        seq: Long,
+        flags: Int,
+        payload: ByteArray,
+        ttl: Int = MAX_TTL
+    ): ByteArray {
+        require(payload.size <= 0xFFFF) { "Payload exceeds uint16 length" }
+        val out = ByteArray(HEADER_SIZE + payload.size)
+        out[0] = MAGIC
+        out[1] = VERSION
+        out[2] = type
+        out[3] = channel.toByte()
+        val idBytes = senderId.toByteArray(Charsets.UTF_8)
+        val copyLen = minOf(idBytes.size, 8)
+        idBytes.copyInto(out, 4, 0, copyLen)
+        // Remaining senderId bytes stay 0 when the id is shorter than 8 bytes.
+        out[12] = (seq shr 24).toByte()
+        out[13] = (seq shr 16).toByte()
+        out[14] = (seq shr 8).toByte()
+        out[15] = seq.toByte()
+        // [16..19] reserved 0.
+        out[20] = (payload.size shr 8).toByte()
+        out[21] = payload.size.toByte()
+        out[22] = flags.toByte()
+        out[TTL_INDEX] = ttl.coerceIn(0, MAX_TTL).toByte()
+        payload.copyInto(out, HEADER_SIZE)
+        return out
+    }
+
+    /**
+     * Returns a copy of [raw] with the TTL byte replaced by [ttl]
+     * (clamped to 0..[MAX_TTL]). Relays use this to decrement TTL without
+     * rebuilding the packet, so the senderId header bytes survive exactly —
+     * rebuilding through [build] would corrupt them, because [Parsed]
+     * carries the senderId hex-encoded while build() re-encodes the string
+     * form. Returns a copy of [raw] unchanged when it is not a valid
+     * packet.
+     */
+    fun withTtl(raw: ByteArray, ttl: Int): ByteArray {
+        if (raw.size < HEADER_SIZE) return raw.copyOf()
+        if (raw[0] != MAGIC || raw[1] != VERSION) return raw.copyOf()
+        val copy = raw.copyOf()
+        copy[TTL_INDEX] = ttl.coerceIn(0, MAX_TTL).toByte()
+        return copy
+    }
+
+    /**
+     * Parses [length] bytes of [data]. Returns null on bad magic, bad
+     * version, or a length shorter than the header plus declared payload.
+     * Never throws on bad input.
+     */
+    fun parse(data: ByteArray, length: Int): Parsed? {
+        if (length < HEADER_SIZE || length > data.size) return null
+        if (data[0] != MAGIC) return null
+        if (data[1] != VERSION) return null
+        val payloadLength = ((data[20].toInt() and 0xFF) shl 8) or
+            (data[21].toInt() and 0xFF)
+        if (length < HEADER_SIZE + payloadLength) return null
+        val type = data[2]
+        val channel = data[3].toInt() and 0xFF
+        val senderId = data.copyOfRange(4, 12).joinToString("") { "%02x".format(it) }
+        val seq = ((data[12].toLong() and 0xFF) shl 24) or
+            ((data[13].toLong() and 0xFF) shl 16) or
+            ((data[14].toLong() and 0xFF) shl 8) or
+            (data[15].toLong() and 0xFF)
+        val flags = data[22].toInt() and 0xFF
+        val ttl = data[TTL_INDEX].toInt() and 0xFF
+        val payload = data.copyOfRange(HEADER_SIZE, HEADER_SIZE + payloadLength)
+        return Parsed(type, channel, senderId, seq, flags, ttl, payload)
+    }
+
+    /**
+     * Hex-encodes the first 8 UTF-8 bytes of [senderId] (zero-padded),
+     * matching how [build] writes the senderId header field and how
+     * [parse] reports it, so a device can recognise its own packets.
+     */
+    fun senderIdHex(senderId: String): String {
+        val raw = senderId.toByteArray(Charsets.UTF_8)
+        val bytes = ByteArray(8) { index -> if (index < raw.size) raw[index] else 0 }
+        val hexChars = "0123456789abcdef"
+        return buildString(16) {
+            for (byte in bytes) {
+                val value = byte.toInt() and 0xFF
+                append(hexChars[value shr 4])
+                append(hexChars[value and 0x0F])
+            }
+        }
+    }
+
+    /**
+     * Hop count of a received packet: how many relays it already passed.
+     * A directly received packet has TTL [MAX_TTL] (0 hops). Legacy
+     * (v1.0.0) packets carry no hop information and report 0.
+     */
+    fun hopsOf(parsed: Parsed): Int {
+        if (parsed.flags and FLAG_RELAYABLE == 0) return 0
+        return (MAX_TTL - parsed.ttl).coerceIn(0, MAX_TTL)
+    }
+}
