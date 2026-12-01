@@ -1,1 +1,170 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLmJvb2xlYW5QcmVmZXJlbmNlc0tleQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuZWRpdAppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuZmxvYXRQcmVmZXJlbmNlc0tleQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuaW50UHJlZmVyZW5jZXNLZXkKaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLnN0cmluZ1ByZWZlcmVuY2VzS2V5CmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMucHJlZmVyZW5jZXNEYXRhU3RvcmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXAKaW1wb3J0IGphdmEudXRpbC5VVUlECgpwcml2YXRlIHZhbCBDb250ZXh0LmRhdGFTdG9yZTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPiBieSBwcmVmZXJlbmNlc0RhdGFTdG9yZShuYW1lID0gInJhZGlvbGlua19zZXR0aW5ncyIpCgpjbGFzcyBTZXR0aW5nc1N0b3JlKHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQpIHsKCiAgICB2YWwgbGFuZ3VhZ2U6IEZsb3c8U3RyaW5nPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfTEFOR1VBR0VdID86ICJibiIgfQoKICAgIHZhbCBjYWxsc2lnbjogRmxvdzxTdHJpbmc+ID0KICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5kYXRhLm1hcCB7IGl0W0tFWV9DQUxMU0lHTl0gPzogIldBRkEgUmFkaW9MaW5rIiB9CgogICAgdmFsIGRldmljZUlkOiBGbG93PFN0cmluZz4gPQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmRhdGEubWFwIHsgaXRbS0VZX0RFVklDRV9JRF0gPzogIiIgfQoKICAgIHZhbCBtaWNHYWluOiBGbG93PEZsb2F0PiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfTUlDX0dBSU5dID86IDEuMGYgfQoKICAgIHZhbCBzcGVha2VyTW9kZTogRmxvdzxCb29sZWFuPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfU1BFQUtFUl9NT0RFXSA/OiB0cnVlIH0KCiAgICB2YWwgdm9sdW1lUHR0RW5hYmxlZDogRmxvdzxCb29sZWFuPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfVk9MVU1FX1BUVF0gPzogdHJ1ZSB9CgogICAgdmFsIHJvZ2VyQmVlcEVuYWJsZWQ6IEZsb3c8Qm9vbGVhbj4gPQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmRhdGEubWFwIHsgaXRbS0VZX1JPR0VSX0JFRVBdID86IHRydWUgfQoKICAgIC8qKiBNdWx0aS1ob3AgcmVsYXkgb24vb2ZmIChkZWZhdWx0IG9uKS4gUGVyc2lzdGVkOyBzZWUgW01lc2hSZWxheV0uICovCiAgICB2YWwgcmVsYXlFbmFibGVkOiBGbG93PEJvb2xlYW4+ID0KICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5kYXRhLm1hcCB7IGl0W0tFWV9SRUxBWV9FTkFCTEVEXSA/OiB0cnVlIH0KCiAgICAvKiogQXV0byBjaGFubmVsIHNjYW46IHJlLXNjYW4gQ0ggMDEuLjE2IGV2ZXJ5IDMwIHMgKGRlZmF1bHQgb2ZmKS4gKi8KICAgIHZhbCBhdXRvU2NhbkVuYWJsZWQ6IEZsb3c8Qm9vbGVhbj4gPQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmRhdGEubWFwIHsgaXRbS0VZX0FVVE9fU0NBTl9FTkFCTEVEXSA/OiBmYWxzZSB9CgogICAgLyoqIEhhcmR3YXJlIGVjaG8gY2FuY2VsbGF0aW9uIG9uL29mZiAoZGVmYXVsdCBvbjsgZGV2aWNlIHN1cHBvcnQgcGVybWl0dGluZykuICovCiAgICB2YWwgZWNob0NhbmNlbGxhdGlvbkVuYWJsZWQ6IEZsb3c8Qm9vbGVhbj4gPQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmRhdGEubWFwIHsgaXRbS0VZX0VDSE9fQ0FOQ0VMTEFUSU9OXSA/OiB0cnVlIH0KCiAgICAvKiogSGFyZHdhcmUgbm9pc2Ugc3VwcHJlc3Npb24gb24vb2ZmIChkZWZhdWx0IG9uOyBkZXZpY2Ugc3VwcG9ydCBwZXJtaXR0aW5nKS4gKi8KICAgIHZhbCBub2lzZVN1cHByZXNzaW9uRW5hYmxlZDogRmxvdzxCb29sZWFuPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfTk9JU0VfU1VQUFJFU1NJT05dID86IHRydWUgfQoKICAgIC8qKiBUYWxrIG1vZGU6ICJQVFQiIG9yICJJTlRFUkNPTSIgKGRlZmF1bHQgIlBUVCIpLiAqLwogICAgdmFsIHRhbGtNb2RlOiBGbG93PFN0cmluZz4gPQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmRhdGEubWFwIHsgaXRbS0VZX1RBTEtfTU9ERV0gPzogIlBUVCIgfQoKICAgIHZhbCBndWFyZE9mZmljZU5hbWU6IEZsb3c8U3RyaW5nPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfR1VBUkRfT0ZGSUNFXSA/OiAiIiB9CgogICAgdmFsIGd1YXJkUG9zdE5hbWU6IEZsb3c8U3RyaW5nPiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfR1VBUkRfUE9TVF0gPzogIiIgfQoKICAgIHZhbCBzdXBlcnZpc29yUGluSGFzaDogRmxvdzxTdHJpbmc/PiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfU1VQRVJWSVNPUl9QSU5fSEFTSF0gfQoKICAgIHZhbCBsYXN0TW9kZTogRmxvdzxTdHJpbmc+ID0KICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5kYXRhLm1hcCB7IGl0W0tFWV9MQVNUX01PREVdID86ICJPTkxJTkUiIH0KCiAgICB2YWwgbGFzdENoYW5uZWw6IEZsb3c8SW50PiA9CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZGF0YS5tYXAgeyBpdFtLRVlfTEFTVF9DSEFOTkVMXSA/OiAxIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRMYW5ndWFnZSh2OiBTdHJpbmcpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgaXRbS0VZX0xBTkdVQUdFXSA9IHYgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHNldENhbGxzaWduKHY6IFN0cmluZykgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfQ0FMTFNJR05dID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gZW5zdXJlRGV2aWNlSWQoKTogU3RyaW5nIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBjb250ZXh0LmRhdGFTdG9yZS5kYXRhLmZpcnN0KClbS0VZX0RFVklDRV9JRF0KICAgICAgICBpZiAoZXhpc3RpbmcgIT0gbnVsbCkgcmV0dXJuIGV4aXN0aW5nCiAgICAgICAgdmFsIGlkID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKQogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfREVWSUNFX0lEXSA9IGlkIH0KICAgICAgICByZXR1cm4gaWQKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRNaWNHYWluKHY6IEZsb2F0KSB7CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZWRpdCB7IGl0W0tFWV9NSUNfR0FJTl0gPSB2LmNvZXJjZUluKDAuNWYsIDMuMGYpIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRTcGVha2VyTW9kZSh2OiBCb29sZWFuKSB7CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZWRpdCB7IGl0W0tFWV9TUEVBS0VSX01PREVdID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0Vm9sdW1lUHR0RW5hYmxlZCh2OiBCb29sZWFuKSB7CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZWRpdCB7IGl0W0tFWV9WT0xVTUVfUFRUXSA9IHYgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHNldFJvZ2VyQmVlcEVuYWJsZWQodjogQm9vbGVhbikgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfUk9HRVJfQkVFUF0gPSB2IH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRSZWxheUVuYWJsZWQodjogQm9vbGVhbikgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfUkVMQVlfRU5BQkxFRF0gPSB2IH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRBdXRvU2NhbkVuYWJsZWQodjogQm9vbGVhbikgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfQVVUT19TQ0FOX0VOQUJMRURdID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0RWNob0NhbmNlbGxhdGlvbkVuYWJsZWQodjogQm9vbGVhbikgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfRUNIT19DQU5DRUxMQVRJT05dID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0Tm9pc2VTdXBwcmVzc2lvbkVuYWJsZWQodjogQm9vbGVhbikgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgeyBpdFtLRVlfTk9JU0VfU1VQUFJFU1NJT05dID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0VGFsa01vZGUodjogU3RyaW5nKSB7CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZWRpdCB7IGl0W0tFWV9UQUxLX01PREVdID0gaWYgKHYgPT0gIklOVEVSQ09NIikgIklOVEVSQ09NIiBlbHNlICJQVFQiIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRHdWFyZE9mZmljZU5hbWUodjogU3RyaW5nKSB7CiAgICAgICAgY29udGV4dC5kYXRhU3RvcmUuZWRpdCB7IGl0W0tFWV9HVUFSRF9PRkZJQ0VdID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0R3VhcmRQb3N0TmFtZSh2OiBTdHJpbmcpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgaXRbS0VZX0dVQVJEX1BPU1RdID0gdiB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gc2V0U3VwZXJ2aXNvclBpbkhhc2godjogU3RyaW5nPykgewogICAgICAgIGNvbnRleHQuZGF0YVN0b3JlLmVkaXQgewogICAgICAgICAgICBpZiAodiA9PSBudWxsKSBpdC5yZW1vdmUoS0VZX1NVUEVSVklTT1JfUElOX0hBU0gpIGVsc2UgaXRbS0VZX1NVUEVSVklTT1JfUElOX0hBU0hdID0gdgogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRMYXN0TW9kZSh2OiBTdHJpbmcpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgaXRbS0VZX0xBU1RfTU9ERV0gPSB2IH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBzZXRMYXN0Q2hhbm5lbCh2OiBJbnQpIHsKICAgICAgICBjb250ZXh0LmRhdGFTdG9yZS5lZGl0IHsgaXRbS0VZX0xBU1RfQ0hBTk5FTF0gPSB2LmNvZXJjZUluKDEsIDE2KSB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgS0VZX0xBTkdVQUdFID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhbmd1YWdlIikKICAgICAgICB2YWwgS0VZX0NBTExTSUdOID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImNhbGxzaWduIikKICAgICAgICB2YWwgS0VZX0RFVklDRV9JRCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJkZXZpY2VfaWQiKQogICAgICAgIHZhbCBLRVlfTUlDX0dBSU4gPSBmbG9hdFByZWZlcmVuY2VzS2V5KCJtaWNfZ2FpbiIpCiAgICAgICAgdmFsIEtFWV9TUEVBS0VSX01PREUgPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoInNwZWFrZXJfbW9kZSIpCiAgICAgICAgdmFsIEtFWV9WT0xVTUVfUFRUID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJ2b2x1bWVfcHR0X2VuYWJsZWQiKQogICAgICAgIHZhbCBLRVlfUk9HRVJfQkVFUCA9IGJvb2xlYW5QcmVmZXJlbmNlc0tleSgicm9nZXJfYmVlcF9lbmFibGVkIikKICAgICAgICB2YWwgS0VZX1JFTEFZX0VOQUJMRUQgPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoInJlbGF5X2VuYWJsZWQiKQogICAgICAgIHZhbCBLRVlfQVVUT19TQ0FOX0VOQUJMRUQgPSBib29sZWFuUHJlZmVyZW5jZXNLZXkoImF1dG9fc2Nhbl9lbmFibGVkIikKICAgICAgICB2YWwgS0VZX0VDSE9fQ0FOQ0VMTEFUSU9OID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJlY2hvX2NhbmNlbGxhdGlvbl9lbmFibGVkIikKICAgICAgICB2YWwgS0VZX05PSVNFX1NVUFBSRVNTSU9OID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJub2lzZV9zdXBwcmVzc2lvbl9lbmFibGVkIikKICAgICAgICB2YWwgS0VZX1RBTEtfTU9ERSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJ0YWxrX21vZGUiKQogICAgICAgIHZhbCBLRVlfR1VBUkRfT0ZGSUNFID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImd1YXJkX29mZmljZV9uYW1lIikKICAgICAgICB2YWwgS0VZX0dVQVJEX1BPU1QgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiZ3VhcmRfcG9zdF9uYW1lIikKICAgICAgICB2YWwgS0VZX1NVUEVSVklTT1JfUElOX0hBU0ggPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgic3VwZXJ2aXNvcl9waW5faGFzaCIpCiAgICAgICAgdmFsIEtFWV9MQVNUX01PREUgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgibGFzdF9tb2RlIikKICAgICAgICB2YWwgS0VZX0xBU1RfQ0hBTk5FTCA9IGludFByZWZlcmVuY2VzS2V5KCJsYXN0X2NoYW5uZWwiKQogICAgfQp9Cg==
+package com.mehedi364.radiolink.data
+
+import android.content.Context
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.floatPreferencesKey
+import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import java.util.UUID
+
+private val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "radiolink_settings")
+
+class SettingsStore(private val context: Context) {
+
+    val language: Flow<String> =
+        context.dataStore.data.map { it[KEY_LANGUAGE] ?: "bn" }
+
+    val callsign: Flow<String> =
+        context.dataStore.data.map { it[KEY_CALLSIGN] ?: "WAFA RadioLink" }
+
+    val deviceId: Flow<String> =
+        context.dataStore.data.map { it[KEY_DEVICE_ID] ?: "" }
+
+    val micGain: Flow<Float> =
+        context.dataStore.data.map { it[KEY_MIC_GAIN] ?: 1.0f }
+
+    val speakerMode: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_SPEAKER_MODE] ?: true }
+
+    val volumePttEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_VOLUME_PTT] ?: true }
+
+    val rogerBeepEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_ROGER_BEEP] ?: true }
+
+    /** Multi-hop relay on/off (default on). Persisted; see [MeshRelay]. */
+    val relayEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_RELAY_ENABLED] ?: true }
+
+    /** Auto channel scan: re-scan CH 01..16 every 30 s (default off). */
+    val autoScanEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_AUTO_SCAN_ENABLED] ?: false }
+
+    /** Hardware echo cancellation on/off (default on; device support permitting). */
+    val echoCancellationEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_ECHO_CANCELLATION] ?: true }
+
+    /** Hardware noise suppression on/off (default on; device support permitting). */
+    val noiseSuppressionEnabled: Flow<Boolean> =
+        context.dataStore.data.map { it[KEY_NOISE_SUPPRESSION] ?: true }
+
+    /** Talk mode: "PTT" or "INTERCOM" (default "PTT"). */
+    val talkMode: Flow<String> =
+        context.dataStore.data.map { it[KEY_TALK_MODE] ?: "PTT" }
+
+    val guardOfficeName: Flow<String> =
+        context.dataStore.data.map { it[KEY_GUARD_OFFICE] ?: "" }
+
+    val guardPostName: Flow<String> =
+        context.dataStore.data.map { it[KEY_GUARD_POST] ?: "" }
+
+    val supervisorPinHash: Flow<String?> =
+        context.dataStore.data.map { it[KEY_SUPERVISOR_PIN_HASH] }
+
+    val lastMode: Flow<String> =
+        context.dataStore.data.map { it[KEY_LAST_MODE] ?: "ONLINE" }
+
+    val lastChannel: Flow<Int> =
+        context.dataStore.data.map { it[KEY_LAST_CHANNEL] ?: 1 }
+
+    suspend fun setLanguage(v: String) {
+        context.dataStore.edit { it[KEY_LANGUAGE] = v }
+    }
+
+    suspend fun setCallsign(v: String) {
+        context.dataStore.edit { it[KEY_CALLSIGN] = v }
+    }
+
+    suspend fun ensureDeviceId(): String {
+        val existing = context.dataStore.data.first()[KEY_DEVICE_ID]
+        if (existing != null) return existing
+        val id = UUID.randomUUID().toString()
+        context.dataStore.edit { it[KEY_DEVICE_ID] = id }
+        return id
+    }
+
+    suspend fun setMicGain(v: Float) {
+        context.dataStore.edit { it[KEY_MIC_GAIN] = v.coerceIn(0.5f, 3.0f) }
+    }
+
+    suspend fun setSpeakerMode(v: Boolean) {
+        context.dataStore.edit { it[KEY_SPEAKER_MODE] = v }
+    }
+
+    suspend fun setVolumePttEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_VOLUME_PTT] = v }
+    }
+
+    suspend fun setRogerBeepEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_ROGER_BEEP] = v }
+    }
+
+    suspend fun setRelayEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_RELAY_ENABLED] = v }
+    }
+
+    suspend fun setAutoScanEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_AUTO_SCAN_ENABLED] = v }
+    }
+
+    suspend fun setEchoCancellationEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_ECHO_CANCELLATION] = v }
+    }
+
+    suspend fun setNoiseSuppressionEnabled(v: Boolean) {
+        context.dataStore.edit { it[KEY_NOISE_SUPPRESSION] = v }
+    }
+
+    suspend fun setTalkMode(v: String) {
+        context.dataStore.edit { it[KEY_TALK_MODE] = if (v == "INTERCOM") "INTERCOM" else "PTT" }
+    }
+
+    suspend fun setGuardOfficeName(v: String) {
+        context.dataStore.edit { it[KEY_GUARD_OFFICE] = v }
+    }
+
+    suspend fun setGuardPostName(v: String) {
+        context.dataStore.edit { it[KEY_GUARD_POST] = v }
+    }
+
+    suspend fun setSupervisorPinHash(v: String?) {
+        context.dataStore.edit {
+            if (v == null) it.remove(KEY_SUPERVISOR_PIN_HASH) else it[KEY_SUPERVISOR_PIN_HASH] = v
+        }
+    }
+
+    suspend fun setLastMode(v: String) {
+        context.dataStore.edit { it[KEY_LAST_MODE] = v }
+    }
+
+    suspend fun setLastChannel(v: Int) {
+        context.dataStore.edit { it[KEY_LAST_CHANNEL] = v.coerceIn(1, 16) }
+    }
+
+    private companion object {
+        val KEY_LANGUAGE = stringPreferencesKey("language")
+        val KEY_CALLSIGN = stringPreferencesKey("callsign")
+        val KEY_DEVICE_ID = stringPreferencesKey("device_id")
+        val KEY_MIC_GAIN = floatPreferencesKey("mic_gain")
+        val KEY_SPEAKER_MODE = booleanPreferencesKey("speaker_mode")
+        val KEY_VOLUME_PTT = booleanPreferencesKey("volume_ptt_enabled")
+        val KEY_ROGER_BEEP = booleanPreferencesKey("roger_beep_enabled")
+        val KEY_RELAY_ENABLED = booleanPreferencesKey("relay_enabled")
+        val KEY_AUTO_SCAN_ENABLED = booleanPreferencesKey("auto_scan_enabled")
+        val KEY_ECHO_CANCELLATION = booleanPreferencesKey("echo_cancellation_enabled")
+        val KEY_NOISE_SUPPRESSION = booleanPreferencesKey("noise_suppression_enabled")
+        val KEY_TALK_MODE = stringPreferencesKey("talk_mode")
+        val KEY_GUARD_OFFICE = stringPreferencesKey("guard_office_name")
+        val KEY_GUARD_POST = stringPreferencesKey("guard_post_name")
+        val KEY_SUPERVISOR_PIN_HASH = stringPreferencesKey("supervisor_pin_hash")
+        val KEY_LAST_MODE = stringPreferencesKey("last_mode")
+        val KEY_LAST_CHANNEL = intPreferencesKey("last_channel")
+    }
+}
