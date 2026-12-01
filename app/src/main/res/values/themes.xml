@@ -2,5 +2,5 @@
 <resources>
     <!-- Compose (RadioLinkTheme) owns the app's look; this theme only
          provides the window frame for MainActivity. -->
-    <style name="Theme.RadioLink" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.RadioLink" parent="Theme.AppCompat.DayNight.NoActionBar" />
 </resources>
