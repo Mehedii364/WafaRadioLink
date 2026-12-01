@@ -1,1 +1,38 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhCgovKiogUHVibGljIGNoYW5uZWxzIENIIDAxLi4xNi4gRGVmaW5lZCBvbmNlIGhlcmUgc28gZXZlcnkgbW9kdWxlIOKAlCB0aGUKICogIGNoYW5uZWwgbGlzdCwgcm9vbSBzeW5jLCBhbmQgdGVzdHMg4oCUIGFncmVlcyBvbiB0aGUgY291bnQuICovCmNvbnN0IHZhbCBQVUJMSUNfQ0hBTk5FTF9DT1VOVCA9IDE2CgplbnVtIGNsYXNzIFJhZGlvTW9kZSB7IE9OTElORSwgT0ZGTElORV9MQU4sIE9GRkxJTkVfUDJQLCBPRkZMSU5FX0JSSURHRSB9CgovKioKICogSG93IHRoZSB1c2VyIHRhbGtzLgogKiAtIFBUVDogY2xhc3NpYyB3YWxraWUtdGFsa2llIOKAlCBob2xkIHRoZSBidXR0b24gKG9yIGhhbmRzLWZyZWUgdG9nZ2xlKSB0bwogKiAgIHRyYW5zbWl0OyBvdGhlcndpc2Ugb25seSBsaXN0ZW5pbmcuCiAqIC0gSU5URVJDT006IGZ1bGwtZHVwbGV4IDItd2F5IOKAlCBjYXB0dXJlIGFuZCBwbGF5YmFjayBydW4gY29udGludW91c2x5LAogKiAgIGxpa2UgYSBwaG9uZSBjYWxsLiBObyBQVFQgcHJlc3MgbmVlZGVkLiBXb3JrcyBiZXN0IHdpdGggZWNobwogKiAgIGNhbmNlbGxhdGlvbiBlbmFibGVkIChzZWUgQXVkaW9FbmdpbmUpLgogKi8KZW51bSBjbGFzcyBUYWxrTW9kZSB7IFBUVCwgSU5URVJDT00gfQoKZGF0YSBjbGFzcyBQZWVyKAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGxhc3RTZWVuQXQ6IExvbmcgPSAwTCwKICAgIC8qKgogICAgICogUmVsYXkgaG9wcyBmcm9tIHVzIHRvIHRoaXMgcGVlciAob2ZmbGluZSBtZXNoIG9ubHkpOiAwID0gaGVhcmQKICAgICAqIGRpcmVjdGx5LCAxLi4zID0gaGVhcmQgdmlhIHRoYXQgbWFueSByZWxheXMuIE9ubGluZSBwZWVycyBhbHdheXMKICAgICAqIHJlcG9ydCAwLiB2MS4wLjAgKCJsZWdhY3kiKSBwZWVycyBhbHNvIHJlcG9ydCAwIOKAlCB2MSBwYWNrZXRzIGNhcnJ5CiAgICAgKiBubyBob3AgaW5mb3JtYXRpb24uCiAgICAgKi8KICAgIHZhbCBob3BzOiBJbnQgPSAwCikKCmRhdGEgY2xhc3MgQ2hhbm5lbEluZm8odmFsIG51bWJlcjogSW50LCB2YWwgbG9ja2VkOiBCb29sZWFuID0gZmFsc2UsIHZhbCBhY3RpdmVQZWVyczogSW50ID0gMCkKCnNlYWxlZCBpbnRlcmZhY2UgVGFsa1N0YXRlIHsKICAgIGRhdGEgb2JqZWN0IElkbGUgOiBUYWxrU3RhdGUKICAgIGRhdGEgb2JqZWN0IFRhbGtpbmcgOiBUYWxrU3RhdGUKICAgIGRhdGEgY2xhc3MgTGlzdGVuaW5nKHZhbCBzcGVha2VyTmFtZTogU3RyaW5nKSA6IFRhbGtTdGF0ZQp9Cg==
+package com.mehedi364.radiolink.data
+
+/** Public channels CH 01..16. Defined once here so every module — the
+ *  channel list, room sync, and tests — agrees on the count. */
+const val PUBLIC_CHANNEL_COUNT = 16
+
+enum class RadioMode { ONLINE, OFFLINE_LAN, OFFLINE_P2P, OFFLINE_BRIDGE }
+
+/**
+ * How the user talks.
+ * - PTT: classic walkie-talkie — hold the button (or hands-free toggle) to
+ *   transmit; otherwise only listening.
+ * - INTERCOM: full-duplex 2-way — capture and playback run continuously,
+ *   like a phone call. No PTT press needed. Works best with echo
+ *   cancellation enabled (see AudioEngine).
+ */
+enum class TalkMode { PTT, INTERCOM }
+
+data class Peer(
+    val id: String,
+    val name: String,
+    val lastSeenAt: Long = 0L,
+    /**
+     * Relay hops from us to this peer (offline mesh only): 0 = heard
+     * directly, 1..3 = heard via that many relays. Online peers always
+     * report 0. v1.0.0 ("legacy") peers also report 0 — v1 packets carry
+     * no hop information.
+     */
+    val hops: Int = 0
+)
+
+data class ChannelInfo(val number: Int, val locked: Boolean = false, val activePeers: Int = 0)
+
+sealed interface TalkState {
+    data object Idle : TalkState
+    data object Talking : TalkState
+    data class Listening(val speakerName: String) : TalkState
+}
