@@ -1,1 +1,44 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uLmNvbXBvc2UuTmF2SG9zdAppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbi5jb21wb3NlLmNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24uY29tcG9zZS5yZW1lbWJlck5hdkNvbnRyb2xsZXIKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuQXBwU3RhdGUKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLnVpLnNjcmVlbnMuR3VhcmREdXR5U2NyZWVuCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5zY3JlZW5zLkhvbWVTY3JlZW4KaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLnVpLnNjcmVlbnMuUHJpdmF0ZVJvb21TY3JlZW4KaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLnVpLnNjcmVlbnMuU2V0dGluZ3NTY3JlZW4KCkBDb21wb3NhYmxlCmZ1biBSYWRpb0xpbmtOYXYoYXBwU3RhdGU6IEFwcFN0YXRlKSB7CiAgICB2YWwgbmF2Q29udHJvbGxlciA9IHJlbWVtYmVyTmF2Q29udHJvbGxlcigpCiAgICBOYXZIb3N0KG5hdkNvbnRyb2xsZXIgPSBuYXZDb250cm9sbGVyLCBzdGFydERlc3RpbmF0aW9uID0gImhvbWUiKSB7CiAgICAgICAgY29tcG9zYWJsZSgiaG9tZSIpIHsKICAgICAgICAgICAgSG9tZVNjcmVlbigKICAgICAgICAgICAgICAgIGFwcFN0YXRlID0gYXBwU3RhdGUsCiAgICAgICAgICAgICAgICBvblByaXZhdGVSb29tID0geyBuYXZDb250cm9sbGVyLm5hdmlnYXRlKCJwcml2YXRlX3Jvb20iKSB9LAogICAgICAgICAgICAgICAgb25HdWFyZER1dHkgPSB7IG5hdkNvbnRyb2xsZXIubmF2aWdhdGUoImd1YXJkX2R1dHkiKSB9LAogICAgICAgICAgICAgICAgb25TZXR0aW5ncyA9IHsgbmF2Q29udHJvbGxlci5uYXZpZ2F0ZSgic2V0dGluZ3MiKSB9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgY29tcG9zYWJsZSgicHJpdmF0ZV9yb29tIikgewogICAgICAgICAgICBQcml2YXRlUm9vbVNjcmVlbigKICAgICAgICAgICAgICAgIGFwcFN0YXRlID0gYXBwU3RhdGUsCiAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIGNvbXBvc2FibGUoImd1YXJkX2R1dHkiKSB7CiAgICAgICAgICAgIEd1YXJkRHV0eVNjcmVlbigKICAgICAgICAgICAgICAgIGFwcFN0YXRlID0gYXBwU3RhdGUsCiAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIGNvbXBvc2FibGUoInNldHRpbmdzIikgewogICAgICAgICAgICBTZXR0aW5nc1NjcmVlbigKICAgICAgICAgICAgICAgIGFwcFN0YXRlID0gYXBwU3RhdGUsCiAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IG5hdkNvbnRyb2xsZXIucG9wQmFja1N0YWNrKCkgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package com.mehedi364.radiolink.ui
+
+import androidx.compose.runtime.Composable
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import com.mehedi364.radiolink.data.AppState
+import com.mehedi364.radiolink.ui.screens.GuardDutyScreen
+import com.mehedi364.radiolink.ui.screens.HomeScreen
+import com.mehedi364.radiolink.ui.screens.PrivateRoomScreen
+import com.mehedi364.radiolink.ui.screens.SettingsScreen
+
+@Composable
+fun RadioLinkNav(appState: AppState) {
+    val navController = rememberNavController()
+    NavHost(navController = navController, startDestination = "home") {
+        composable("home") {
+            HomeScreen(
+                appState = appState,
+                onPrivateRoom = { navController.navigate("private_room") },
+                onGuardDuty = { navController.navigate("guard_duty") },
+                onSettings = { navController.navigate("settings") }
+            )
+        }
+        composable("private_room") {
+            PrivateRoomScreen(
+                appState = appState,
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable("guard_duty") {
+            GuardDutyScreen(
+                appState = appState,
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable("settings") {
+            SettingsScreen(
+                appState = appState,
+                onBack = { navController.popBackStack() }
+            )
+        }
+    }
+}
