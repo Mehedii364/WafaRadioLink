@@ -1,1 +1,111 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsubmV0LlBhY2tldAppbXBvcnQgb3JnLmp1bml0LkFmdGVyCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuQXNzdW1lLmFzc3VtZVRydWUKaW1wb3J0IG9yZy5qdW5pdC5CZWZvcmUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3B5T25Xcml0ZUFycmF5TGlzdAoKLyoqCiAqIFNvY2tldC1sZXZlbCB0ZXN0OiBhIHJlYWwgW01lc2hSZWxheV0gd2lyZWQgdG8gdHdvIHJlYWwKICogW1VkcFZvaWNlVHJhbnNwb3J0XSBzb2NrZXRzLCBvYnNlcnZlZCBieSBhIHRoaXJkIHNvY2tldC4KICoKICogVGhpcyB0ZXN0IG5lZWRzIG11bHRpY2FzdCBsb29wYmFjayAoYSBwYWNrZXQgc2VudCB0byB0aGUgZ3JvdXAgbXVzdCBiZQogKiBkZWxpdmVyZWQgdG8gbG9jYWwgc29ja2V0cyBqb2luZWQgdG8gdGhlIHNhbWUgZ3JvdXApLiBOb3QgZXZlcnkKICogZW52aXJvbm1lbnQgcHJvdmlkZXMgaXQg4oCUIGhlYWRsZXNzIENJIGNvbnRhaW5lcnMgb2Z0ZW4gZG9uJ3Qg4oCUIHNvIHRoZQogKiB0ZXN0IFNLSVBTIChkb2VzIG5vdCBmYWlsKSB3aGVuIHRoZSBvcmlnaW5hbCBwYWNrZXQgaXMgbmV2ZXIgb2JzZXJ2ZWQuCiAqIFRoZSByZWxheSBsb2dpYyBpdHNlbGYgaXMgY292ZXJlZCB3aXRob3V0IHNvY2tldHMgaW4gW01lc2hSZWxheVRlc3RdLgogKi8KY2xhc3MgTWVzaFJlbGF5U29ja2V0VGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgcG9ydCA9IDUzOTEzCiAgICBwcml2YXRlIHZhbCBncm91cCA9ICIyMzkuMTkyLjcuOTkiCgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgbGFuOiBVZHBWb2ljZVRyYW5zcG9ydAogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgcDJwOiBVZHBWb2ljZVRyYW5zcG9ydAogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgb2JzZXJ2ZXI6IFVkcFZvaWNlVHJhbnNwb3J0CiAgICBwcml2YXRlIGxhdGVpbml0IHZhciByZWxheTogTWVzaFJlbGF5CiAgICBwcml2YXRlIHZhbCBvYnNlcnZlZCA9IENvcHlPbldyaXRlQXJyYXlMaXN0PFBhY2tldC5QYXJzZWQ+KCkKCiAgICBAQmVmb3JlCiAgICBmdW4gc2V0VXAoKSB7CiAgICAgICAgbGFuID0gVWRwVm9pY2VUcmFuc3BvcnQocG9ydCwgZ3JvdXApCiAgICAgICAgcDJwID0gVWRwVm9pY2VUcmFuc3BvcnQocG9ydCwgZ3JvdXApCiAgICAgICAgb2JzZXJ2ZXIgPSBVZHBWb2ljZVRyYW5zcG9ydChwb3J0LCBncm91cCkKICAgICAgICBvYnNlcnZlci5vblBhY2tldCA9IHsgcGFyc2VkLCBfIC0+IG9ic2VydmVkLmFkZChwYXJzZWQpIH0KICAgICAgICByZWxheSA9IE1lc2hSZWxheShsYW4sIHAycCwgUGFja2V0LnNlbmRlcklkSGV4KCJyZWxheS1vd25lci11dWlkIikpCiAgICAgICAgcmVsYXkuc3RhcnQoKQogICAgfQoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgewogICAgICAgIHJlbGF5LnN0b3AoKQogICAgICAgIG9ic2VydmVyLnN0b3AoKQogICAgICAgIGxhbi5zdG9wKCkKICAgICAgICBwMnAuc3RvcCgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWxheWFibGVQYWNrZXRSZWFjaGVzT2JzZXJ2ZXJUaHJlZVRpbWVzKCkgewogICAgICAgIGFzc2VydFRydWUoIkxBTiB0cmFuc3BvcnQgZGlkIG5vdCBzdGFydCIsIGxhbi5zdGFydCgpKQogICAgICAgIGFzc2VydFRydWUoIlAyUCB0cmFuc3BvcnQgZGlkIG5vdCBzdGFydCIsIHAycC5zdGFydCgpKQogICAgICAgIGFzc2VydFRydWUoIk9ic2VydmVyIHRyYW5zcG9ydCBkaWQgbm90IHN0YXJ0Iiwgb2JzZXJ2ZXIuc3RhcnQoKSkKCiAgICAgICAgdmFsIHBhY2tldCA9IFBhY2tldC5idWlsZCgKICAgICAgICAgICAgUGFja2V0LlRZUEVfQVVESU8sIDEsICJ0YWxrZXItZGV2aWNlLXV1aWQiLCAxMDBMLAogICAgICAgICAgICBQYWNrZXQuRkxBR19SRUxBWUFCTEUsIGJ5dGVBcnJheU9mKDEsIDIsIDMpCiAgICAgICAgKQogICAgICAgIGxhbi5zZW5kKHBhY2tldCkKCiAgICAgICAgLy8gV2FpdCB1bnRpbCB0aGUgb3JpZ2luYWwgcGFja2V0IGlzIHNlZW4gKG9yIGdpdmUgdXA6IHRoZQogICAgICAgIC8vIGVudmlyb25tZW50IGhhcyBubyBtdWx0aWNhc3QgbG9vcGJhY2sgYW5kIHRoZSB0ZXN0IGlzIHNraXBwZWQpLgogICAgICAgIHdhaXRGb3IgeyBvYnNlcnZlZC5hbnkgeyBpdC5zZXEgPT0gMTAwTCB9IH0KICAgICAgICBhc3N1bWVUcnVlKAogICAgICAgICAgICAiTXVsdGljYXN0IGxvb3BiYWNrIHVuYXZhaWxhYmxlIGluIHRoaXMgZW52aXJvbm1lbnQiLAogICAgICAgICAgICBvYnNlcnZlZC5hbnkgeyBpdC5zZXEgPT0gMTAwTCB9CiAgICAgICAgKQoKICAgICAgICAvLyBUaGUgb2JzZXJ2ZXIgc2hvdWxkIHNlZSB0aGUgb3JpZ2luYWwgKFRUTCAzKSBwbHVzIHRoZSBicmlkZ2UKICAgICAgICAvLyBjb3B5IGFuZCB0aGUgc2FtZS1zZWdtZW50IHJlLWJyb2FkY2FzdCAoYm90aCBUVEwgMikuCiAgICAgICAgd2FpdEZvciB7IG9ic2VydmVkLmNvdW50IHsgaXQuc2VxID09IDEwMEwgfSA+PSAzIH0KICAgICAgICB2YWwgY29waWVzID0gb2JzZXJ2ZWQuZmlsdGVyIHsgaXQuc2VxID09IDEwMEwgfQogICAgICAgIHZhbCB0dGxzID0gY29waWVzLm1hcCB7IGl0LnR0bCB9LnNvcnRlZCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyLCAyLCAzKSwgdHRscykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGxlZ2FjeVBhY2tldElzQnJpZGdlZE9uY2VPbmx5KCkgewogICAgICAgIGFzc2VydFRydWUoIkxBTiB0cmFuc3BvcnQgZGlkIG5vdCBzdGFydCIsIGxhbi5zdGFydCgpKQogICAgICAgIGFzc2VydFRydWUoIlAyUCB0cmFuc3BvcnQgZGlkIG5vdCBzdGFydCIsIHAycC5zdGFydCgpKQogICAgICAgIGFzc2VydFRydWUoIk9ic2VydmVyIHRyYW5zcG9ydCBkaWQgbm90IHN0YXJ0Iiwgb2JzZXJ2ZXIuc3RhcnQoKSkKCiAgICAgICAgLy8gdjEuMC4wIHBhY2tldDogbm8gcmVsYXkgZmxhZywgVFRMIGJ5dGUgMC4KICAgICAgICB2YWwgcGFja2V0ID0gUGFja2V0LmJ1aWxkKAogICAgICAgICAgICBQYWNrZXQuVFlQRV9BVURJTywgMSwgInRhbGtlci1kZXZpY2UtdXVpZCIsIDIwMEwsCiAgICAgICAgICAgIDAsIGJ5dGVBcnJheU9mKDQsIDUsIDYpLCB0dGwgPSAwCiAgICAgICAgKQogICAgICAgIGxhbi5zZW5kKHBhY2tldCkKCiAgICAgICAgd2FpdEZvciB7IG9ic2VydmVkLmFueSB7IGl0LnNlcSA9PSAyMDBMIH0gfQogICAgICAgIGFzc3VtZVRydWUoCiAgICAgICAgICAgICJNdWx0aWNhc3QgbG9vcGJhY2sgdW5hdmFpbGFibGUgaW4gdGhpcyBlbnZpcm9ubWVudCIsCiAgICAgICAgICAgIG9ic2VydmVkLmFueSB7IGl0LnNlcSA9PSAyMDBMIH0KICAgICAgICApCgogICAgICAgIC8vIE9yaWdpbmFsICsgb25lIGJyaWRnZSBjb3B5LCBib3RoIFRUTCAwOyBubyByZS1icm9hZGNhc3QuCiAgICAgICAgd2FpdEZvciB7IG9ic2VydmVkLmNvdW50IHsgaXQuc2VxID09IDIwMEwgfSA+PSAyIH0KICAgICAgICB2YWwgY29waWVzID0gb2JzZXJ2ZWQuZmlsdGVyIHsgaXQuc2VxID09IDIwMEwgfQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMCwgMCksIGNvcGllcy5tYXAgeyBpdC50dGwgfS5zb3J0ZWQoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB3YWl0Rm9yKHRpbWVvdXRNczogTG9uZyA9IDNfMDAwTCwgY29uZGl0aW9uOiAoKSAtPiBCb29sZWFuKSB7CiAgICAgICAgdmFsIGRlYWRsaW5lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgKyB0aW1lb3V0TXMKICAgICAgICB3aGlsZSAoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgPCBkZWFkbGluZSkgewogICAgICAgICAgICBpZiAoY29uZGl0aW9uKCkpIHJldHVybgogICAgICAgICAgICBUaHJlYWQuc2xlZXAoNTApCiAgICAgICAgfQogICAgfQp9Cg==
+package com.mehedi364.radiolink.offline
+
+import com.mehedi364.radiolink.net.Packet
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
+import org.junit.Before
+import org.junit.Test
+import java.util.concurrent.CopyOnWriteArrayList
+
+/**
+ * Socket-level test: a real [MeshRelay] wired to two real
+ * [UdpVoiceTransport] sockets, observed by a third socket.
+ *
+ * This test needs multicast loopback (a packet sent to the group must be
+ * delivered to local sockets joined to the same group). Not every
+ * environment provides it — headless CI containers often don't — so the
+ * test SKIPS (does not fail) when the original packet is never observed.
+ * The relay logic itself is covered without sockets in [MeshRelayTest].
+ */
+class MeshRelaySocketTest {
+
+    private val port = 53913
+    private val group = "239.192.7.99"
+
+    private lateinit var lan: UdpVoiceTransport
+    private lateinit var p2p: UdpVoiceTransport
+    private lateinit var observer: UdpVoiceTransport
+    private lateinit var relay: MeshRelay
+    private val observed = CopyOnWriteArrayList<Packet.Parsed>()
+
+    @Before
+    fun setUp() {
+        lan = UdpVoiceTransport(port, group)
+        p2p = UdpVoiceTransport(port, group)
+        observer = UdpVoiceTransport(port, group)
+        observer.onPacket = { parsed, _ -> observed.add(parsed) }
+        relay = MeshRelay(lan, p2p, Packet.senderIdHex("relay-owner-uuid"))
+        relay.start()
+    }
+
+    @After
+    fun tearDown() {
+        relay.stop()
+        observer.stop()
+        lan.stop()
+        p2p.stop()
+    }
+
+    @Test
+    fun relayablePacketReachesObserverThreeTimes() {
+        assertTrue("LAN transport did not start", lan.start())
+        assertTrue("P2P transport did not start", p2p.start())
+        assertTrue("Observer transport did not start", observer.start())
+
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "talker-device-uuid", 100L,
+            Packet.FLAG_RELAYABLE, byteArrayOf(1, 2, 3)
+        )
+        lan.send(packet)
+
+        // Wait until the original packet is seen (or give up: the
+        // environment has no multicast loopback and the test is skipped).
+        waitFor { observed.any { it.seq == 100L } }
+        assumeTrue(
+            "Multicast loopback unavailable in this environment",
+            observed.any { it.seq == 100L }
+        )
+
+        // The observer should see the original (TTL 3) plus the bridge
+        // copy and the same-segment re-broadcast (both TTL 2).
+        waitFor { observed.count { it.seq == 100L } >= 3 }
+        val copies = observed.filter { it.seq == 100L }
+        val ttls = copies.map { it.ttl }.sorted()
+        assertEquals(listOf(2, 2, 3), ttls)
+    }
+
+    @Test
+    fun legacyPacketIsBridgedOnceOnly() {
+        assertTrue("LAN transport did not start", lan.start())
+        assertTrue("P2P transport did not start", p2p.start())
+        assertTrue("Observer transport did not start", observer.start())
+
+        // v1.0.0 packet: no relay flag, TTL byte 0.
+        val packet = Packet.build(
+            Packet.TYPE_AUDIO, 1, "talker-device-uuid", 200L,
+            0, byteArrayOf(4, 5, 6), ttl = 0
+        )
+        lan.send(packet)
+
+        waitFor { observed.any { it.seq == 200L } }
+        assumeTrue(
+            "Multicast loopback unavailable in this environment",
+            observed.any { it.seq == 200L }
+        )
+
+        // Original + one bridge copy, both TTL 0; no re-broadcast.
+        waitFor { observed.count { it.seq == 200L } >= 2 }
+        val copies = observed.filter { it.seq == 200L }
+        assertEquals(listOf(0, 0), copies.map { it.ttl }.sorted())
+    }
+
+    private fun waitFor(timeoutMs: Long = 3_000L, condition: () -> Boolean) {
+        val deadline = System.currentTimeMillis() + timeoutMs
+        while (System.currentTimeMillis() < deadline) {
+            if (condition()) return
+            Thread.sleep(50)
+        }
+    }
+}
