@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5uZXQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQ3J5cHRvVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBlbmNyeXB0RGVjcnlwdFJvdW5kVHJpcCgpIHsKICAgICAgICB2YWwgc2FsdCA9IENyeXB0by5nZW5lcmF0ZVNhbHQoKQogICAgICAgIHZhbCBrZXkgPSBDcnlwdG8uZGVyaXZlS2V5KCIxMjM0Iiwgc2FsdCkKICAgICAgICB2YWwgcGxhaW50ZXh0ID0gImhlbGxvIHJhZGlvbGluayIudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgdmFsIGVuY3J5cHRlZCA9IENyeXB0by5lbmNyeXB0KGtleSwgcGxhaW50ZXh0KQogICAgICAgIHZhbCBkZWNyeXB0ZWQgPSBDcnlwdG8uZGVjcnlwdChrZXksIGVuY3J5cHRlZCkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhwbGFpbnRleHQsIGRlY3J5cHRlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRlcml2ZUtleUlzRGV0ZXJtaW5pc3RpY0ZvclNhbWVDb2RlQW5kU2FsdCgpIHsKICAgICAgICB2YWwgc2FsdCA9IENyeXB0by5nZW5lcmF0ZVNhbHQoKQogICAgICAgIHZhbCBrZXlBID0gQ3J5cHRvLmRlcml2ZUtleSgiMTIzNCIsIHNhbHQpCiAgICAgICAgdmFsIGtleUIgPSBDcnlwdG8uZGVyaXZlS2V5KCIxMjM0Iiwgc2FsdCkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhrZXlBLmVuY29kZWQsIGtleUIuZW5jb2RlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRpZmZlcmVudFNhbHRQcm9kdWNlc0RpZmZlcmVudEtleSgpIHsKICAgICAgICB2YWwga2V5QSA9IENyeXB0by5kZXJpdmVLZXkoIjEyMzQiLCBDcnlwdG8uZ2VuZXJhdGVTYWx0KCkpCiAgICAgICAgdmFsIGtleUIgPSBDcnlwdG8uZGVyaXZlS2V5KCIxMjM0IiwgQ3J5cHRvLmdlbmVyYXRlU2FsdCgpKQogICAgICAgIGFzc2VydCgha2V5QS5lbmNvZGVkLmNvbnRlbnRFcXVhbHMoa2V5Qi5lbmNvZGVkKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHdyb25nS2V5RGVjcnlwdEZhaWxzKCkgewogICAgICAgIHZhbCBzYWx0ID0gQ3J5cHRvLmdlbmVyYXRlU2FsdCgpCiAgICAgICAgdmFsIGtleSA9IENyeXB0by5kZXJpdmVLZXkoIjEyMzQiLCBzYWx0KQogICAgICAgIHZhbCB3cm9uZ0tleSA9IENyeXB0by5kZXJpdmVLZXkoIjk5OTkiLCBzYWx0KQogICAgICAgIHZhbCBlbmNyeXB0ZWQgPSBDcnlwdG8uZW5jcnlwdChrZXksICJzZWNyZXQiLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICBhc3NlcnROdWxsKENyeXB0by5kZWNyeXB0KHdyb25nS2V5LCBlbmNyeXB0ZWQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gdGFtcGVyZWRDaXBoZXJ0ZXh0RGVjcnlwdEZhaWxzKCkgewogICAgICAgIHZhbCBrZXkgPSBDcnlwdG8uZGVyaXZlS2V5KCIxMjM0IiwgQ3J5cHRvLmdlbmVyYXRlU2FsdCgpKQogICAgICAgIHZhbCBlbmNyeXB0ZWQgPSBDcnlwdG8uZW5jcnlwdChrZXksICJzZWNyZXQiLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICBlbmNyeXB0ZWRbZW5jcnlwdGVkLnNpemUgLSAxXSA9IChlbmNyeXB0ZWRbZW5jcnlwdGVkLnNpemUgLSAxXS50b0ludCgpIHhvciAweDAxKS50b0J5dGUoKQogICAgICAgIGFzc2VydE51bGwoQ3J5cHRvLmRlY3J5cHQoa2V5LCBlbmNyeXB0ZWQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc2FsdElzMTZCeXRlcygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMTYsIENyeXB0by5nZW5lcmF0ZVNhbHQoKS5zaXplKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZW5jcnlwdGlvbklzUmFuZG9taXplZCgpIHsKICAgICAgICB2YWwga2V5ID0gQ3J5cHRvLmRlcml2ZUtleSgiMTIzNCIsIENyeXB0by5nZW5lcmF0ZVNhbHQoKSkKICAgICAgICB2YWwgcGxhaW50ZXh0ID0gInNhbWUiLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KQogICAgICAgIHZhbCBmaXJzdCA9IENyeXB0by5lbmNyeXB0KGtleSwgcGxhaW50ZXh0KQogICAgICAgIHZhbCBzZWNvbmQgPSBDcnlwdG8uZW5jcnlwdChrZXksIHBsYWludGV4dCkKICAgICAgICBhc3NlcnQoIWZpcnN0LmNvbnRlbnRFcXVhbHMoc2Vjb25kKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGtleUlzMjU2Qml0QWVzKCkgewogICAgICAgIHZhbCBrZXkgPSBDcnlwdG8uZGVyaXZlS2V5KCIxMjM0IiwgQ3J5cHRvLmdlbmVyYXRlU2FsdCgpKQogICAgICAgIGFzc2VydEVxdWFscygzMiwga2V5LmVuY29kZWQuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIkFFUyIsIGtleS5hbGdvcml0aG0pCiAgICB9Cn0K
+package com.mehedi364.radiolink.net
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class CryptoTest {
+
+    @Test
+    fun encryptDecryptRoundTrip() {
+        val salt = Crypto.generateSalt()
+        val key = Crypto.deriveKey("1234", salt)
+        val plaintext = "hello radiolink".toByteArray(Charsets.UTF_8)
+        val encrypted = Crypto.encrypt(key, plaintext)
+        val decrypted = Crypto.decrypt(key, encrypted)
+        assertArrayEquals(plaintext, decrypted)
+    }
+
+    @Test
+    fun deriveKeyIsDeterministicForSameCodeAndSalt() {
+        val salt = Crypto.generateSalt()
+        val keyA = Crypto.deriveKey("1234", salt)
+        val keyB = Crypto.deriveKey("1234", salt)
+        assertArrayEquals(keyA.encoded, keyB.encoded)
+    }
+
+    @Test
+    fun differentSaltProducesDifferentKey() {
+        val keyA = Crypto.deriveKey("1234", Crypto.generateSalt())
+        val keyB = Crypto.deriveKey("1234", Crypto.generateSalt())
+        assert(!keyA.encoded.contentEquals(keyB.encoded))
+    }
+
+    @Test
+    fun wrongKeyDecryptFails() {
+        val salt = Crypto.generateSalt()
+        val key = Crypto.deriveKey("1234", salt)
+        val wrongKey = Crypto.deriveKey("9999", salt)
+        val encrypted = Crypto.encrypt(key, "secret".toByteArray(Charsets.UTF_8))
+        assertNull(Crypto.decrypt(wrongKey, encrypted))
+    }
+
+    @Test
+    fun tamperedCiphertextDecryptFails() {
+        val key = Crypto.deriveKey("1234", Crypto.generateSalt())
+        val encrypted = Crypto.encrypt(key, "secret".toByteArray(Charsets.UTF_8))
+        encrypted[encrypted.size - 1] = (encrypted[encrypted.size - 1].toInt() xor 0x01).toByte()
+        assertNull(Crypto.decrypt(key, encrypted))
+    }
+
+    @Test
+    fun saltIs16Bytes() {
+        assertEquals(16, Crypto.generateSalt().size)
+    }
+
+    @Test
+    fun encryptionIsRandomized() {
+        val key = Crypto.deriveKey("1234", Crypto.generateSalt())
+        val plaintext = "same".toByteArray(Charsets.UTF_8)
+        val first = Crypto.encrypt(key, plaintext)
+        val second = Crypto.encrypt(key, plaintext)
+        assert(!first.contentEquals(second))
+    }
+
+    @Test
+    fun keyIs256BitAes() {
+        val key = Crypto.deriveKey("1234", Crypto.generateSalt())
+        assertEquals(32, key.encoded.size)
+        assertEquals("AES", key.algorithm)
+    }
+}
