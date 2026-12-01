@@ -1,1 +1,136 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluawoKaW1wb3J0IGFuZHJvaWQuTWFuaWZlc3QKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5LZXlFdmVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuQ29tcG9uZW50QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2Uuc2V0Q29udGVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5SYWRpb0xpbmtOYXYKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLnVpLnRoZW1lLlJhZGlvTGlua1RoZW1lCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpjbGFzcyBNYWluQWN0aXZpdHkgOiBDb21wb25lbnRBY3Rpdml0eSgpIHsKCiAgICBwcml2YXRlIHZhbCBhcHBTdGF0ZSBnZXQoKSA9IChhcHBsaWNhdGlvbiBhcyBSYWRpb0xpbmtBcHApLmFwcFN0YXRlCgogICAgcHJpdmF0ZSB2YXIgdm9sdW1lUHR0RG93biA9IGZhbHNlCiAgICBwcml2YXRlIHZhciB2b2x1bWVQdHRFbmFibGVkID0gdHJ1ZQogICAgcHJpdmF0ZSB2YXIgcGVybWlzc2lvbnNEZW5pZWQgYnkgbXV0YWJsZVN0YXRlT2YoZmFsc2UpCgogICAgcHJpdmF0ZSB2YWwgcGVybWlzc2lvbkxhdW5jaGVyID0KICAgICAgICByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLlJlcXVlc3RNdWx0aXBsZVBlcm1pc3Npb25zKCkpIHsgcmVzdWx0cyAtPgogICAgICAgICAgICBwZXJtaXNzaW9uc0RlbmllZCA9IHJlc3VsdHMudmFsdWVzLmFueSB7IGdyYW50ZWQgLT4gIWdyYW50ZWQgfQogICAgICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQoKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICBhcHBTdGF0ZS5zZXR0aW5ncy52b2x1bWVQdHRFbmFibGVkLmNvbGxlY3QgeyB2b2x1bWVQdHRFbmFibGVkID0gaXQgfQogICAgICAgIH0KCiAgICAgICAgcmVxdWVzdFBlcm1pc3Npb25zSWZOZWVkZWQoKQoKICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgUmFkaW9MaW5rVGhlbWUgewogICAgICAgICAgICAgICAgaWYgKHBlcm1pc3Npb25zRGVuaWVkKSB7CiAgICAgICAgICAgICAgICAgICAgUGVybWlzc2lvblJhdGlvbmFsZVNjcmVlbihvblJldHJ5ID0geyByZXF1ZXN0UGVybWlzc2lvbnNJZk5lZWRlZCgpIH0pCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIFJhZGlvTGlua05hdihhcHBTdGF0ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25LZXlEb3duKGtleUNvZGU6IEludCwgZXZlbnQ6IEtleUV2ZW50Pyk6IEJvb2xlYW4gewogICAgICAgIGlmIChrZXlDb2RlID09IEtleUV2ZW50LktFWUNPREVfVk9MVU1FX0RPV04gJiYKICAgICAgICAgICAgdm9sdW1lUHR0RW5hYmxlZCAmJgogICAgICAgICAgICBldmVudD8ucmVwZWF0Q291bnQgPT0gMCAmJgogICAgICAgICAgICAhdm9sdW1lUHR0RG93bgogICAgICAgICkgewogICAgICAgICAgICB2b2x1bWVQdHREb3duID0gdHJ1ZQogICAgICAgICAgICBhcHBTdGF0ZS5wdHREb3duKCkKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uS2V5RG93bihrZXlDb2RlLCBldmVudCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25LZXlVcChrZXlDb2RlOiBJbnQsIGV2ZW50OiBLZXlFdmVudD8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoa2V5Q29kZSA9PSBLZXlFdmVudC5LRVlDT0RFX1ZPTFVNRV9ET1dOICYmIHZvbHVtZVB0dERvd24pIHsKICAgICAgICAgICAgdm9sdW1lUHR0RG93biA9IGZhbHNlCiAgICAgICAgICAgIGFwcFN0YXRlLnB0dFVwKCkKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uS2V5VXAoa2V5Q29kZSwgZXZlbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVxdWlyZWRQZXJtaXNzaW9ucygpOiBBcnJheTxTdHJpbmc+IHsKICAgICAgICB2YWwgcGVybWlzc2lvbnMgPSBtdXRhYmxlTGlzdE9mKE1hbmlmZXN0LnBlcm1pc3Npb24uUkVDT1JEX0FVRElPKQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMzMpIHsKICAgICAgICAgICAgcGVybWlzc2lvbnMgKz0gTWFuaWZlc3QucGVybWlzc2lvbi5QT1NUX05PVElGSUNBVElPTlMKICAgICAgICAgICAgcGVybWlzc2lvbnMgKz0gTWFuaWZlc3QucGVybWlzc2lvbi5ORUFSQllfV0lGSV9ERVZJQ0VTCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGVybWlzc2lvbnMgKz0gTWFuaWZlc3QucGVybWlzc2lvbi5BQ0NFU1NfRklORV9MT0NBVElPTgogICAgICAgIH0KICAgICAgICByZXR1cm4gcGVybWlzc2lvbnMudG9UeXBlZEFycmF5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0UGVybWlzc2lvbnNJZk5lZWRlZCgpIHsKICAgICAgICB2YWwgbWlzc2luZyA9IHJlcXVpcmVkUGVybWlzc2lvbnMoKS5maWx0ZXIgeyBwZXJtaXNzaW9uIC0+CiAgICAgICAgICAgIENvbnRleHRDb21wYXQuY2hlY2tTZWxmUGVybWlzc2lvbih0aGlzLCBwZXJtaXNzaW9uKSAhPQogICAgICAgICAgICAgICAgUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVECiAgICAgICAgfQogICAgICAgIGlmIChtaXNzaW5nLmlzRW1wdHkoKSkgewogICAgICAgICAgICBwZXJtaXNzaW9uc0RlbmllZCA9IGZhbHNlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGVybWlzc2lvbkxhdW5jaGVyLmxhdW5jaChtaXNzaW5nLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUGVybWlzc2lvblJhdGlvbmFsZVNjcmVlbihvblJldHJ5OiAoKSAtPiBVbml0KSB7CiAgICBDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAucGFkZGluZygyNC5kcCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LkNlbnRlciwKICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseQogICAgKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnBlcm1pc3Npb25fdGl0bGUpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgxMi5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnBlcm1pc3Npb25fcmF0aW9uYWxlKSwKICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bQogICAgICAgICkKICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMjQuZHApKQogICAgICAgIEJ1dHRvbihvbkNsaWNrID0gb25SZXRyeSkgewogICAgICAgICAgICBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5wZXJtaXNzaW9uX2dyYW50KSkKICAgICAgICB9CiAgICB9Cn0K
+package com.mehedi364.radiolink
+
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import android.os.Bundle
+import android.view.KeyEvent
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
+import com.mehedi364.radiolink.ui.RadioLinkNav
+import com.mehedi364.radiolink.ui.theme.RadioLinkTheme
+import kotlinx.coroutines.launch
+
+class MainActivity : ComponentActivity() {
+
+    private val appState get() = (application as RadioLinkApp).appState
+
+    private var volumePttDown = false
+    private var volumePttEnabled = true
+    private var permissionsDenied by mutableStateOf(false)
+
+    private val permissionLauncher =
+        registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { results ->
+            permissionsDenied = results.values.any { granted -> !granted }
+        }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        lifecycleScope.launch {
+            appState.settings.volumePttEnabled.collect { volumePttEnabled = it }
+        }
+
+        requestPermissionsIfNeeded()
+
+        setContent {
+            RadioLinkTheme {
+                if (permissionsDenied) {
+                    PermissionRationaleScreen(onRetry = { requestPermissionsIfNeeded() })
+                } else {
+                    RadioLinkNav(appState)
+                }
+            }
+        }
+    }
+
+    override fun onKeyDown(keyCode: Int, event: KeyEvent?): Boolean {
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_DOWN &&
+            volumePttEnabled &&
+            event?.repeatCount == 0 &&
+            !volumePttDown
+        ) {
+            volumePttDown = true
+            appState.pttDown()
+            return true
+        }
+        return super.onKeyDown(keyCode, event)
+    }
+
+    override fun onKeyUp(keyCode: Int, event: KeyEvent?): Boolean {
+        if (keyCode == KeyEvent.KEYCODE_VOLUME_DOWN && volumePttDown) {
+            volumePttDown = false
+            appState.pttUp()
+            return true
+        }
+        return super.onKeyUp(keyCode, event)
+    }
+
+    private fun requiredPermissions(): Array<String> {
+        val permissions = mutableListOf(Manifest.permission.RECORD_AUDIO)
+        if (Build.VERSION.SDK_INT >= 33) {
+            permissions += Manifest.permission.POST_NOTIFICATIONS
+            permissions += Manifest.permission.NEARBY_WIFI_DEVICES
+        } else {
+            permissions += Manifest.permission.ACCESS_FINE_LOCATION
+        }
+        return permissions.toTypedArray()
+    }
+
+    private fun requestPermissionsIfNeeded() {
+        val missing = requiredPermissions().filter { permission ->
+            ContextCompat.checkSelfPermission(this, permission) !=
+                PackageManager.PERMISSION_GRANTED
+        }
+        if (missing.isEmpty()) {
+            permissionsDenied = false
+        } else {
+            permissionLauncher.launch(missing.toTypedArray())
+        }
+    }
+}
+
+@Composable
+private fun PermissionRationaleScreen(onRetry: () -> Unit) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(24.dp),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            text = stringResource(R.string.permission_title),
+            style = MaterialTheme.typography.titleLarge
+        )
+        Spacer(modifier = Modifier.height(12.dp))
+        Text(
+            text = stringResource(R.string.permission_rationale),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Spacer(modifier = Modifier.height(24.dp))
+        Button(onClick = onRetry) {
+            Text(text = stringResource(R.string.permission_grant))
+        }
+    }
+}
