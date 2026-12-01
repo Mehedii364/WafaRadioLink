@@ -1,1 +1,41 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBTaW1wbGUgb3JpZ2luYWwgd2Fsa2llLXRhbGtpZSBnbHlwaDogYW50ZW5uYSwgcmFkaW8gYm9keSwgc3BlYWtlcgogICAgIGdyaWxsZSwgc3RhdHVzIExFRCBhbmQgc2lnbmFsIGFyY3MuIE5vIGNvcHlyaWdodGVkIGFydHdvcmsuIC0tPgo8dmVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6d2lkdGg9IjEwOGRwIgogICAgYW5kcm9pZDpoZWlnaHQ9IjEwOGRwIgogICAgYW5kcm9pZDp2aWV3cG9ydFdpZHRoPSIxMDgiCiAgICBhbmRyb2lkOnZpZXdwb3J0SGVpZ2h0PSIxMDgiPgogICAgPCEtLSBBbnRlbm5hIHN0ZW0gKyB0aXAgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjRkZGRkZGIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik01MiwxMmg0djI2aC00eiIgLz4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpmaWxsQ29sb3I9IiNGRkZGRkYiCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTU0LDRtLTUsMGE1LDUgMCwxIDEsMTAgMGE1LDUgMCwxIDEsLTEwIDAiIC8+CiAgICA8IS0tIFJhZGlvIGJvZHkgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjQzlBMjI3IgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik0zMCwzOGg0OGE4LDggMCwwIDEsOCA4djQwYTgsOCAwLDAgMSwtOCA4SDMwYTgsOCAwLDAgMSwtOCAtOFY0NmE4LDggMCwwIDEsOCAtOHoiIC8+CiAgICA8IS0tIFNwZWFrZXIgZ3JpbGxlIC0tPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iIzBCM0QyRSIKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMzgsNjBoMzJ2NEgzOHpNMzgsNjhoMzJ2NEgzOHpNMzgsNzZoMzJ2NEgzOHoiIC8+CiAgICA8IS0tIFN0YXR1cyBMRUQgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjRjVFNkEzIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik01NCw0Nm0tNCwwYTQsNCAwLDEgMSw4IDBhNCw0IDAsMSAxLC04IDAiIC8+CiAgICA8IS0tIFNpZ25hbCBhcmNzICh0b3AgcmlnaHQgb2YgdGhlIGFudGVubmEpIC0tPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iIzAwMDAwMDAwIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiNDOUEyMjciCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iNCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik03NiwyNmEyMCwyMCAwLDAgMSwwIDI4IiAvPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iIzAwMDAwMDAwIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiNDOUEyMjciCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iNCIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik02OCwzMmExMiwxMiAwLDAgMSwwIDE2IiAvPgo8L3ZlY3Rvcj4K
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple original walkie-talkie glyph: antenna, radio body, speaker
+     grille, status LED and signal arcs. No copyrighted artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Antenna stem + tip -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,12h4v26h-4z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,4m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- Radio body -->
+    <path
+        android:fillColor="#C9A227"
+        android:pathData="M30,38h48a8,8 0,0 1,8 8v40a8,8 0,0 1,-8 8H30a8,8 0,0 1,-8 -8V46a8,8 0,0 1,8 -8z" />
+    <!-- Speaker grille -->
+    <path
+        android:fillColor="#0B3D2E"
+        android:pathData="M38,60h32v4H38zM38,68h32v4H38zM38,76h32v4H38z" />
+    <!-- Status LED -->
+    <path
+        android:fillColor="#F5E6A3"
+        android:pathData="M54,46m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <!-- Signal arcs (top right of the antenna) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A227"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M76,26a20,20 0,0 1,0 28" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A227"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M68,32a12,12 0,0 1,0 16" />
+</vector>
