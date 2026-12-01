@@ -1,1 +1,21 @@
-IyBSYWRpb0xpbmsg4oCUIEFuZHJvaWQgLmdpdGlnbm9yZQojIE5PVEU6IGdvb2dsZS1zZXJ2aWNlcy5qc29uIGlzIGludGVudGlvbmFsbHkgTk9UIGlnbm9yZWQ6IHRoZSByZXBvIHNoaXBzIGEKIyBjbGVhcmx5LW1hcmtlZCBwbGFjZWhvbGRlciBmaWxlLiBSZXBsYWNlIGl0IHdpdGggdGhlIHJlYWwgb25lIGZyb20geW91cgojIEZpcmViYXNlIHByb2plY3QgKHNlZSBTRVRVUC5tZCkg4oCUIGJ1dCBuZXZlciBjb21taXQgYSByZWFsIGtleSB0byBhIHB1YmxpYwojIHJlcG87IHByZWZlciBhIHByaXZhdGUgcmVwbyBmb3IgdGhlIHJlYWwgY29uZmlnLgoqLmltbAouZ3JhZGxlCmxvY2FsLnByb3BlcnRpZXMKLy5pZGVhL2NhY2hlcwovLmlkZWEvbGlicmFyaWVzCi8uaWRlYS9tb2R1bGVzLnhtbAovLmlkZWEvd29ya3NwYWNlLnhtbAovLmlkZWEvbmF2RWRpdG9yLnhtbAovLmlkZWEvYXNzZXRXaXphcmRTZXR0aW5ncy54bWwKLkRTX1N0b3JlCi9idWlsZAovY2FwdHVyZXMKLmV4dGVybmFsTmF0aXZlQnVpbGQKLmN4eAoqLmFwawoqLmFhYgo=
+# RadioLink — Android .gitignore
+# NOTE: google-services.json is intentionally NOT ignored: the repo ships a
+# clearly-marked placeholder file. Replace it with the real one from your
+# Firebase project (see SETUP.md) — but never commit a real key to a public
+# repo; prefer a private repo for the real config.
+*.iml
+.gradle
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
