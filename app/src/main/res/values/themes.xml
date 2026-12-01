@@ -1,1 +1,6 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDwhLS0gQ29tcG9zZSAoUmFkaW9MaW5rVGhlbWUpIG93bnMgdGhlIGFwcCdzIGxvb2s7IHRoaXMgdGhlbWUgb25seQogICAgICAgICBwcm92aWRlcyB0aGUgd2luZG93IGZyYW1lIGZvciBNYWluQWN0aXZpdHkuIC0tPgogICAgPHN0eWxlIG5hbWU9IlRoZW1lLlJhZGlvTGluayIgcGFyZW50PSJUaGVtZS5NYXRlcmlhbDMuRGF5TmlnaHQuTm9BY3Rpb25CYXIiIC8+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose (RadioLinkTheme) owns the app's look; this theme only
+         provides the window frame for MainActivity. -->
+    <style name="Theme.RadioLink" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
