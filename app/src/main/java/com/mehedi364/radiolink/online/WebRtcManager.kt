@@ -1,1 +1,371 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb01hbmFnZXIKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2cKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuUGVlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5TdXBlcnZpc29ySm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2FuY2VsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBvcmcud2VicnRjLkF1ZGlvU291cmNlCmltcG9ydCBvcmcud2VicnRjLkF1ZGlvVHJhY2sKaW1wb3J0IG9yZy53ZWJydGMuSWNlQ2FuZGlkYXRlCmltcG9ydCBvcmcud2VicnRjLk1lZGlhQ29uc3RyYWludHMKaW1wb3J0IG9yZy53ZWJydGMuTWVkaWFTdHJlYW0KaW1wb3J0IG9yZy53ZWJydGMuUGVlckNvbm5lY3Rpb24KaW1wb3J0IG9yZy53ZWJydGMuUGVlckNvbm5lY3Rpb25GYWN0b3J5CmltcG9ydCBvcmcud2VicnRjLlJ0cFJlY2VpdmVyCmltcG9ydCBvcmcud2VicnRjLlNlc3Npb25EZXNjcmlwdGlvbgoKLyoqCiAqIEZ1bGwtbWVzaCwgYXVkaW8tb25seSBXZWJSVEMgZm9yIG9ubGluZSByb29tcy4gT25lIFBlZXJDb25uZWN0aW9uIHBlcgogKiByZW1vdGUgcGVlcjsgb2ZmZXIvYW5zd2VyL0lDRSBmbG93IHRocm91Z2ggW0ZpcmViYXNlU2lnbmFsaW5nXS4gVGhlCiAqIGxleGljb2dyYXBoaWNhbGx5IHNtYWxsZXIgcGVlciBpZCBpbml0aWF0ZXMgdGhlIG9mZmVyLgogKgogKiBTVFVOIG9ubHkgKHN0dW46c3R1bi5sLmdvb2dsZS5jb206MTkzMDIpOyBubyBUVVJOIHNlcnZlciwgc28gY2FsbHMgbWF5CiAqIGZhaWwgYmVoaW5kIHN0cmljdCBOQVQuIFJlY29tbWVuZGVkIG1heCB+OCBwZWVycyBwZXIgb25saW5lIHJvb20gKG1lc2gKICogbGltaXRhdGlvbikuCiAqLwpjbGFzcyBXZWJSdGNNYW5hZ2VyKAogICAgcHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCwKICAgIHByaXZhdGUgdmFsIHNpZ25hbGluZzogRmlyZWJhc2VTaWduYWxpbmcKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiV2ViUnRjTWFuYWdlciIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBTVFVOX1VSTCA9ICJzdHVuOnN0dW4ubC5nb29nbGUuY29tOjE5MzAyIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIExPQ0FMX1RSQUNLX0lEID0gImxvY2FsX2F1ZGlvIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIExPQ0FMX1NUUkVBTV9JRCA9ICJsb2NhbF9zdHJlYW0iCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0lHTkFMX09GRkVSID0gIm9mZmVyIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNJR05BTF9BTlNXRVIgPSAiYW5zd2VyIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNJR05BTF9DQU5ESURBVEUgPSAiY2FuZGlkYXRlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNJR05BTF9TT1MgPSAic29zIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNJR05BTF9SSU5HID0gInJpbmciCgogICAgICAgIEBWb2xhdGlsZQogICAgICAgIHByaXZhdGUgdmFyIGZhY3RvcnlJbml0aWFsaXplZCA9IGZhbHNlCgogICAgICAgIHByaXZhdGUgZnVuIGVuc3VyZUZhY3RvcnlJbml0aWFsaXplZChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIGlmIChmYWN0b3J5SW5pdGlhbGl6ZWQpIHJldHVybgogICAgICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICAgICAgaWYgKGZhY3RvcnlJbml0aWFsaXplZCkgcmV0dXJuCiAgICAgICAgICAgICAgICBQZWVyQ29ubmVjdGlvbkZhY3RvcnkuaW5pdGlhbGl6ZSgKICAgICAgICAgICAgICAgICAgICBQZWVyQ29ubmVjdGlvbkZhY3RvcnkuSW5pdGlhbGl6YXRpb25PcHRpb25zLmJ1aWxkZXIoY29udGV4dCkKICAgICAgICAgICAgICAgICAgICAgICAgLmNyZWF0ZUluaXRpYWxpemF0aW9uT3B0aW9ucygpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBmYWN0b3J5SW5pdGlhbGl6ZWQgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgc2NvcGUgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5NYWluLmltbWVkaWF0ZSkKCiAgICBwcml2YXRlIHZhbCBfcmVtb3RlU3BlYWtlcnMgPSBNdXRhYmxlU3RhdGVGbG93PExpc3Q8U3RyaW5nPj4oZW1wdHlMaXN0KCkpCgogICAgLyoqIFBlZXIgaWRzIGN1cnJlbnRseSBmbGFnZ2VkIHNwZWFraW5nPXRydWUgaW4gdGhlIHJvb20uICovCiAgICB2YWwgcmVtb3RlU3BlYWtlcnM6IFN0YXRlRmxvdzxMaXN0PFN0cmluZz4+ID0gX3JlbW90ZVNwZWFrZXJzLmFzU3RhdGVGbG93KCkKCiAgICAvKioKICAgICAqIEludm9rZWQgd2l0aCB0aGUgc2VuZGVyJ3MgcGVlciBpZCB3aGVuIGFuIFNPUyBzaWduYWwgYXJyaXZlcyBmcm9tIGEKICAgICAqIHBlZXIgaW4gdGhlIGN1cnJlbnQgcm9vbS4gU2V0IGJ5IEFwcFN0YXRlOyBudWxsIG1lYW5zIFNPUyBzaWduYWxzIGFyZQogICAgICogaWdub3JlZC4KICAgICAqLwogICAgdmFyIG9uU29zUmVjZWl2ZWQ6ICgoZnJvbVBlZXJJZDogU3RyaW5nKSAtPiBVbml0KT8gPSBudWxsCgogICAgLyoqCiAgICAgKiBJbnZva2VkIHdpdGggdGhlIHNlbmRlcidzIHBlZXIgaWQgd2hlbiBhIHJpbmcgc2lnbmFsIGFycml2ZXMgZnJvbSBhCiAgICAgKiBwZWVyIGluIHRoZSBjdXJyZW50IHJvb20gKDEtdGFwIHJpbmcgYWxlcnQsIHYxLjIuMCkuIFNldCBieSBBcHBTdGF0ZS4KICAgICAqLwogICAgdmFyIG9uUmluZ1JlY2VpdmVkOiAoKGZyb21QZWVySWQ6IFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIGZhY3Rvcnk6IFBlZXJDb25uZWN0aW9uRmFjdG9yeT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsb2NhbEF1ZGlvU291cmNlOiBBdWRpb1NvdXJjZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsb2NhbEF1ZGlvVHJhY2s6IEF1ZGlvVHJhY2s/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFsIGNvbm5lY3Rpb25zID0gbXV0YWJsZU1hcE9mPFN0cmluZywgUGVlckNvbm5lY3Rpb24+KCkKICAgIHByaXZhdGUgdmFsIHBlbmRpbmdDYW5kaWRhdGVzID0gbXV0YWJsZU1hcE9mPFN0cmluZywgTXV0YWJsZUxpc3Q8SWNlQ2FuZGlkYXRlPj4oKQogICAgcHJpdmF0ZSB2YWwgc3BlYWtpbmdQZWVycyA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKCiAgICBwcml2YXRlIHZhciByb29tSWQ6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzZWxmOiBQZWVyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHBlZXJzSGFuZGxlOiBGaXJlYmFzZVNpZ25hbGluZy5MaXN0ZW5lckhhbmRsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzaWduYWxzSGFuZGxlOiBGaXJlYmFzZVNpZ25hbGluZy5MaXN0ZW5lckhhbmRsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzcGVha2luZ0hhbmRsZTogRmlyZWJhc2VTaWduYWxpbmcuTGlzdGVuZXJIYW5kbGU/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgdGFsa2luZyA9IGZhbHNlCgogICAgZnVuIGpvaW5Sb29tKHJvb21JZDogU3RyaW5nLCBzZWxmOiBQZWVyKSB7CiAgICAgICAgaWYgKCFzaWduYWxpbmcuaXNDb25maWd1cmVkKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgImpvaW5Sb29tIGlnbm9yZWQ6IEZpcmViYXNlIG5vdCBjb25maWd1cmVkIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmICh0aGlzLnJvb21JZCA9PSByb29tSWQgJiYgdGhpcy5zZWxmPy5pZCA9PSBzZWxmLmlkKSByZXR1cm4KICAgICAgICBsZWF2ZVJvb20oKQogICAgICAgIHRoaXMucm9vbUlkID0gcm9vbUlkCiAgICAgICAgdGhpcy5zZWxmID0gc2VsZgoKICAgICAgICBlbnN1cmVGYWN0b3J5SW5pdGlhbGl6ZWQoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQpCiAgICAgICAgdmFsIGZhY3RvcnkgPSBQZWVyQ29ubmVjdGlvbkZhY3RvcnkuYnVpbGRlcigpLmNyZWF0ZVBlZXJDb25uZWN0aW9uRmFjdG9yeSgpCiAgICAgICAgdGhpcy5mYWN0b3J5ID0gZmFjdG9yeQogICAgICAgIHZhbCBhdWRpb1NvdXJjZSA9IGZhY3RvcnkuY3JlYXRlQXVkaW9Tb3VyY2UoTWVkaWFDb25zdHJhaW50cygpKQogICAgICAgIGxvY2FsQXVkaW9Tb3VyY2UgPSBhdWRpb1NvdXJjZQogICAgICAgIHZhbCBhdWRpb1RyYWNrID0gZmFjdG9yeS5jcmVhdGVBdWRpb1RyYWNrKExPQ0FMX1RSQUNLX0lELCBhdWRpb1NvdXJjZSkKICAgICAgICBhdWRpb1RyYWNrLnNldEVuYWJsZWQoZmFsc2UpCiAgICAgICAgbG9jYWxBdWRpb1RyYWNrID0gYXVkaW9UcmFjawogICAgICAgIHRhbGtpbmcgPSBmYWxzZQoKICAgICAgICBzaWduYWxpbmcuam9pblJvb20ocm9vbUlkLCBzZWxmKQogICAgICAgIHBlZXJzSGFuZGxlID0gc2lnbmFsaW5nLm9ic2VydmVQZWVycyhyb29tSWQpIHsgcGVlcnMgLT4gb25QZWVyc0NoYW5nZWQocGVlcnMpIH0KICAgICAgICBzaWduYWxzSGFuZGxlID0gc2lnbmFsaW5nLm9ic2VydmVTaWduYWxzKHNlbGYuaWQpIHsgZnJvbSwgdHlwZSwgc2RwLCBjYW5kaWRhdGUgLT4KICAgICAgICAgICAgb25TaWduYWwoZnJvbSwgdHlwZSwgc2RwLCBjYW5kaWRhdGUpCiAgICAgICAgfQogICAgICAgIHNwZWFraW5nSGFuZGxlID0gc2lnbmFsaW5nLm9ic2VydmVTcGVha2luZyhyb29tSWQpIHsgc3BlYWtlcnMgLT4KICAgICAgICAgICAgdmFsIHNlbGZJZCA9IHRoaXMuc2VsZj8uaWQKICAgICAgICAgICAgc3BlYWtpbmdQZWVycy5jbGVhcigpCiAgICAgICAgICAgIHNwZWFraW5nUGVlcnMuYWRkQWxsKHNwZWFrZXJzLmZpbHRlciB7IGl0ICE9IHNlbGZJZCB9KQogICAgICAgICAgICB1cGRhdGVSZW1vdGVTcGVha2VycygpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsZWF2ZVJvb20oKSB7CiAgICAgICAgc2lnbmFsaW5nLnJlbW92ZUxpc3RlbmVyKHBlZXJzSGFuZGxlKQogICAgICAgIHNpZ25hbGluZy5yZW1vdmVMaXN0ZW5lcihzaWduYWxzSGFuZGxlKQogICAgICAgIHNpZ25hbGluZy5yZW1vdmVMaXN0ZW5lcihzcGVha2luZ0hhbmRsZSkKICAgICAgICBwZWVyc0hhbmRsZSA9IG51bGwKICAgICAgICBzaWduYWxzSGFuZGxlID0gbnVsbAogICAgICAgIHNwZWFraW5nSGFuZGxlID0gbnVsbAogICAgICAgIHNpZ25hbGluZy5sZWF2ZVJvb20oKQogICAgICAgIGNsb3NlQWxsQ29ubmVjdGlvbnMoKQogICAgICAgIGxvY2FsQXVkaW9UcmFjaz8uZGlzcG9zZSgpCiAgICAgICAgbG9jYWxBdWRpb1RyYWNrID0gbnVsbAogICAgICAgIGxvY2FsQXVkaW9Tb3VyY2U/LmRpc3Bvc2UoKQogICAgICAgIGxvY2FsQXVkaW9Tb3VyY2UgPSBudWxsCiAgICAgICAgZmFjdG9yeT8uZGlzcG9zZSgpCiAgICAgICAgZmFjdG9yeSA9IG51bGwKICAgICAgICByb29tSWQgPSBudWxsCiAgICAgICAgc2VsZiA9IG51bGwKICAgICAgICB0YWxraW5nID0gZmFsc2UKICAgICAgICBzcGVha2luZ1BlZXJzLmNsZWFyKCkKICAgICAgICBfcmVtb3RlU3BlYWtlcnMudmFsdWUgPSBlbXB0eUxpc3QoKQogICAgfQoKICAgIC8qKgogICAgICogRW5hYmxlcy9kaXNhYmxlcyB0aGUgbG9jYWwgYXVkaW8gdHJhY2suIHNldFRhbGtpbmcoZmFsc2UpIG11dGVzIHRoZQogICAgICogdHJhY2sgc28gdGhlIGNoYW5uZWwgaXMgc2lsZW50IHdoaWxlIFBUVCBpcyBub3QgcHJlc3NlZC4KICAgICAqLwogICAgZnVuIHNldFRhbGtpbmcodGFsa2luZzogQm9vbGVhbikgewogICAgICAgIHRoaXMudGFsa2luZyA9IHRhbGtpbmcKICAgICAgICBsb2NhbEF1ZGlvVHJhY2s/LnNldEVuYWJsZWQodGFsa2luZykKICAgICAgICBzaWduYWxpbmcuc2V0U3BlYWtpbmcodGFsa2luZykKICAgIH0KCiAgICBmdW4gc2V0U3BlYWtlck1vZGUob246IEJvb2xlYW4pIHsKICAgICAgICB2YWwgYXVkaW9NYW5hZ2VyID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQVVESU9fU0VSVklDRSkgYXMgQXVkaW9NYW5hZ2VyCiAgICAgICAgYXVkaW9NYW5hZ2VyLm1vZGUgPSBBdWRpb01hbmFnZXIuTU9ERV9JTl9DT01NVU5JQ0FUSU9OCiAgICAgICAgYXVkaW9NYW5hZ2VyLmlzU3BlYWtlcnBob25lT24gPSBvbgogICAgfQoKICAgIGZ1biByZWxlYXNlKCkgewogICAgICAgIGxlYXZlUm9vbSgpCiAgICAgICAgc2NvcGUuY2FuY2VsKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblBlZXJzQ2hhbmdlZChwZWVyczogTGlzdDxQZWVyPikgewogICAgICAgIHZhbCBzZWxmSWQgPSBzZWxmPy5pZCA/OiByZXR1cm4KICAgICAgICB2YWwgcmVtb3RlSWRzID0gcGVlcnMubWFwIHsgaXQuaWQgfS5maWx0ZXIgeyBpdCAhPSBzZWxmSWQgfS50b1NldCgpCgogICAgICAgIC8vIENsb3NlIGNvbm5lY3Rpb25zIHRvIHBlZXJzIHRoYXQgbGVmdC4KICAgICAgICB2YWwgZ29uZSA9IGNvbm5lY3Rpb25zLmtleXMgLSByZW1vdGVJZHMKICAgICAgICBmb3IgKGlkIGluIGdvbmUpIGNsb3NlQ29ubmVjdGlvbihpZCkKCiAgICAgICAgLy8gVGhlIGxleGljb2dyYXBoaWNhbGx5IHNtYWxsZXIgcGVlciBpZCBpbml0aWF0ZXMgdGhlIG9mZmVyLgogICAgICAgIGZvciAoaWQgaW4gcmVtb3RlSWRzKSB7CiAgICAgICAgICAgIGlmICghY29ubmVjdGlvbnMuY29udGFpbnNLZXkoaWQpICYmIHNlbGZJZCA8IGlkKSB7CiAgICAgICAgICAgICAgICBjcmVhdGVDb25uZWN0aW9uKGlkLCBpbml0aWF0b3IgPSB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUNvbm5lY3Rpb24ocGVlcklkOiBTdHJpbmcsIGluaXRpYXRvcjogQm9vbGVhbikgewogICAgICAgIHZhbCBmYWN0b3J5ID0gZmFjdG9yeSA/OiByZXR1cm4KICAgICAgICB2YWwgY29uZmlnID0gUGVlckNvbm5lY3Rpb24uUlRDQ29uZmlndXJhdGlvbigKICAgICAgICAgICAgbGlzdE9mKFBlZXJDb25uZWN0aW9uLkljZVNlcnZlci5idWlsZGVyKFNUVU5fVVJMKS5jcmVhdGVJY2VTZXJ2ZXIoKSkKICAgICAgICApCiAgICAgICAgY29uZmlnLnNkcFNlbWFudGljcyA9IFBlZXJDb25uZWN0aW9uLlNkcFNlbWFudGljcy5VTklGSUVEX1BMQU4KICAgICAgICB2YWwgb2JzZXJ2ZXIgPSBvYmplY3QgOiBQZWVyQ29ubmVjdGlvbi5PYnNlcnZlciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkljZUNhbmRpZGF0ZShjYW5kaWRhdGU6IEljZUNhbmRpZGF0ZSkgewogICAgICAgICAgICAgICAgc2lnbmFsaW5nLnNlbmRTaWduYWwoCiAgICAgICAgICAgICAgICAgICAgcGVlcklkLCBTSUdOQUxfQ0FORElEQVRFLCBudWxsLCBlbmNvZGVDYW5kaWRhdGUoY2FuZGlkYXRlKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BZGRUcmFjayhyZWNlaXZlcjogUnRwUmVjZWl2ZXIsIHN0cmVhbXM6IEFycmF5PG91dCBNZWRpYVN0cmVhbT4pIHsKICAgICAgICAgICAgICAgIC8vIFJlbW90ZSBhdWRpbyBwbGF5cyBhdXRvbWF0aWNhbGx5IHZpYSB0aGUgZGVmYXVsdAogICAgICAgICAgICAgICAgLy8gQXVkaW9EZXZpY2VNb2R1bGU7IG5vdGhpbmcgdG8gd2lyZSB1cCBtYW51YWxseS4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uSWNlQ29ubmVjdGlvbkNoYW5nZShzdGF0ZTogUGVlckNvbm5lY3Rpb24uSWNlQ29ubmVjdGlvblN0YXRlKSB7CiAgICAgICAgICAgICAgICBpZiAoc3RhdGUgPT0gUGVlckNvbm5lY3Rpb24uSWNlQ29ubmVjdGlvblN0YXRlLkRJU0NPTk5FQ1RFRCB8fAogICAgICAgICAgICAgICAgICAgIHN0YXRlID09IFBlZXJDb25uZWN0aW9uLkljZUNvbm5lY3Rpb25TdGF0ZS5GQUlMRUQgfHwKICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9PSBQZWVyQ29ubmVjdGlvbi5JY2VDb25uZWN0aW9uU3RhdGUuQ0xPU0VECiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBjbG9zZUNvbm5lY3Rpb24ocGVlcklkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TaWduYWxpbmdDaGFuZ2Uoc3RhdGU6IFBlZXJDb25uZWN0aW9uLlNpZ25hbGluZ1N0YXRlKSA9IFVuaXQKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uSWNlQ29ubmVjdGlvblJlY2VpdmluZ0NoYW5nZShyZWNlaXZpbmc6IEJvb2xlYW4pID0gVW5pdAogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25JY2VHYXRoZXJpbmdDaGFuZ2Uoc3RhdGU6IFBlZXJDb25uZWN0aW9uLkljZUdhdGhlcmluZ1N0YXRlKSA9IFVuaXQKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uSWNlQ2FuZGlkYXRlc1JlbW92ZWQoY2FuZGlkYXRlczogQXJyYXk8b3V0IEljZUNhbmRpZGF0ZT4pID0gVW5pdAogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BZGRTdHJlYW0oc3RyZWFtOiBNZWRpYVN0cmVhbSkgPSBVbml0CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblJlbW92ZVN0cmVhbShzdHJlYW06IE1lZGlhU3RyZWFtKSA9IFVuaXQKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGF0YUNoYW5uZWwoZGF0YUNoYW5uZWw6IG9yZy53ZWJydGMuRGF0YUNoYW5uZWwpID0gVW5pdAogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZW5lZ290aWF0aW9uTmVlZGVkKCkgPSBVbml0CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkNvbm5lY3Rpb25DaGFuZ2UobmV3U3RhdGU6IFBlZXJDb25uZWN0aW9uLlBlZXJDb25uZWN0aW9uU3RhdGUpID0gVW5pdAogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TZWxlY3RlZENhbmRpZGF0ZVBhaXJDaGFuZ2VkKGV2ZW50OiBvcmcud2VicnRjLkNhbmRpZGF0ZVBhaXJDaGFuZ2VFdmVudCkgPSBVbml0CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblRyYWNrKHRyYW5zY2VpdmVyOiBvcmcud2VicnRjLlJ0cFRyYW5zY2VpdmVyKSA9IFVuaXQKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVtb3ZlVHJhY2socmVjZWl2ZXI6IFJ0cFJlY2VpdmVyKSA9IFVuaXQKICAgICAgICB9CiAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBmYWN0b3J5LmNyZWF0ZVBlZXJDb25uZWN0aW9uKGNvbmZpZywgb2JzZXJ2ZXIpID86IHJldHVybgogICAgICAgIGxvY2FsQXVkaW9UcmFjaz8ubGV0IHsgY29ubmVjdGlvbi5hZGRUcmFjayhpdCwgbGlzdE9mKExPQ0FMX1NUUkVBTV9JRCkpIH0KICAgICAgICBjb25uZWN0aW9uc1twZWVySWRdID0gY29ubmVjdGlvbgogICAgICAgIGlmIChpbml0aWF0b3IpIHsKICAgICAgICAgICAgY29ubmVjdGlvbi5jcmVhdGVPZmZlcigKICAgICAgICAgICAgICAgIG9iamVjdCA6IFNpbXBsZVNkcE9ic2VydmVyKCJjcmVhdGVPZmZlcjokcGVlcklkIikgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVN1Y2Nlc3MoZGVzYzogU2Vzc2lvbkRlc2NyaXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0TG9jYWxEZXNjcmlwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNpbXBsZVNkcE9ic2VydmVyKCJzZXRMb2NhbE9mZmVyOiRwZWVySWQiKSwgZGVzYwogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIHNpZ25hbGluZy5zZW5kU2lnbmFsKHBlZXJJZCwgU0lHTkFMX09GRkVSLCBkZXNjLmRlc2NyaXB0aW9uLCBudWxsKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBNZWRpYUNvbnN0cmFpbnRzKCkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblNpZ25hbChmcm9tOiBTdHJpbmcsIHR5cGU6IFN0cmluZywgc2RwOiBTdHJpbmc/LCBjYW5kaWRhdGU6IFN0cmluZz8pIHsKICAgICAgICB3aGVuICh0eXBlKSB7CiAgICAgICAgICAgIFNJR05BTF9PRkZFUiAtPiB7CiAgICAgICAgICAgICAgICBpZiAoc2RwID09IG51bGwpIHJldHVybgogICAgICAgICAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBjb25uZWN0aW9uc1tmcm9tXQogICAgICAgICAgICAgICAgICAgID86IHJ1biB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNyZWF0ZUNvbm5lY3Rpb24oZnJvbSwgaW5pdGlhdG9yID0gZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3Rpb25zW2Zyb21dCiAgICAgICAgICAgICAgICAgICAgfSA/OiByZXR1cm4KICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0UmVtb3RlRGVzY3JpcHRpb24oCiAgICAgICAgICAgICAgICAgICAgb2JqZWN0IDogU2ltcGxlU2RwT2JzZXJ2ZXIoInNldFJlbW90ZU9mZmVyOiRmcm9tIikgewogICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TZXRTdWNjZXNzKCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29ubmVjdGlvbi5jcmVhdGVBbnN3ZXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb2JqZWN0IDogU2ltcGxlU2RwT2JzZXJ2ZXIoImNyZWF0ZUFuc3dlcjokZnJvbSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlU3VjY2VzcyhkZXNjOiBTZXNzaW9uRGVzY3JpcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0TG9jYWxEZXNjcmlwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTaW1wbGVTZHBPYnNlcnZlcigic2V0TG9jYWxBbnN3ZXI6JGZyb20iKSwgZGVzYwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lnbmFsaW5nLnNlbmRTaWduYWwoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZnJvbSwgU0lHTkFMX0FOU1dFUiwgZGVzYy5kZXNjcmlwdGlvbiwgbnVsbAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBNZWRpYUNvbnN0cmFpbnRzKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRyYWluUGVuZGluZ0NhbmRpZGF0ZXMoZnJvbSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgU2Vzc2lvbkRlc2NyaXB0aW9uKFNlc3Npb25EZXNjcmlwdGlvbi5UeXBlLk9GRkVSLCBzZHApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU0lHTkFMX0FOU1dFUiAtPiB7CiAgICAgICAgICAgICAgICBpZiAoc2RwID09IG51bGwpIHJldHVybgogICAgICAgICAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBjb25uZWN0aW9uc1tmcm9tXSA/OiByZXR1cm4KICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2V0UmVtb3RlRGVzY3JpcHRpb24oCiAgICAgICAgICAgICAgICAgICAgb2JqZWN0IDogU2ltcGxlU2RwT2JzZXJ2ZXIoInNldFJlbW90ZUFuc3dlcjokZnJvbSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU2V0U3VjY2VzcygpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRyYWluUGVuZGluZ0NhbmRpZGF0ZXMoZnJvbSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgU2Vzc2lvbkRlc2NyaXB0aW9uKFNlc3Npb25EZXNjcmlwdGlvbi5UeXBlLkFOU1dFUiwgc2RwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNJR05BTF9DQU5ESURBVEUgLT4gewogICAgICAgICAgICAgICAgaWYgKGNhbmRpZGF0ZSA9PSBudWxsKSByZXR1cm4KICAgICAgICAgICAgICAgIHZhbCBpY2UgPSBkZWNvZGVDYW5kaWRhdGUoY2FuZGlkYXRlKSA/OiByZXR1cm4KICAgICAgICAgICAgICAgIHZhbCBjb25uZWN0aW9uID0gY29ubmVjdGlvbnNbZnJvbV0KICAgICAgICAgICAgICAgIGlmIChjb25uZWN0aW9uID09IG51bGwgfHwgY29ubmVjdGlvbi5yZW1vdGVEZXNjcmlwdGlvbiA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgcGVuZGluZ0NhbmRpZGF0ZXMuZ2V0T3JQdXQoZnJvbSkgeyBtdXRhYmxlTGlzdE9mKCkgfS5hZGQoaWNlKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBjb25uZWN0aW9uLmFkZEljZUNhbmRpZGF0ZShpY2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU0lHTkFMX1NPUyAtPiB7CiAgICAgICAgICAgICAgICAvLyBBbiBTT1MgYWxlcnQgZnJvbSBhIHBlZXIgaW4gdGhlIHJvb20g4oCUIHN1cmZhY2UgaXQgdG8gdGhlIGFwcC4KICAgICAgICAgICAgICAgIG9uU29zUmVjZWl2ZWQ/Lmludm9rZShmcm9tKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNJR05BTF9SSU5HIC0+IHsKICAgICAgICAgICAgICAgIC8vIEEgcmluZyBhbGVydCBmcm9tIGEgcGVlciBpbiB0aGUgcm9vbSDigJQgc3VyZmFjZSBpdCB0byB0aGUgYXBwLgogICAgICAgICAgICAgICAgb25SaW5nUmVjZWl2ZWQ/Lmludm9rZShmcm9tKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYWluUGVuZGluZ0NhbmRpZGF0ZXMocGVlcklkOiBTdHJpbmcpIHsKICAgICAgICB2YWwgY29ubmVjdGlvbiA9IGNvbm5lY3Rpb25zW3BlZXJJZF0gPzogcmV0dXJuCiAgICAgICAgdmFsIHF1ZXVlZCA9IHBlbmRpbmdDYW5kaWRhdGVzLnJlbW92ZShwZWVySWQpID86IHJldHVybgogICAgICAgIGZvciAoY2FuZGlkYXRlIGluIHF1ZXVlZCkgY29ubmVjdGlvbi5hZGRJY2VDYW5kaWRhdGUoY2FuZGlkYXRlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsb3NlQ29ubmVjdGlvbihwZWVySWQ6IFN0cmluZykgewogICAgICAgIGNvbm5lY3Rpb25zLnJlbW92ZShwZWVySWQpPy5jbG9zZSgpCiAgICAgICAgcGVuZGluZ0NhbmRpZGF0ZXMucmVtb3ZlKHBlZXJJZCkKICAgICAgICBzcGVha2luZ1BlZXJzLnJlbW92ZShwZWVySWQpCiAgICAgICAgdXBkYXRlUmVtb3RlU3BlYWtlcnMoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsb3NlQWxsQ29ubmVjdGlvbnMoKSB7CiAgICAgICAgZm9yIChjb25uZWN0aW9uIGluIGNvbm5lY3Rpb25zLnZhbHVlcykgY29ubmVjdGlvbi5jbG9zZSgpCiAgICAgICAgY29ubmVjdGlvbnMuY2xlYXIoKQogICAgICAgIHBlbmRpbmdDYW5kaWRhdGVzLmNsZWFyKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVSZW1vdGVTcGVha2VycygpIHsKICAgICAgICBfcmVtb3RlU3BlYWtlcnMudmFsdWUgPSBzcGVha2luZ1BlZXJzLnNvcnRlZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5jb2RlQ2FuZGlkYXRlKGNhbmRpZGF0ZTogSWNlQ2FuZGlkYXRlKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJzZHBNaWQiLCBjYW5kaWRhdGUuc2RwTWlkKQogICAgICAgICAgICBwdXQoInNkcE1MaW5lSW5kZXgiLCBjYW5kaWRhdGUuc2RwTUxpbmVJbmRleCkKICAgICAgICAgICAgcHV0KCJzZHAiLCBjYW5kaWRhdGUuc2RwKQogICAgICAgIH0udG9TdHJpbmcoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZUNhbmRpZGF0ZShlbmNvZGVkOiBTdHJpbmcpOiBJY2VDYW5kaWRhdGU/IHsKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGpzb24gPSBKU09OT2JqZWN0KGVuY29kZWQpCiAgICAgICAgICAgIEljZUNhbmRpZGF0ZSgKICAgICAgICAgICAgICAgIGpzb24uZ2V0U3RyaW5nKCJzZHBNaWQiKSwKICAgICAgICAgICAgICAgIGpzb24uZ2V0SW50KCJzZHBNTGluZUluZGV4IiksCiAgICAgICAgICAgICAgICBqc29uLmdldFN0cmluZygic2RwIikKICAgICAgICAgICAgKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2cudyhUQUcsICJCYWQgSUNFIGNhbmRpZGF0ZSBKU09OOiAke2UubWVzc2FnZX0iKQogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgb3BlbiBjbGFzcyBTaW1wbGVTZHBPYnNlcnZlcihwcml2YXRlIHZhbCB0YWc6IFN0cmluZykgOgogICAgICAgIG9yZy53ZWJydGMuU2RwT2JzZXJ2ZXIgewogICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVN1Y2Nlc3MoZGVzYzogU2Vzc2lvbkRlc2NyaXB0aW9uKSA9IFVuaXQKICAgICAgICBvdmVycmlkZSBmdW4gb25TZXRTdWNjZXNzKCkgPSBVbml0CiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlRmFpbHVyZShlcnJvcjogU3RyaW5nKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIiR0YWcgY3JlYXRlIGZhaWxlZDogJGVycm9yIikKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvblNldEZhaWx1cmUoZXJyb3I6IFN0cmluZykgewogICAgICAgICAgICBMb2cudyhUQUcsICIkdGFnIHNldCBmYWlsZWQ6ICRlcnJvciIpCiAgICAgICAgfQogICAgfQp9Cg==
+package com.mehedi364.radiolink.online
+
+import android.content.Context
+import android.media.AudioManager
+import android.util.Log
+import com.mehedi364.radiolink.data.Peer
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import org.json.JSONObject
+import org.webrtc.AudioSource
+import org.webrtc.AudioTrack
+import org.webrtc.IceCandidate
+import org.webrtc.MediaConstraints
+import org.webrtc.MediaStream
+import org.webrtc.PeerConnection
+import org.webrtc.PeerConnectionFactory
+import org.webrtc.RtpReceiver
+import org.webrtc.SessionDescription
+
+/**
+ * Full-mesh, audio-only WebRTC for online rooms. One PeerConnection per
+ * remote peer; offer/answer/ICE flow through [FirebaseSignaling]. The
+ * lexicographically smaller peer id initiates the offer.
+ *
+ * STUN only (stun:stun.l.google.com:19302); no TURN server, so calls may
+ * fail behind strict NAT. Recommended max ~8 peers per online room (mesh
+ * limitation).
+ */
+class WebRtcManager(
+    private val context: Context,
+    private val signaling: FirebaseSignaling
+) {
+    companion object {
+        private const val TAG = "WebRtcManager"
+        private const val STUN_URL = "stun:stun.l.google.com:19302"
+        private const val LOCAL_TRACK_ID = "local_audio"
+        private const val LOCAL_STREAM_ID = "local_stream"
+        private const val SIGNAL_OFFER = "offer"
+        private const val SIGNAL_ANSWER = "answer"
+        private const val SIGNAL_CANDIDATE = "candidate"
+        private const val SIGNAL_SOS = "sos"
+        private const val SIGNAL_RING = "ring"
+
+        @Volatile
+        private var factoryInitialized = false
+
+        private fun ensureFactoryInitialized(context: Context) {
+            if (factoryInitialized) return
+            synchronized(this) {
+                if (factoryInitialized) return
+                PeerConnectionFactory.initialize(
+                    PeerConnectionFactory.InitializationOptions.builder(context)
+                        .createInitializationOptions()
+                )
+                factoryInitialized = true
+            }
+        }
+    }
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+
+    private val _remoteSpeakers = MutableStateFlow<List<String>>(emptyList())
+
+    /** Peer ids currently flagged speaking=true in the room. */
+    val remoteSpeakers: StateFlow<List<String>> = _remoteSpeakers.asStateFlow()
+
+    /**
+     * Invoked with the sender's peer id when an SOS signal arrives from a
+     * peer in the current room. Set by AppState; null means SOS signals are
+     * ignored.
+     */
+    var onSosReceived: ((fromPeerId: String) -> Unit)? = null
+
+    /**
+     * Invoked with the sender's peer id when a ring signal arrives from a
+     * peer in the current room (1-tap ring alert, v1.2.0). Set by AppState.
+     */
+    var onRingReceived: ((fromPeerId: String) -> Unit)? = null
+
+    private var factory: PeerConnectionFactory? = null
+    private var localAudioSource: AudioSource? = null
+    private var localAudioTrack: AudioTrack? = null
+
+    private val connections = mutableMapOf<String, PeerConnection>()
+    private val pendingCandidates = mutableMapOf<String, MutableList<IceCandidate>>()
+    private val speakingPeers = mutableSetOf<String>()
+
+    private var roomId: String? = null
+    private var self: Peer? = null
+    private var peersHandle: FirebaseSignaling.ListenerHandle? = null
+    private var signalsHandle: FirebaseSignaling.ListenerHandle? = null
+    private var speakingHandle: FirebaseSignaling.ListenerHandle? = null
+    private var talking = false
+
+    fun joinRoom(roomId: String, self: Peer) {
+        if (!signaling.isConfigured) {
+            Log.w(TAG, "joinRoom ignored: Firebase not configured")
+            return
+        }
+        if (this.roomId == roomId && this.self?.id == self.id) return
+        leaveRoom()
+        this.roomId = roomId
+        this.self = self
+
+        ensureFactoryInitialized(context.applicationContext)
+        val factory = PeerConnectionFactory.builder().createPeerConnectionFactory()
+        this.factory = factory
+        val audioSource = factory.createAudioSource(MediaConstraints())
+        localAudioSource = audioSource
+        val audioTrack = factory.createAudioTrack(LOCAL_TRACK_ID, audioSource)
+        audioTrack.setEnabled(false)
+        localAudioTrack = audioTrack
+        talking = false
+
+        signaling.joinRoom(roomId, self)
+        peersHandle = signaling.observePeers(roomId) { peers -> onPeersChanged(peers) }
+        signalsHandle = signaling.observeSignals(self.id) { from, type, sdp, candidate ->
+            onSignal(from, type, sdp, candidate)
+        }
+        speakingHandle = signaling.observeSpeaking(roomId) { speakers ->
+            val selfId = this.self?.id
+            speakingPeers.clear()
+            speakingPeers.addAll(speakers.filter { it != selfId })
+            updateRemoteSpeakers()
+        }
+    }
+
+    fun leaveRoom() {
+        signaling.removeListener(peersHandle)
+        signaling.removeListener(signalsHandle)
+        signaling.removeListener(speakingHandle)
+        peersHandle = null
+        signalsHandle = null
+        speakingHandle = null
+        signaling.leaveRoom()
+        closeAllConnections()
+        localAudioTrack?.dispose()
+        localAudioTrack = null
+        localAudioSource?.dispose()
+        localAudioSource = null
+        factory?.dispose()
+        factory = null
+        roomId = null
+        self = null
+        talking = false
+        speakingPeers.clear()
+        _remoteSpeakers.value = emptyList()
+    }
+
+    /**
+     * Enables/disables the local audio track. setTalking(false) mutes the
+     * track so the channel is silent while PTT is not pressed.
+     */
+    fun setTalking(talking: Boolean) {
+        this.talking = talking
+        localAudioTrack?.setEnabled(talking)
+        signaling.setSpeaking(talking)
+    }
+
+    fun setSpeakerMode(on: Boolean) {
+        val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
+        audioManager.mode = AudioManager.MODE_IN_COMMUNICATION
+        audioManager.isSpeakerphoneOn = on
+    }
+
+    fun release() {
+        leaveRoom()
+        scope.cancel()
+    }
+
+    private fun onPeersChanged(peers: List<Peer>) {
+        val selfId = self?.id ?: return
+        val remoteIds = peers.map { it.id }.filter { it != selfId }.toSet()
+
+        // Close connections to peers that left.
+        val gone = connections.keys - remoteIds
+        for (id in gone) closeConnection(id)
+
+        // The lexicographically smaller peer id initiates the offer.
+        for (id in remoteIds) {
+            if (!connections.containsKey(id) && selfId < id) {
+                createConnection(id, initiator = true)
+            }
+        }
+    }
+
+    private fun createConnection(peerId: String, initiator: Boolean) {
+        val factory = factory ?: return
+        val config = PeerConnection.RTCConfiguration(
+            listOf(PeerConnection.IceServer.builder(STUN_URL).createIceServer())
+        )
+        config.sdpSemantics = PeerConnection.SdpSemantics.UNIFIED_PLAN
+        val observer = object : PeerConnection.Observer {
+            override fun onIceCandidate(candidate: IceCandidate) {
+                signaling.sendSignal(
+                    peerId, SIGNAL_CANDIDATE, null, encodeCandidate(candidate)
+                )
+            }
+
+            override fun onAddTrack(receiver: RtpReceiver, streams: Array<out MediaStream>) {
+                // Remote audio plays automatically via the default
+                // AudioDeviceModule; nothing to wire up manually.
+            }
+
+            override fun onIceConnectionChange(state: PeerConnection.IceConnectionState) {
+                if (state == PeerConnection.IceConnectionState.DISCONNECTED ||
+                    state == PeerConnection.IceConnectionState.FAILED ||
+                    state == PeerConnection.IceConnectionState.CLOSED
+                ) {
+                    closeConnection(peerId)
+                }
+            }
+
+            override fun onSignalingChange(state: PeerConnection.SignalingState) = Unit
+            override fun onIceConnectionReceivingChange(receiving: Boolean) = Unit
+            override fun onIceGatheringChange(state: PeerConnection.IceGatheringState) = Unit
+            override fun onIceCandidatesRemoved(candidates: Array<out IceCandidate>) = Unit
+            override fun onAddStream(stream: MediaStream) = Unit
+            override fun onRemoveStream(stream: MediaStream) = Unit
+            override fun onDataChannel(dataChannel: org.webrtc.DataChannel) = Unit
+            override fun onRenegotiationNeeded() = Unit
+            override fun onConnectionChange(newState: PeerConnection.PeerConnectionState) = Unit
+            override fun onSelectedCandidatePairChanged(event: org.webrtc.CandidatePairChangeEvent) = Unit
+            override fun onTrack(transceiver: org.webrtc.RtpTransceiver) = Unit
+            override fun onRemoveTrack(receiver: RtpReceiver) = Unit
+        }
+        val connection = factory.createPeerConnection(config, observer) ?: return
+        localAudioTrack?.let { connection.addTrack(it, listOf(LOCAL_STREAM_ID)) }
+        connections[peerId] = connection
+        if (initiator) {
+            connection.createOffer(
+                object : SimpleSdpObserver("createOffer:$peerId") {
+                    override fun onCreateSuccess(desc: SessionDescription) {
+                        connection.setLocalDescription(
+                            SimpleSdpObserver("setLocalOffer:$peerId"), desc
+                        )
+                        signaling.sendSignal(peerId, SIGNAL_OFFER, desc.description, null)
+                    }
+                },
+                MediaConstraints()
+            )
+        }
+    }
+
+    private fun onSignal(from: String, type: String, sdp: String?, candidate: String?) {
+        when (type) {
+            SIGNAL_OFFER -> {
+                if (sdp == null) return
+                val connection = connections[from]
+                    ?: run {
+                        createConnection(from, initiator = false)
+                        connections[from]
+                    } ?: return
+                connection.setRemoteDescription(
+                    object : SimpleSdpObserver("setRemoteOffer:$from") {
+                        override fun onSetSuccess() {
+                            connection.createAnswer(
+                                object : SimpleSdpObserver("createAnswer:$from") {
+                                    override fun onCreateSuccess(desc: SessionDescription) {
+                                        connection.setLocalDescription(
+                                            SimpleSdpObserver("setLocalAnswer:$from"), desc
+                                        )
+                                        signaling.sendSignal(
+                                            from, SIGNAL_ANSWER, desc.description, null
+                                        )
+                                    }
+                                },
+                                MediaConstraints()
+                            )
+                            drainPendingCandidates(from)
+                        }
+                    },
+                    SessionDescription(SessionDescription.Type.OFFER, sdp)
+                )
+            }
+            SIGNAL_ANSWER -> {
+                if (sdp == null) return
+                val connection = connections[from] ?: return
+                connection.setRemoteDescription(
+                    object : SimpleSdpObserver("setRemoteAnswer:$from") {
+                        override fun onSetSuccess() {
+                            drainPendingCandidates(from)
+                        }
+                    },
+                    SessionDescription(SessionDescription.Type.ANSWER, sdp)
+                )
+            }
+            SIGNAL_CANDIDATE -> {
+                if (candidate == null) return
+                val ice = decodeCandidate(candidate) ?: return
+                val connection = connections[from]
+                if (connection == null || connection.remoteDescription == null) {
+                    pendingCandidates.getOrPut(from) { mutableListOf() }.add(ice)
+                } else {
+                    connection.addIceCandidate(ice)
+                }
+            }
+            SIGNAL_SOS -> {
+                // An SOS alert from a peer in the room — surface it to the app.
+                onSosReceived?.invoke(from)
+            }
+            SIGNAL_RING -> {
+                // A ring alert from a peer in the room — surface it to the app.
+                onRingReceived?.invoke(from)
+            }
+        }
+    }
+
+    private fun drainPendingCandidates(peerId: String) {
+        val connection = connections[peerId] ?: return
+        val queued = pendingCandidates.remove(peerId) ?: return
+        for (candidate in queued) connection.addIceCandidate(candidate)
+    }
+
+    private fun closeConnection(peerId: String) {
+        connections.remove(peerId)?.close()
+        pendingCandidates.remove(peerId)
+        speakingPeers.remove(peerId)
+        updateRemoteSpeakers()
+    }
+
+    private fun closeAllConnections() {
+        for (connection in connections.values) connection.close()
+        connections.clear()
+        pendingCandidates.clear()
+    }
+
+    private fun updateRemoteSpeakers() {
+        _remoteSpeakers.value = speakingPeers.sorted()
+    }
+
+    private fun encodeCandidate(candidate: IceCandidate): String {
+        return JSONObject().apply {
+            put("sdpMid", candidate.sdpMid)
+            put("sdpMLineIndex", candidate.sdpMLineIndex)
+            put("sdp", candidate.sdp)
+        }.toString()
+    }
+
+    private fun decodeCandidate(encoded: String): IceCandidate? {
+        return try {
+            val json = JSONObject(encoded)
+            IceCandidate(
+                json.getString("sdpMid"),
+                json.getInt("sdpMLineIndex"),
+                json.getString("sdp")
+            )
+        } catch (e: Exception) {
+            Log.w(TAG, "Bad ICE candidate JSON: ${e.message}")
+            null
+        }
+    }
+
+    private open class SimpleSdpObserver(private val tag: String) :
+        org.webrtc.SdpObserver {
+        override fun onCreateSuccess(desc: SessionDescription) = Unit
+        override fun onSetSuccess() = Unit
+        override fun onCreateFailure(error: String) {
+            Log.w(TAG, "$tag create failed: $error")
+        }
+
+        override fun onSetFailure(error: String) {
+            Log.w(TAG, "$tag set failed: $error")
+        }
+    }
+}
