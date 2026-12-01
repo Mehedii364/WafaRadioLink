@@ -1,1 +1,60 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpbwoKaW1wb3J0IGtvdGxpbi5tYXRoLlBJCmltcG9ydCBrb3RsaW4ubWF0aC5zaW4KCi8qKgogKiBHZW5lcmF0ZXMgdGhlIGxvdWQgYXR0ZW50aW9uIHRvbmUgcGxheWVkIHdoZW4gYW4gU09TIG9yIHJpbmcgYWxlcnQKICogYXJyaXZlcyBmcm9tIGEgcGVlci4gVGhyZWUgc2hvcnQgMTAwMCBIeiBidXJzdHMsIGxvdWRlciB0aGFuIHRoZQogKiByb2dlciBiZWVwLCBzbyBhIGd1YXJkIGhlYXJzIGl0IGV2ZW4gd2l0aCB0aGUgcGhvbmUgaW4gYSBwb2NrZXQuCiAqIFB1cmUgUENNMTYgc3ludGhlc2lzIOKAlCBubyBhdWRpbyBmaWxlcyBuZWVkZWQuCiAqLwpvYmplY3QgQWxlcnRUb25lIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUT05FX0haID0gMTAwMC4wCiAgICBwcml2YXRlIGNvbnN0IHZhbCBCVVJTVF9NUyA9IDE1MAogICAgcHJpdmF0ZSBjb25zdCB2YWwgR0FQX01TID0gMTAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBCVVJTVFMgPSAzCiAgICBwcml2YXRlIGNvbnN0IHZhbCBBTVBMSVRVREUgPSAwLjgKCiAgICAvKioKICAgICAqIFBDTTE2IG1vbm8gYnl0ZXM6IFtCVVJTVFNdIGJ1cnN0cyBvZiBbVE9ORV9IWl0gd2l0aCBbR0FQX01TXQogICAgICogc2lsZW5jZSBiZXR3ZWVuIHRoZW0sIHdpdGggYSBzaG9ydCBmYWRlIG9uIGVhY2ggYnVyc3QgZWRnZSBzbwogICAgICogdGhlcmUgaXMgbm8gY2xpY2suCiAgICAgKi8KICAgIGZ1biB0b25lQnl0ZXMoc2FtcGxlUmF0ZTogSW50ID0gMTYwMDApOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBidXJzdFNhbXBsZXMgPSBzYW1wbGVSYXRlICogQlVSU1RfTVMgLyAxMDAwCiAgICAgICAgdmFsIGdhcFNhbXBsZXMgPSBzYW1wbGVSYXRlICogR0FQX01TIC8gMTAwMAogICAgICAgIHZhbCB0b3RhbFNhbXBsZXMgPSBidXJzdFNhbXBsZXMgKiBCVVJTVFMgKyBnYXBTYW1wbGVzICogKEJVUlNUUyAtIDEpCiAgICAgICAgdmFsIG91dCA9IEJ5dGVBcnJheSh0b3RhbFNhbXBsZXMgKiAyKQogICAgICAgIHZhciBvZmZzZXQgPSAwCiAgICAgICAgcmVwZWF0KEJVUlNUUykgeyBidXJzdCAtPgogICAgICAgICAgICB3cml0ZVRvbmUob3V0LCBvZmZzZXQgKiAyLCBidXJzdFNhbXBsZXMsIHNhbXBsZVJhdGUpCiAgICAgICAgICAgIG9mZnNldCArPSBidXJzdFNhbXBsZXMKICAgICAgICAgICAgaWYgKGJ1cnN0IDwgQlVSU1RTIC0gMSkgb2Zmc2V0ICs9IGdhcFNhbXBsZXMgLy8gc2lsZW5jZSBzdGF5cyAwCiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB3cml0ZVRvbmUoCiAgICAgICAgb3V0OiBCeXRlQXJyYXksCiAgICAgICAgYnl0ZU9mZnNldDogSW50LAogICAgICAgIHNhbXBsZXM6IEludCwKICAgICAgICBzYW1wbGVSYXRlOiBJbnQKICAgICkgewogICAgICAgIC8vIDUgbXMgZmFkZSBhdCBlYWNoIGVuZCBvZiB0aGUgYnVyc3QuCiAgICAgICAgdmFsIGZhZGVTYW1wbGVzID0gKHNhbXBsZVJhdGUgKiA1IC8gMTAwMCkuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHNhbXBsZXMpIHsKICAgICAgICAgICAgdmFsIHBoYXNlID0gMi4wICogUEkgKiBUT05FX0haICogaSAvIHNhbXBsZVJhdGUKICAgICAgICAgICAgdmFyIGdhaW4gPSBBTVBMSVRVREUKICAgICAgICAgICAgaWYgKGkgPCBmYWRlU2FtcGxlcykgZ2FpbiAqPSBpLnRvRG91YmxlKCkgLyBmYWRlU2FtcGxlcwogICAgICAgICAgICB2YWwgcmVtYWluaW5nID0gc2FtcGxlcyAtIGkKICAgICAgICAgICAgaWYgKHJlbWFpbmluZyA8IGZhZGVTYW1wbGVzKSBnYWluICo9IHJlbWFpbmluZy50b0RvdWJsZSgpIC8gZmFkZVNhbXBsZXMKICAgICAgICAgICAgdmFsIHZhbHVlID0gKHNpbihwaGFzZSkgKiBnYWluICogU2hvcnQuTUFYX1ZBTFVFKS50b0ludCgpCiAgICAgICAgICAgICAgICAuY29lcmNlSW4oU2hvcnQuTUlOX1ZBTFVFLnRvSW50KCksIFNob3J0Lk1BWF9WQUxVRS50b0ludCgpKQogICAgICAgICAgICB2YWwgcG9zID0gYnl0ZU9mZnNldCArIGkgKiAyCiAgICAgICAgICAgIG91dFtwb3NdID0gKHZhbHVlIGFuZCAweEZGKS50b0J5dGUoKQogICAgICAgICAgICBvdXRbcG9zICsgMV0gPSAoKHZhbHVlIHNociA4KSBhbmQgMHhGRikudG9CeXRlKCkKICAgICAgICB9CiAgICB9Cn0K
+package com.mehedi364.radiolink.audio
+
+import kotlin.math.PI
+import kotlin.math.sin
+
+/**
+ * Generates the loud attention tone played when an SOS or ring alert
+ * arrives from a peer. Three short 1000 Hz bursts, louder than the
+ * roger beep, so a guard hears it even with the phone in a pocket.
+ * Pure PCM16 synthesis — no audio files needed.
+ */
+object AlertTone {
+
+    private const val TONE_HZ = 1000.0
+    private const val BURST_MS = 150
+    private const val GAP_MS = 100
+    private const val BURSTS = 3
+    private const val AMPLITUDE = 0.8
+
+    /**
+     * PCM16 mono bytes: [BURSTS] bursts of [TONE_HZ] with [GAP_MS]
+     * silence between them, with a short fade on each burst edge so
+     * there is no click.
+     */
+    fun toneBytes(sampleRate: Int = 16000): ByteArray {
+        val burstSamples = sampleRate * BURST_MS / 1000
+        val gapSamples = sampleRate * GAP_MS / 1000
+        val totalSamples = burstSamples * BURSTS + gapSamples * (BURSTS - 1)
+        val out = ByteArray(totalSamples * 2)
+        var offset = 0
+        repeat(BURSTS) { burst ->
+            writeTone(out, offset * 2, burstSamples, sampleRate)
+            offset += burstSamples
+            if (burst < BURSTS - 1) offset += gapSamples // silence stays 0
+        }
+        return out
+    }
+
+    private fun writeTone(
+        out: ByteArray,
+        byteOffset: Int,
+        samples: Int,
+        sampleRate: Int
+    ) {
+        // 5 ms fade at each end of the burst.
+        val fadeSamples = (sampleRate * 5 / 1000).coerceAtLeast(1)
+        for (i in 0 until samples) {
+            val phase = 2.0 * PI * TONE_HZ * i / sampleRate
+            var gain = AMPLITUDE
+            if (i < fadeSamples) gain *= i.toDouble() / fadeSamples
+            val remaining = samples - i
+            if (remaining < fadeSamples) gain *= remaining.toDouble() / fadeSamples
+            val value = (sin(phase) * gain * Short.MAX_VALUE).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+            val pos = byteOffset + i * 2
+            out[pos] = (value and 0xFF).toByte()
+            out[pos + 1] = ((value shr 8) and 0xFF).toByte()
+        }
+    }
+}
