@@ -1,1 +1,35 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5jb21wb25lbnRzCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5SCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhLlRhbGtTdGF0ZQoKQENvbXBvc2FibGUKZnVuIFRhbGtpbmdJbmRpY2F0b3IoCiAgICB0YWxrU3RhdGU6IFRhbGtTdGF0ZSwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyCikgewogICAgdmFsIHRleHQgPSB3aGVuICh0YWxrU3RhdGUpIHsKICAgICAgICBUYWxrU3RhdGUuSWRsZSAtPiBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50YWxraW5nX2lkbGUpCiAgICAgICAgVGFsa1N0YXRlLlRhbGtpbmcgLT4gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcudGFsa2luZ195b3UpCiAgICAgICAgaXMgVGFsa1N0YXRlLkxpc3RlbmluZyAtPiBzdHJpbmdSZXNvdXJjZSgKICAgICAgICAgICAgUi5zdHJpbmcudGFsa2luZ19saXN0ZW5pbmdfdG8sCiAgICAgICAgICAgIHRhbGtTdGF0ZS5zcGVha2VyTmFtZQogICAgICAgICkKICAgIH0KICAgIHZhbCBjb2xvciA9IHdoZW4gKHRhbGtTdGF0ZSkgewogICAgICAgIFRhbGtTdGF0ZS5JZGxlIC0+IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudAogICAgICAgIFRhbGtTdGF0ZS5UYWxraW5nIC0+IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IKICAgICAgICBpcyBUYWxrU3RhdGUuTGlzdGVuaW5nIC0+IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUudGVydGlhcnkKICAgIH0KICAgIFRleHQoCiAgICAgICAgdGV4dCA9IHRleHQsCiAgICAgICAgY29sb3IgPSBjb2xvciwKICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICApCn0K
+package com.mehedi364.radiolink.ui.components
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import com.mehedi364.radiolink.R
+import com.mehedi364.radiolink.data.TalkState
+
+@Composable
+fun TalkingIndicator(
+    talkState: TalkState,
+    modifier: Modifier = Modifier
+) {
+    val text = when (talkState) {
+        TalkState.Idle -> stringResource(R.string.talking_idle)
+        TalkState.Talking -> stringResource(R.string.talking_you)
+        is TalkState.Listening -> stringResource(
+            R.string.talking_listening_to,
+            talkState.speakerName
+        )
+    }
+    val color = when (talkState) {
+        TalkState.Idle -> MaterialTheme.colorScheme.onSurfaceVariant
+        TalkState.Talking -> MaterialTheme.colorScheme.error
+        is TalkState.Listening -> MaterialTheme.colorScheme.tertiary
+    }
+    Text(
+        text = text,
+        color = color,
+        style = MaterialTheme.typography.titleMedium,
+        modifier = modifier
+    )
+}
