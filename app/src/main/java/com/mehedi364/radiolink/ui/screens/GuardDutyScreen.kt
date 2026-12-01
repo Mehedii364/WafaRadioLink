@@ -1,1 +1,270 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5zY3JlZW5zCgppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuY29tcG9zZS5CYWNrSGFuZGxlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRPcHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0b25EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuUgppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsuZGF0YS5BcHBTdGF0ZQoKQENvbXBvc2FibGUKZnVuIEd1YXJkRHV0eVNjcmVlbihhcHBTdGF0ZTogQXBwU3RhdGUsIG9uQmFjazogKCkgLT4gVW5pdCkgewogICAgdmFsIGd1YXJkID0gYXBwU3RhdGUuZ3VhcmQKICAgIHZhbCBpc0R1dHlBY3RpdmUgYnkgZ3VhcmQuaXNEdXR5QWN0aXZlLmNvbGxlY3RBc1N0YXRlKCkKICAgIHZhbCBwaW5IYXNoIGJ5IGd1YXJkLnBpbkhhc2guY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHNhdmVkT2ZmaWNlIGJ5IGFwcFN0YXRlLnNldHRpbmdzLmd1YXJkT2ZmaWNlTmFtZS5jb2xsZWN0QXNTdGF0ZShpbml0aWFsID0gIiIpCiAgICB2YWwgc2F2ZWRQb3N0IGJ5IGFwcFN0YXRlLnNldHRpbmdzLmd1YXJkUG9zdE5hbWUuY29sbGVjdEFzU3RhdGUoaW5pdGlhbCA9ICIiKQoKICAgIHZhciBvZmZpY2UgYnkgcmVtZW1iZXIoc2F2ZWRPZmZpY2UpIHsgbXV0YWJsZVN0YXRlT2Yoc2F2ZWRPZmZpY2UpIH0KICAgIHZhciBwb3N0IGJ5IHJlbWVtYmVyKHNhdmVkUG9zdCkgeyBtdXRhYmxlU3RhdGVPZihzYXZlZFBvc3QpIH0KICAgIHZhciBuZXdQaW4gYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigiIikgfQogICAgdmFyIHBpbklucHV0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0KICAgIHZhciB3cm9uZ1BpbiBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgc29zU2VudCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YXIgcmluZ1NlbnQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIHNob3dQaW5EaWFsb2cgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIHBlbmRpbmdFeGl0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KCiAgICBCYWNrSGFuZGxlcihlbmFibGVkID0gaXNEdXR5QWN0aXZlKSB7CiAgICAgICAgcGVuZGluZ0V4aXQgPSB0cnVlCiAgICAgICAgd3JvbmdQaW4gPSBmYWxzZQogICAgICAgIHBpbklucHV0ID0gIiIKICAgICAgICBzaG93UGluRGlhbG9nID0gdHJ1ZQogICAgfQoKICAgIGlmIChzaG93UGluRGlhbG9nKSB7CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7CiAgICAgICAgICAgICAgICBzaG93UGluRGlhbG9nID0gZmFsc2UKICAgICAgICAgICAgICAgIHBlbmRpbmdFeGl0ID0gZmFsc2UKICAgICAgICAgICAgfSwKICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQodGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmd1YXJkX3Bpbl9lbnRlcikpIH0sCiAgICAgICAgICAgIHRleHQgPSB7CiAgICAgICAgICAgICAgICBDb2x1bW4gewogICAgICAgICAgICAgICAgICAgIGlmIChwZW5kaW5nRXhpdCkgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ndWFyZF9leGl0X2Jsb2NrZWQpKQogICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMTIuZHApKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBwaW5JbnB1dCwKICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBpbklucHV0ID0gdmFsdWUuZmlsdGVyIHsgaXQuaXNEaWdpdCgpIH0udGFrZSg2KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgd3JvbmdQaW4gPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfcGluX2hpbnQpKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLk51bWJlclBhc3N3b3JkKSwKICAgICAgICAgICAgICAgICAgICAgICAgdmlzdWFsVHJhbnNmb3JtYXRpb24gPSBQYXNzd29yZFZpc3VhbFRyYW5zZm9ybWF0aW9uKCksCiAgICAgICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIGlmICh3cm9uZ1BpbikgewogICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoOC5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfcGluX3dyb25nKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0KICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGFwcFN0YXRlLmVuZEd1YXJkRHV0eShwaW5JbnB1dCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNob3dQaW5EaWFsb2cgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGluSW5wdXQgPSAiIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBlbmRpbmdFeGl0KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGVuZGluZ0V4aXQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQmFjaygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3cm9uZ1BpbiA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IHBpbklucHV0Lmxlbmd0aCBpbiA0Li42CiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jb21tb25fY29uZmlybSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGRpc21pc3NCdXR0b24gPSB7CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNob3dQaW5EaWFsb2cgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICBwZW5kaW5nRXhpdCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY29tbW9uX2NhbmNlbCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLnBhZGRpbmcoMTYuZHApLAogICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5CiAgICApIHsKICAgICAgICBUZXh0QnV0dG9uKAogICAgICAgICAgICBvbkNsaWNrID0gb25CYWNrLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmFsaWduKEFsaWdubWVudC5TdGFydCkKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY29tbW9uX2JhY2spKQogICAgICAgIH0KICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfdGl0bGUpLAogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgxNi5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKAogICAgICAgICAgICAgICAgaWYgKGlzRHV0eUFjdGl2ZSkgUi5zdHJpbmcuZ3VhcmRfZHV0eV9hY3RpdmUgZWxzZSBSLnN0cmluZy5ndWFyZF9kdXR5X2luYWN0aXZlCiAgICAgICAgICAgICksCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICBjb2xvciA9IGlmIChpc0R1dHlBY3RpdmUpIHsKICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDI0LmRwKSkKCiAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gb2ZmaWNlLAogICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvZmZpY2UgPSBpdCB9LAogICAgICAgICAgICBsYWJlbCA9IHsgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfb2ZmaWNlX2xhYmVsKSkgfSwKICAgICAgICAgICAgZW5hYmxlZCA9ICFpc0R1dHlBY3RpdmUsCiAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgxMi5kcCkpCiAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gcG9zdCwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgcG9zdCA9IGl0IH0sCiAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ndWFyZF9wb3N0X2xhYmVsKSkgfSwKICAgICAgICAgICAgZW5hYmxlZCA9ICFpc0R1dHlBY3RpdmUsCiAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgKQoKICAgICAgICBpZiAocGluSGFzaCA9PSBudWxsKSB7CiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgyNC5kcCkpCiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfcGluX3NldHVwX3RpdGxlKSwKICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICApCiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICB2YWx1ZSA9IG5ld1BpbiwKICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICAgICAgbmV3UGluID0gdmFsdWUuZmlsdGVyIHsgaXQuaXNEaWdpdCgpIH0udGFrZSg2KQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ndWFyZF9waW5faGludCkpIH0sCiAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLk51bWJlclBhc3N3b3JkKSwKICAgICAgICAgICAgICAgIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0gUGFzc3dvcmRWaXN1YWxUcmFuc2Zvcm1hdGlvbigpLAogICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDEyLmRwKSkKICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICBndWFyZC5zZXRTdXBlcnZpc29yUGluKG5ld1BpbikKICAgICAgICAgICAgICAgICAgICBuZXdQaW4gPSAiIgogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBuZXdQaW4ubGVuZ3RoIGluIDQuLjYsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfcGluX3NldCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgyNC5kcCkpCiAgICAgICAgaWYgKGlzRHV0eUFjdGl2ZSkgewogICAgICAgICAgICBCdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgIHNvc1NlbnQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgYXBwU3RhdGUuc2VuZFNvcygpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgY29sb3JzID0gQnV0dG9uRGVmYXVsdHMuYnV0dG9uQ29sb3JzKAogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvciwKICAgICAgICAgICAgICAgICAgICBjb250ZW50Q29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uRXJyb3IKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfc29zKSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNvc1NlbnQpIHsKICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmd1YXJkX3Nvc19zZW50KSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDEyLmRwKSkKICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgIHJpbmdTZW50ID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIGFwcFN0YXRlLnNlbmRSaW5nKCkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfcmluZykpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJpbmdTZW50KSB7CiAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoOC5kcCkpCiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ndWFyZF9yaW5nX3NlbnQpLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci5oZWlnaHQoMTIuZHApKQogICAgICAgICAgICBPdXRsaW5lZEJ1dHRvbigKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgcGVuZGluZ0V4aXQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIHdyb25nUGluID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICBwaW5JbnB1dCA9ICIiCiAgICAgICAgICAgICAgICAgICAgc2hvd1BpbkRpYWxvZyA9IHRydWUKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgVGV4dCh0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuZ3VhcmRfZW5kX2R1dHkpKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgb25DbGljayA9IHsgYXBwU3RhdGUuc3RhcnRHdWFyZER1dHkob2ZmaWNlLCBwb3N0KSB9LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IHBpbkhhc2ggIT0gbnVsbCwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ndWFyZF9zdGFydF9kdXR5KSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package com.mehedi364.radiolink.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import com.mehedi364.radiolink.R
+import com.mehedi364.radiolink.data.AppState
+
+@Composable
+fun GuardDutyScreen(appState: AppState, onBack: () -> Unit) {
+    val guard = appState.guard
+    val isDutyActive by guard.isDutyActive.collectAsState()
+    val pinHash by guard.pinHash.collectAsState()
+    val savedOffice by appState.settings.guardOfficeName.collectAsState(initial = "")
+    val savedPost by appState.settings.guardPostName.collectAsState(initial = "")
+
+    var office by remember(savedOffice) { mutableStateOf(savedOffice) }
+    var post by remember(savedPost) { mutableStateOf(savedPost) }
+    var newPin by remember { mutableStateOf("") }
+    var pinInput by remember { mutableStateOf("") }
+    var wrongPin by remember { mutableStateOf(false) }
+    var sosSent by remember { mutableStateOf(false) }
+    var ringSent by remember { mutableStateOf(false) }
+    var showPinDialog by remember { mutableStateOf(false) }
+    var pendingExit by remember { mutableStateOf(false) }
+
+    BackHandler(enabled = isDutyActive) {
+        pendingExit = true
+        wrongPin = false
+        pinInput = ""
+        showPinDialog = true
+    }
+
+    if (showPinDialog) {
+        AlertDialog(
+            onDismissRequest = {
+                showPinDialog = false
+                pendingExit = false
+            },
+            title = { Text(text = stringResource(R.string.guard_pin_enter)) },
+            text = {
+                Column {
+                    if (pendingExit) {
+                        Text(text = stringResource(R.string.guard_exit_blocked))
+                        Spacer(modifier = Modifier.height(12.dp))
+                    }
+                    OutlinedTextField(
+                        value = pinInput,
+                        onValueChange = { value ->
+                            pinInput = value.filter { it.isDigit() }.take(6)
+                            wrongPin = false
+                        },
+                        label = { Text(text = stringResource(R.string.guard_pin_hint)) },
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                        visualTransformation = PasswordVisualTransformation(),
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    if (wrongPin) {
+                        Spacer(modifier = Modifier.height(8.dp))
+                        Text(
+                            text = stringResource(R.string.guard_pin_wrong),
+                            color = MaterialTheme.colorScheme.error,
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        if (appState.endGuardDuty(pinInput)) {
+                            showPinDialog = false
+                            pinInput = ""
+                            if (pendingExit) {
+                                pendingExit = false
+                                onBack()
+                            }
+                        } else {
+                            wrongPin = true
+                        }
+                    },
+                    enabled = pinInput.length in 4..6
+                ) {
+                    Text(text = stringResource(R.string.common_confirm))
+                }
+            },
+            dismissButton = {
+                TextButton(
+                    onClick = {
+                        showPinDialog = false
+                        pendingExit = false
+                    }
+                ) {
+                    Text(text = stringResource(R.string.common_cancel))
+                }
+            }
+        )
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(16.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        TextButton(
+            onClick = onBack,
+            modifier = Modifier.align(Alignment.Start)
+        ) {
+            Text(text = stringResource(R.string.common_back))
+        }
+        Text(
+            text = stringResource(R.string.guard_title),
+            style = MaterialTheme.typography.titleLarge
+        )
+        Spacer(modifier = Modifier.height(16.dp))
+        Text(
+            text = stringResource(
+                if (isDutyActive) R.string.guard_duty_active else R.string.guard_duty_inactive
+            ),
+            style = MaterialTheme.typography.titleMedium,
+            color = if (isDutyActive) {
+                MaterialTheme.colorScheme.primary
+            } else {
+                MaterialTheme.colorScheme.onSurfaceVariant
+            }
+        )
+        Spacer(modifier = Modifier.height(24.dp))
+
+        OutlinedTextField(
+            value = office,
+            onValueChange = { office = it },
+            label = { Text(text = stringResource(R.string.guard_office_label)) },
+            enabled = !isDutyActive,
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth()
+        )
+        Spacer(modifier = Modifier.height(12.dp))
+        OutlinedTextField(
+            value = post,
+            onValueChange = { post = it },
+            label = { Text(text = stringResource(R.string.guard_post_label)) },
+            enabled = !isDutyActive,
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth()
+        )
+
+        if (pinHash == null) {
+            Spacer(modifier = Modifier.height(24.dp))
+            Text(
+                text = stringResource(R.string.guard_pin_setup_title),
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            OutlinedTextField(
+                value = newPin,
+                onValueChange = { value ->
+                    newPin = value.filter { it.isDigit() }.take(6)
+                },
+                label = { Text(text = stringResource(R.string.guard_pin_hint)) },
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.NumberPassword),
+                visualTransformation = PasswordVisualTransformation(),
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth()
+            )
+            Spacer(modifier = Modifier.height(12.dp))
+            Button(
+                onClick = {
+                    guard.setSupervisorPin(newPin)
+                    newPin = ""
+                },
+                enabled = newPin.length in 4..6,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(text = stringResource(R.string.guard_pin_set))
+            }
+        }
+
+        Spacer(modifier = Modifier.height(24.dp))
+        if (isDutyActive) {
+            Button(
+                onClick = {
+                    sosSent = true
+                    appState.sendSos()
+                },
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = MaterialTheme.colorScheme.error,
+                    contentColor = MaterialTheme.colorScheme.onError
+                ),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(
+                    text = stringResource(R.string.guard_sos),
+                    style = MaterialTheme.typography.titleLarge
+                )
+            }
+            if (sosSent) {
+                Spacer(modifier = Modifier.height(8.dp))
+                Text(
+                    text = stringResource(R.string.guard_sos_sent),
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            OutlinedButton(
+                onClick = {
+                    ringSent = true
+                    appState.sendRing()
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(text = stringResource(R.string.guard_ring))
+            }
+            if (ringSent) {
+                Spacer(modifier = Modifier.height(8.dp))
+                Text(
+                    text = stringResource(R.string.guard_ring_sent),
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+            Spacer(modifier = Modifier.height(12.dp))
+            OutlinedButton(
+                onClick = {
+                    pendingExit = false
+                    wrongPin = false
+                    pinInput = ""
+                    showPinDialog = true
+                },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(text = stringResource(R.string.guard_end_duty))
+            }
+        } else {
+            Button(
+                onClick = { appState.startGuardDuty(office, post) },
+                enabled = pinHash != null,
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(text = stringResource(R.string.guard_start_duty))
+            }
+        }
+    }
+}
