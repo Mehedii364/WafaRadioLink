@@ -1,1 +1,46 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUKCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhLkNoYW5uZWxJbmZvCmltcG9ydCBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5kYXRhLlBVQkxJQ19DSEFOTkVMX0NPVU5UCgovKioKICogUHVibGljIGNoYW5uZWxzIENIIDAxLi4xNi4gTG9jayBzdGF0ZSBpcyBpbi1tZW1vcnkgaGVyZTsgcGVyc2lzdGVuY2UKICogaXMgQXBwU3RhdGUncyBqb2IuCiAqLwpjbGFzcyBDaGFubmVsUmVwb3NpdG9yeShwcml2YXRlIHZhbCBzaWduYWxpbmc6IEZpcmViYXNlU2lnbmFsaW5nKSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIENIQU5ORUxfQ09VTlQgPSBQVUJMSUNfQ0hBTk5FTF9DT1VOVAogICAgfQoKICAgIHByaXZhdGUgdmFsIGxvY2tlZENoYW5uZWxzID0gbXV0YWJsZVNldE9mPEludD4oKQoKICAgIC8qKiBSZXR1cm5zIENIIDAxLi4xNiB3aXRoIHRoZWlyIGN1cnJlbnQgbG9jayBzdGF0ZS4gKi8KICAgIGZ1biBjaGFubmVscygpOiBMaXN0PENoYW5uZWxJbmZvPiB7CiAgICAgICAgcmV0dXJuICgxLi5DSEFOTkVMX0NPVU5UKS5tYXAgeyBudW1iZXIgLT4KICAgICAgICAgICAgQ2hhbm5lbEluZm8obnVtYmVyID0gbnVtYmVyLCBsb2NrZWQgPSBsb2NrZWRDaGFubmVscy5jb250YWlucyhudW1iZXIpKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIE9uZS1zaG90IG9ubGluZSBzY2FuOiBjaGVja3MgL3Jvb21zL2NoTk4vcGVlcnMgZm9yIGVhY2ggY2hhbm5lbCBhbmQKICAgICAqIHJlcG9ydHMgd2hldGhlciBpdCBjdXJyZW50bHkgaGFzIGFueSBwZWVycy4gQ2FsbHMgW29uUmVzdWx0XSBvbmNlCiAgICAgKiBwZXIgY2hhbm5lbC4gV2hlbiBGaXJlYmFzZSBpcyBub3QgY29uZmlndXJlZCBldmVyeSBjaGFubmVsIHJlcG9ydHMKICAgICAqIGluYWN0aXZlLgogICAgICovCiAgICBmdW4gc2Nhbk9ubGluZShvblJlc3VsdDogKGNoYW5uZWw6IEludCwgYWN0aXZlOiBCb29sZWFuKSAtPiBVbml0KSB7CiAgICAgICAgZm9yIChudW1iZXIgaW4gMS4uQ0hBTk5FTF9DT1VOVCkgewogICAgICAgICAgICB2YWwgcm9vbUlkID0gImNoJTAyZCIuZm9ybWF0KG51bWJlcikKICAgICAgICAgICAgc2lnbmFsaW5nLmNoZWNrUm9vbUhhc1BlZXJzKHJvb21JZCkgeyBoYXNQZWVycyAtPgogICAgICAgICAgICAgICAgb25SZXN1bHQobnVtYmVyLCBoYXNQZWVycykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0TG9ja2VkKGNoYW5uZWw6IEludCwgbG9ja2VkOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKGNoYW5uZWwgIWluIDEuLkNIQU5ORUxfQ09VTlQpIHJldHVybgogICAgICAgIGlmIChsb2NrZWQpIGxvY2tlZENoYW5uZWxzLmFkZChjaGFubmVsKSBlbHNlIGxvY2tlZENoYW5uZWxzLnJlbW92ZShjaGFubmVsKQogICAgfQoKICAgIGZ1biBpc0xvY2tlZChjaGFubmVsOiBJbnQpOiBCb29sZWFuID0gbG9ja2VkQ2hhbm5lbHMuY29udGFpbnMoY2hhbm5lbCkKfQo=
+package com.mehedi364.radiolink.online
+
+import com.mehedi364.radiolink.data.ChannelInfo
+import com.mehedi364.radiolink.data.PUBLIC_CHANNEL_COUNT
+
+/**
+ * Public channels CH 01..16. Lock state is in-memory here; persistence
+ * is AppState's job.
+ */
+class ChannelRepository(private val signaling: FirebaseSignaling) {
+
+    companion object {
+        const val CHANNEL_COUNT = PUBLIC_CHANNEL_COUNT
+    }
+
+    private val lockedChannels = mutableSetOf<Int>()
+
+    /** Returns CH 01..16 with their current lock state. */
+    fun channels(): List<ChannelInfo> {
+        return (1..CHANNEL_COUNT).map { number ->
+            ChannelInfo(number = number, locked = lockedChannels.contains(number))
+        }
+    }
+
+    /**
+     * One-shot online scan: checks /rooms/chNN/peers for each channel and
+     * reports whether it currently has any peers. Calls [onResult] once
+     * per channel. When Firebase is not configured every channel reports
+     * inactive.
+     */
+    fun scanOnline(onResult: (channel: Int, active: Boolean) -> Unit) {
+        for (number in 1..CHANNEL_COUNT) {
+            val roomId = "ch%02d".format(number)
+            signaling.checkRoomHasPeers(roomId) { hasPeers ->
+                onResult(number, hasPeers)
+            }
+        }
+    }
+
+    fun setLocked(channel: Int, locked: Boolean) {
+        if (channel !in 1..CHANNEL_COUNT) return
+        if (locked) lockedChannels.add(channel) else lockedChannels.remove(channel)
+    }
+
+    fun isLocked(channel: Int): Boolean = lockedChannels.contains(channel)
+}
