@@ -1,1 +1,207 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgY29tLm1laGVkaTM2NC5yYWRpb2xpbmsubmV0LlBhY2tldAppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uZXQuRGF0YWdyYW1QYWNrZXQKaW1wb3J0IGphdmEubmV0LkluZXRBZGRyZXNzCmltcG9ydCBqYXZhLm5ldC5JbmV0U29ja2V0QWRkcmVzcwppbXBvcnQgamF2YS5uZXQuTXVsdGljYXN0U29ja2V0CmltcG9ydCBqYXZhLm5ldC5OZXR3b3JrSW50ZXJmYWNlCmltcG9ydCBqYXZhLm5ldC5Tb2NrZXRFeGNlcHRpb24KaW1wb3J0IGphdmEubmV0LlNvY2tldFRpbWVvdXRFeGNlcHRpb24KCi8qKgogKiBVRFAgdm9pY2UgdHJhbnNwb3J0OiBvbmUgW011bHRpY2FzdFNvY2tldF0gam9pbmVkIHRvIHRoZSBXQUZBIFJhZGlvTGluawogKiBtdWx0aWNhc3QgZ3JvdXAsIHdpdGggYSBiYWNrZ3JvdW5kIHJlY2VpdmVyIHRocmVhZCB0aGF0IHBhcnNlcyBpbmNvbWluZwogKiBkYXRhZ3JhbXMgd2l0aCBbUGFja2V0LnBhcnNlXS4KICoKICogVHdvIGluc3RhbmNlcyBzaGFyZSB0aGUgc2FtZSBwb3J0IChvbmUgZm9yIHRoZSBXaS1GaSBMQU4gaW50ZXJmYWNlIHNldCwKICogb25lIGZvciB0aGUgV2ktRmkgRGlyZWN0IGdyb3VwKTsgYm90aCBzZXQgU09fUkVVU0VBRERSIHNvIHRoZXkgY2FuIGJpbmQKICogdG9nZXRoZXIsIGFuZCBib3RoIGpvaW4gdGhlIGdyb3VwIG9uIGV2ZXJ5IG11bHRpY2FzdC1jYXBhYmxlIGludGVyZmFjZSwKICogc2luY2UgdGhlIHRyYW5zcG9ydHMgYXJlIGNvbnN0cnVjdGVkIGlkZW50aWNhbGx5IGFuZCBjYW5ub3Qga25vdyB3aGljaAogKiBpbnRlcmZhY2UgaXMgTEFOIGFuZCB3aGljaCBpcyBXaS1GaSBEaXJlY3QuIER1cGxpY2F0ZSBkZWxpdmVyeSBiZXR3ZWVuCiAqIHRoZSB0d28gc29ja2V0cyBpcyBmaWx0ZXJlZCBieSB0aGUgcmVsYXkncyAoc2VuZGVySWQsIHNlcSkgZ3VhcmQgYW5kIGJ5CiAqIHRoZSBzZXNzaW9uIGlnbm9yaW5nIGl0cyBvd24gc2VuZGVySWQuCiAqLwpjbGFzcyBVZHBWb2ljZVRyYW5zcG9ydCgKICAgIHByaXZhdGUgdmFsIHBvcnQ6IEludCA9IDUyOTExLAogICAgcHJpdmF0ZSB2YWwgbXVsdGljYXN0R3JvdXA6IFN0cmluZyA9ICIyMzkuMTkyLjcuMTEiCikgewogICAgLyoqIFBhcnNlZCBwYWNrZXRzLCBkZWxpdmVyZWQgb24gdGhlIHJlY2VpdmVyIHRocmVhZC4gKi8KICAgIHZhciBvblBhY2tldDogKChwYWNrZXQ6IFBhY2tldC5QYXJzZWQsIGZyb206IEluZXRBZGRyZXNzKSAtPiBVbml0KT8gPSBudWxsCgogICAgLyoqCiAgICAgKiBSYXctcGFja2V0IGNhbGxiYWNrLCBkZWxpdmVyZWQgYWxvbmdzaWRlIFtvblBhY2tldF0gd2l0aCBhbgogICAgICogZXhhY3QtbGVuZ3RoIGNvcHkgb2YgdGhlIHJlY2VpdmVkIGRhdGFncmFtLiBVc2VkIGJ5IFtNZXNoUmVsYXldIHNvCiAgICAgKiByZWxheWVkIHBhY2tldHMgYXJlIGZvcndhcmRlZCBieXRlLWZvci1ieXRlOiByZWJ1aWxkaW5nIHRocm91Z2gKICAgICAqIFtQYWNrZXQuYnVpbGRdIHdvdWxkIGNvcnJ1cHQgdGhlIHNlbmRlcklkIGhlYWRlciBieXRlcywgYmVjYXVzZQogICAgICogW1BhY2tldC5QYXJzZWRdIGNhcnJpZXMgdGhlIHNlbmRlcklkIGhleC1lbmNvZGVkIHdoaWxlIGJ1aWxkKCkKICAgICAqIHJlLWVuY29kZXMgdGhlIHN0cmluZyBmb3JtLiBBZGRpdGl2ZSBvbmx5OyB0aGUgc3BlYyBBUEkgaXMgdW5jaGFuZ2VkLgogICAgICovCiAgICB2YXIgb25SYXdQYWNrZXQ6ICgocGFja2V0OiBCeXRlQXJyYXksIGZyb206IEluZXRBZGRyZXNzKSAtPiBVbml0KT8gPSBudWxsCgogICAgQFZvbGF0aWxlCiAgICBwcml2YXRlIHZhciBydW5uaW5nID0gZmFsc2UKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIHNvY2tldDogTXVsdGljYXN0U29ja2V0PyA9IG51bGwKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGdyb3VwQWRkcmVzczogSW5ldEFkZHJlc3M/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIHJlY2VpdmVyVGhyZWFkOiBUaHJlYWQ/ID0gbnVsbAoKICAgIC8qKgogICAgICogQmluZHMgdGhlIHNvY2tldCBhbmQgam9pbnMgdGhlIG11bHRpY2FzdCBncm91cC4gUmV0dXJucyBmYWxzZSBvbiBhbnkKICAgICAqIGZhaWx1cmU7IG5ldmVyIHRocm93cy4KICAgICAqLwogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHN0YXJ0KCk6IEJvb2xlYW4gewogICAgICAgIGlmIChydW5uaW5nKSByZXR1cm4gdHJ1ZQogICAgICAgIHZhciBzb2NrOiBNdWx0aWNhc3RTb2NrZXQ/ID0gbnVsbAogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBncm91cCA9IEluZXRBZGRyZXNzLmdldEJ5TmFtZShtdWx0aWNhc3RHcm91cCkKICAgICAgICAgICAgLy8gTk9URTogYmluZCgpIGlzIE5PVCBkb25lIGluc2lkZSBhbiBhcHBseXt9IG9uIHRoZSBzb2NrZXQ6CiAgICAgICAgICAgIC8vIGluc2lkZSBhcHBseSwgYHBvcnRgIHdvdWxkIHJlc29sdmUgdG8gdGhlIHNvY2tldCdzIG93bgogICAgICAgICAgICAvLyAodW5jb25uZWN0ZWQpIHJlbW90ZSBwb3J0ICgtMSkgaW5zdGVhZCBvZiB0aGlzIHRyYW5zcG9ydCdzCiAgICAgICAgICAgIC8vIHBvcnQsIGFuZCBzdGFydCgpIHdvdWxkIGFsd2F5cyBmYWlsIHdpdGggInBvcnQgb3V0IG9mCiAgICAgICAgICAgIC8vIHJhbmdlOi0xIi4gVGhhdCBzaGFkb3dpbmcgYnVnIGlzIHdoYXQgdjEuMS4wIGZpeGVkIGhlcmUuCiAgICAgICAgICAgIHNvY2sgPSBNdWx0aWNhc3RTb2NrZXQobnVsbCkKICAgICAgICAgICAgc29jay5yZXVzZUFkZHJlc3MgPSB0cnVlCiAgICAgICAgICAgIHNvY2suYmluZChJbmV0U29ja2V0QWRkcmVzcyhwb3J0KSkKICAgICAgICAgICAgc29jay5zb1RpbWVvdXQgPSBSRUNFSVZFX1RJTUVPVVRfTVMKICAgICAgICAgICAgam9pbk9uQWxsSW50ZXJmYWNlcyhzb2NrLCBncm91cCkKICAgICAgICAgICAgZ3JvdXBBZGRyZXNzID0gZ3JvdXAKICAgICAgICAgICAgc29ja2V0ID0gc29jawogICAgICAgICAgICBydW5uaW5nID0gdHJ1ZQogICAgICAgICAgICByZWNlaXZlclRocmVhZCA9IFRocmVhZCg6OnJlY2VpdmVMb29wLCAicmFkaW9saW5rLXVkcC0kcG9ydCIpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGlzRGFlbW9uID0gdHJ1ZQogICAgICAgICAgICAgICAgc3RhcnQoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIkZhaWxlZCB0byBzdGFydCBVRFAgdHJhbnNwb3J0IG9uIHBvcnQgJHBvcnQiLCBlKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgc29jaz8uY2xvc2UoKQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgfQogICAgICAgICAgICBzb2NrZXQgPSBudWxsCiAgICAgICAgICAgIGdyb3VwQWRkcmVzcyA9IG51bGwKICAgICAgICAgICAgcnVubmluZyA9IGZhbHNlCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICAvKiogU3RvcHMgdGhlIHJlY2VpdmVyIHRocmVhZCBhbmQgY2xvc2VzIHRoZSBzb2NrZXQuIFNhZmUgdG8gY2FsbCB0d2ljZS4gKi8KICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBzdG9wKCkgewogICAgICAgIGlmICghcnVubmluZyAmJiBzb2NrZXQgPT0gbnVsbCkgcmV0dXJuCiAgICAgICAgcnVubmluZyA9IGZhbHNlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgc29ja2V0Py5jbG9zZSgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIHNvY2tldCA9IG51bGwKICAgICAgICBncm91cEFkZHJlc3MgPSBudWxsCiAgICAgICAgdmFsIHRocmVhZCA9IHJlY2VpdmVyVGhyZWFkCiAgICAgICAgcmVjZWl2ZXJUaHJlYWQgPSBudWxsCiAgICAgICAgaWYgKHRocmVhZCAhPSBudWxsICYmIHRocmVhZCAhPSBUaHJlYWQuY3VycmVudFRocmVhZCgpKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB0aHJlYWQuam9pbihSRUNFSVZFUl9KT0lOX1RJTUVPVVRfTVMpCiAgICAgICAgICAgIH0gY2F0Y2ggKF86IEludGVycnVwdGVkRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBUaHJlYWQuY3VycmVudFRocmVhZCgpLmludGVycnVwdCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqIFNlbmRzIFtwYWNrZXRdIHRvIHRoZSBtdWx0aWNhc3QgZ3JvdXAuIE5vLW9wIHdoZW4gbm90IHN0YXJ0ZWQuICovCiAgICBmdW4gc2VuZChwYWNrZXQ6IEJ5dGVBcnJheSkgewogICAgICAgIHZhbCBzb2NrID0gc29ja2V0ID86IHJldHVybgogICAgICAgIHZhbCBncm91cCA9IGdyb3VwQWRkcmVzcyA/OiByZXR1cm4KICAgICAgICBpZiAoIXJ1bm5pbmcpIHJldHVybgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHNvY2suc2VuZChEYXRhZ3JhbVBhY2tldChwYWNrZXQsIHBhY2tldC5zaXplLCBncm91cCwgcG9ydCkpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBTZW5kcyBbcGFja2V0XSB0byBvbmUgcGVlciBieSB1bmljYXN0LiBOby1vcCB3aGVuIG5vdCBzdGFydGVkLiAqLwogICAgZnVuIHNlbmRUbyhwYWNrZXQ6IEJ5dGVBcnJheSwgYWRkcmVzczogSW5ldEFkZHJlc3MpIHsKICAgICAgICB2YWwgc29jayA9IHNvY2tldCA/OiByZXR1cm4KICAgICAgICBpZiAoIXJ1bm5pbmcpIHJldHVybgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHNvY2suc2VuZChEYXRhZ3JhbVBhY2tldChwYWNrZXQsIHBhY2tldC5zaXplLCBhZGRyZXNzLCBwb3J0KSkKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gam9pbk9uQWxsSW50ZXJmYWNlcyhzb2NrOiBNdWx0aWNhc3RTb2NrZXQsIGdyb3VwOiBJbmV0QWRkcmVzcykgewogICAgICAgIHZhciBqb2luZWQgPSBmYWxzZQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBpbnRlcmZhY2VzID0gTmV0d29ya0ludGVyZmFjZS5nZXROZXR3b3JrSW50ZXJmYWNlcygpPy50b0xpc3QoKS5vckVtcHR5KCkKICAgICAgICAgICAgZm9yIChuZXR3b3JrSW50ZXJmYWNlIGluIGludGVyZmFjZXMpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKCFuZXR3b3JrSW50ZXJmYWNlLmlzVXAgfHwgIW5ldHdvcmtJbnRlcmZhY2Uuc3VwcG9ydHNNdWx0aWNhc3QoKSB8fAogICAgICAgICAgICAgICAgICAgICAgICBuZXR3b3JrSW50ZXJmYWNlLmlzTG9vcGJhY2sKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc29jay5qb2luR3JvdXAoSW5ldFNvY2tldEFkZHJlc3MoZ3JvdXAsIHBvcnQpLCBuZXR3b3JrSW50ZXJmYWNlKQogICAgICAgICAgICAgICAgICAgIGpvaW5lZCA9IHRydWUKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIC8vIFRyeSB0aGUgbmV4dCBpbnRlcmZhY2UuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgLy8gRmFsbCB0aHJvdWdoIHRvIHRoZSBkZWZhdWx0IGpvaW4gYmVsb3cuCiAgICAgICAgfQogICAgICAgIGlmICgham9pbmVkKSB7CiAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICBzb2NrLmpvaW5Hcm91cChncm91cCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVjZWl2ZUxvb3AoKSB7CiAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShNQVhfREFUQUdSQU1fU0laRSkKICAgICAgICB3aGlsZSAocnVubmluZykgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIHNvY2sgPSBzb2NrZXQgPzogYnJlYWsKICAgICAgICAgICAgICAgIHZhbCBkYXRhZ3JhbSA9IERhdGFncmFtUGFja2V0KGJ1ZmZlciwgYnVmZmVyLnNpemUpCiAgICAgICAgICAgICAgICBzb2NrLnJlY2VpdmUoZGF0YWdyYW0pCiAgICAgICAgICAgICAgICB2YWwgbGVuZ3RoID0gZGF0YWdyYW0ubGVuZ3RoCiAgICAgICAgICAgICAgICBpZiAobGVuZ3RoIDw9IDApIGNvbnRpbnVlCiAgICAgICAgICAgICAgICB2YWwgYnl0ZXMgPSBidWZmZXIuY29weU9mKGxlbmd0aCkKICAgICAgICAgICAgICAgIHZhbCBwYXJzZWQgPSBQYWNrZXQucGFyc2UoYnl0ZXMsIGxlbmd0aCkKICAgICAgICAgICAgICAgIGlmIChwYXJzZWQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uUGFja2V0Py5pbnZva2UocGFyc2VkLCBkYXRhZ3JhbS5hZGRyZXNzKQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgb25SYXdQYWNrZXQ/Lmludm9rZShieXRlcywgZGF0YWdyYW0uYWRkcmVzcykKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGNhdGNoIChfOiBTb2NrZXRUaW1lb3V0RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAvLyBFeHBlY3RlZDogdGhlIHRpbWVvdXQgbGV0cyB0aGUgbG9vcCBub3RpY2Ugc3RvcCgpIHByb21wdGx5LgogICAgICAgICAgICB9IGNhdGNoIChfOiBTb2NrZXRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIC8vIFNvY2tldCBjbG9zZWQ7IGV4aXQgdGhlIGxvb3AuCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICB9IGNhdGNoIChfOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgaWYgKCFydW5uaW5nKSBicmVhawogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGlmICghcnVubmluZykgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiVWRwVm9pY2VUcmFuc3BvcnQiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVDRUlWRV9USU1FT1VUX01TID0gNTAwCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVDRUlWRVJfSk9JTl9USU1FT1VUX01TID0gMTAwMEwKICAgICAgICAvLyBMYXJnZXN0IHZvaWNlIHBhY2tldDogMjQtYnl0ZSBoZWFkZXIgKyA2NDAtYnl0ZSBQQ00gZnJhbWUgKyAyOCBieXRlcwogICAgICAgIC8vIG9mIEFFUy1HQ00gb3ZlcmhlYWQgaXMgdW5kZXIgNzAwIGJ5dGVzOyA0MDk2IGxlYXZlcyBhbXBsZSBtYXJnaW4uCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0RBVEFHUkFNX1NJWkUgPSA0MDk2CiAgICB9Cn0K
+package com.mehedi364.radiolink.offline
+
+import android.util.Log
+import com.mehedi364.radiolink.net.Packet
+import java.io.IOException
+import java.net.DatagramPacket
+import java.net.InetAddress
+import java.net.InetSocketAddress
+import java.net.MulticastSocket
+import java.net.NetworkInterface
+import java.net.SocketException
+import java.net.SocketTimeoutException
+
+/**
+ * UDP voice transport: one [MulticastSocket] joined to the WAFA RadioLink
+ * multicast group, with a background receiver thread that parses incoming
+ * datagrams with [Packet.parse].
+ *
+ * Two instances share the same port (one for the Wi-Fi LAN interface set,
+ * one for the Wi-Fi Direct group); both set SO_REUSEADDR so they can bind
+ * together, and both join the group on every multicast-capable interface,
+ * since the transports are constructed identically and cannot know which
+ * interface is LAN and which is Wi-Fi Direct. Duplicate delivery between
+ * the two sockets is filtered by the relay's (senderId, seq) guard and by
+ * the session ignoring its own senderId.
+ */
+class UdpVoiceTransport(
+    private val port: Int = 52911,
+    private val multicastGroup: String = "239.192.7.11"
+) {
+    /** Parsed packets, delivered on the receiver thread. */
+    var onPacket: ((packet: Packet.Parsed, from: InetAddress) -> Unit)? = null
+
+    /**
+     * Raw-packet callback, delivered alongside [onPacket] with an
+     * exact-length copy of the received datagram. Used by [MeshRelay] so
+     * relayed packets are forwarded byte-for-byte: rebuilding through
+     * [Packet.build] would corrupt the senderId header bytes, because
+     * [Packet.Parsed] carries the senderId hex-encoded while build()
+     * re-encodes the string form. Additive only; the spec API is unchanged.
+     */
+    var onRawPacket: ((packet: ByteArray, from: InetAddress) -> Unit)? = null
+
+    @Volatile
+    private var running = false
+
+    @Volatile
+    private var socket: MulticastSocket? = null
+
+    @Volatile
+    private var groupAddress: InetAddress? = null
+
+    private var receiverThread: Thread? = null
+
+    /**
+     * Binds the socket and joins the multicast group. Returns false on any
+     * failure; never throws.
+     */
+    @Synchronized
+    fun start(): Boolean {
+        if (running) return true
+        var sock: MulticastSocket? = null
+        try {
+            val group = InetAddress.getByName(multicastGroup)
+            // NOTE: bind() is NOT done inside an apply{} on the socket:
+            // inside apply, `port` would resolve to the socket's own
+            // (unconnected) remote port (-1) instead of this transport's
+            // port, and start() would always fail with "port out of
+            // range:-1". That shadowing bug is what v1.1.0 fixed here.
+            sock = MulticastSocket(null)
+            sock.reuseAddress = true
+            sock.bind(InetSocketAddress(port))
+            sock.soTimeout = RECEIVE_TIMEOUT_MS
+            joinOnAllInterfaces(sock, group)
+            groupAddress = group
+            socket = sock
+            running = true
+            receiverThread = Thread(::receiveLoop, "radiolink-udp-$port").apply {
+                isDaemon = true
+                start()
+            }
+            return true
+        } catch (e: Exception) {
+            Log.w(TAG, "Failed to start UDP transport on port $port", e)
+            try {
+                sock?.close()
+            } catch (_: Exception) {
+            }
+            socket = null
+            groupAddress = null
+            running = false
+            return false
+        }
+    }
+
+    /** Stops the receiver thread and closes the socket. Safe to call twice. */
+    @Synchronized
+    fun stop() {
+        if (!running && socket == null) return
+        running = false
+        try {
+            socket?.close()
+        } catch (_: Exception) {
+        }
+        socket = null
+        groupAddress = null
+        val thread = receiverThread
+        receiverThread = null
+        if (thread != null && thread != Thread.currentThread()) {
+            try {
+                thread.join(RECEIVER_JOIN_TIMEOUT_MS)
+            } catch (_: InterruptedException) {
+                Thread.currentThread().interrupt()
+            }
+        }
+    }
+
+    /** Sends [packet] to the multicast group. No-op when not started. */
+    fun send(packet: ByteArray) {
+        val sock = socket ?: return
+        val group = groupAddress ?: return
+        if (!running) return
+        try {
+            sock.send(DatagramPacket(packet, packet.size, group, port))
+        } catch (_: Exception) {
+        }
+    }
+
+    /** Sends [packet] to one peer by unicast. No-op when not started. */
+    fun sendTo(packet: ByteArray, address: InetAddress) {
+        val sock = socket ?: return
+        if (!running) return
+        try {
+            sock.send(DatagramPacket(packet, packet.size, address, port))
+        } catch (_: Exception) {
+        }
+    }
+
+    private fun joinOnAllInterfaces(sock: MulticastSocket, group: InetAddress) {
+        var joined = false
+        try {
+            val interfaces = NetworkInterface.getNetworkInterfaces()?.toList().orEmpty()
+            for (networkInterface in interfaces) {
+                try {
+                    if (!networkInterface.isUp || !networkInterface.supportsMulticast() ||
+                        networkInterface.isLoopback
+                    ) {
+                        continue
+                    }
+                    sock.joinGroup(InetSocketAddress(group, port), networkInterface)
+                    joined = true
+                } catch (_: Exception) {
+                    // Try the next interface.
+                }
+            }
+        } catch (_: Exception) {
+            // Fall through to the default join below.
+        }
+        if (!joined) {
+            @Suppress("DEPRECATION")
+            sock.joinGroup(group)
+        }
+    }
+
+    private fun receiveLoop() {
+        val buffer = ByteArray(MAX_DATAGRAM_SIZE)
+        while (running) {
+            try {
+                val sock = socket ?: break
+                val datagram = DatagramPacket(buffer, buffer.size)
+                sock.receive(datagram)
+                val length = datagram.length
+                if (length <= 0) continue
+                val bytes = buffer.copyOf(length)
+                val parsed = Packet.parse(bytes, length)
+                if (parsed != null) {
+                    try {
+                        onPacket?.invoke(parsed, datagram.address)
+                    } catch (_: Exception) {
+                    }
+                }
+                try {
+                    onRawPacket?.invoke(bytes, datagram.address)
+                } catch (_: Exception) {
+                }
+            } catch (_: SocketTimeoutException) {
+                // Expected: the timeout lets the loop notice stop() promptly.
+            } catch (_: SocketException) {
+                // Socket closed; exit the loop.
+                break
+            } catch (_: IOException) {
+                if (!running) break
+            } catch (_: Exception) {
+                if (!running) break
+            }
+        }
+    }
+
+    companion object {
+        private const val TAG = "UdpVoiceTransport"
+        private const val RECEIVE_TIMEOUT_MS = 500
+        private const val RECEIVER_JOIN_TIMEOUT_MS = 1000L
+        // Largest voice packet: 24-byte header + 640-byte PCM frame + 28 bytes
+        // of AES-GCM overhead is under 700 bytes; 4096 leaves ample margin.
+        private const val MAX_DATAGRAM_SIZE = 4096
+    }
+}
