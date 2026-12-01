@@ -32,13 +32,16 @@ jobs:
       # clone this repo, run `gradle wrapper --gradle-version 8.7` once
       # to generate the wrapper jar, or open the project in Android
       # Studio (it handles the wrapper itself).
+      - name: Decode signing keystore
+        run: base64 -d radiolink-debug.keystore.b64 > radiolink-debug.keystore
+
       - name: Run unit tests
         run: gradle testDebugUnitTest --stacktrace
 
       - name: Build debug APK
         run: gradle assembleDebug --stacktrace
 
-      - name: Build release APK (unsigned)
+      - name: Build release APK (signed)
         run: gradle assembleRelease --stacktrace
 
       - name: Upload debug APK
@@ -51,4 +54,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: WAFA-RadioLink-release-apk
-          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          path: app/build/outputs/apk/release/app-release.apk
