@@ -1,0 +1,54 @@
+name: Android APK
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          distribution: "temurin"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v3
+
+      # NOTE: the build uses the `gradle` command from setup-gradle (not
+      # ./gradlew), because the Gradle wrapper jar is a binary file and
+      # cannot be pushed through the GitHub connector. The zip release
+      # still ships gradlew + the wrapper jar for local builds; if you
+      # clone this repo, run `gradle wrapper --gradle-version 8.7` once
+      # to generate the wrapper jar, or open the project in Android
+      # Studio (it handles the wrapper itself).
+      - name: Run unit tests
+        run: gradle testDebugUnitTest --stacktrace
+
+      - name: Build debug APK
+        run: gradle assembleDebug --stacktrace
+
+      - name: Build release APK (unsigned)
+        run: gradle assembleRelease --stacktrace
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: WAFA-RadioLink-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: WAFA-RadioLink-release-apk
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
