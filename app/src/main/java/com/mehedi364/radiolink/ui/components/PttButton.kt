@@ -1,1 +1,81 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS5jb21wb25lbnRzCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5kZXRlY3RUYXBHZXN0dXJlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaGFwdGljZmVlZGJhY2suSGFwdGljRmVlZGJhY2tUeXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsSGFwdGljRmVlZGJhY2sKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLlIKaW1wb3J0IGNvbS5tZWhlZGkzNjQucmFkaW9saW5rLmRhdGEuVGFsa1N0YXRlCgpAQ29tcG9zYWJsZQpmdW4gUHR0QnV0dG9uKAogICAgdGFsa1N0YXRlOiBUYWxrU3RhdGUsCiAgICBvblB0dERvd246ICgpIC0+IFVuaXQsCiAgICBvblB0dFVwOiAoKSAtPiBVbml0LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICB2YXIgcHJlc3NlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YWwgaGFwdGljID0gTG9jYWxIYXB0aWNGZWVkYmFjay5jdXJyZW50CgogICAgdmFsIGlzVGFsa2luZyA9IHByZXNzZWQgfHwgdGFsa1N0YXRlIGlzIFRhbGtTdGF0ZS5UYWxraW5nCiAgICB2YWwgaXNMaXN0ZW5pbmcgPSAhaXNUYWxraW5nICYmIHRhbGtTdGF0ZSBpcyBUYWxrU3RhdGUuTGlzdGVuaW5nCiAgICB2YWwgYmFja2dyb3VuZENvbG9yID0gd2hlbiB7CiAgICAgICAgaXNUYWxraW5nIC0+IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IKICAgICAgICBpc0xpc3RlbmluZyAtPiBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnRlcnRpYXJ5CiAgICAgICAgZWxzZSAtPiBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkKICAgIH0KICAgIHZhbCBjb250ZW50Q29sb3IgPSB3aGVuIHsKICAgICAgICBpc1RhbGtpbmcgLT4gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vbkVycm9yCiAgICAgICAgaXNMaXN0ZW5pbmcgLT4gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblRlcnRpYXJ5CiAgICAgICAgZWxzZSAtPiBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uUHJpbWFyeQogICAgfQogICAgdmFsIGxhYmVsID0gd2hlbiB7CiAgICAgICAgaXNUYWxraW5nIC0+IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnB0dF90YWxraW5nKQogICAgICAgIGlzTGlzdGVuaW5nIC0+IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnB0dF9saXN0ZW5pbmcpCiAgICAgICAgZWxzZSAtPiBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5wdHRfaG9sZF90b190YWxrKQogICAgfQoKICAgIEJveCgKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5zaXplKDIwMC5kcCkKICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKGJhY2tncm91bmRDb2xvcikKICAgICAgICAgICAgLnBvaW50ZXJJbnB1dChVbml0KSB7CiAgICAgICAgICAgICAgICBkZXRlY3RUYXBHZXN0dXJlcygKICAgICAgICAgICAgICAgICAgICBvblByZXNzID0gewogICAgICAgICAgICAgICAgICAgICAgICBwcmVzc2VkID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICBoYXB0aWMucGVyZm9ybUhhcHRpY0ZlZWRiYWNrKEhhcHRpY0ZlZWRiYWNrVHlwZS5Mb25nUHJlc3MpCiAgICAgICAgICAgICAgICAgICAgICAgIG9uUHR0RG93bigpCiAgICAgICAgICAgICAgICAgICAgICAgIHRyeUF3YWl0UmVsZWFzZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIHByZXNzZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICBvblB0dFVwKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0sCiAgICAgICAgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXIKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBsYWJlbCwKICAgICAgICAgICAgY29sb3IgPSBjb250ZW50Q29sb3IsCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLAogICAgICAgICAgICB0ZXh0QWxpZ24gPSBUZXh0QWxpZ24uQ2VudGVyCiAgICAgICAgKQogICAgfQp9Cg==
+package com.mehedi364.radiolink.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.mehedi364.radiolink.R
+import com.mehedi364.radiolink.data.TalkState
+
+@Composable
+fun PttButton(
+    talkState: TalkState,
+    onPttDown: () -> Unit,
+    onPttUp: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    var pressed by remember { mutableStateOf(false) }
+    val haptic = LocalHapticFeedback.current
+
+    val isTalking = pressed || talkState is TalkState.Talking
+    val isListening = !isTalking && talkState is TalkState.Listening
+    val backgroundColor = when {
+        isTalking -> MaterialTheme.colorScheme.error
+        isListening -> MaterialTheme.colorScheme.tertiary
+        else -> MaterialTheme.colorScheme.primary
+    }
+    val contentColor = when {
+        isTalking -> MaterialTheme.colorScheme.onError
+        isListening -> MaterialTheme.colorScheme.onTertiary
+        else -> MaterialTheme.colorScheme.onPrimary
+    }
+    val label = when {
+        isTalking -> stringResource(R.string.ptt_talking)
+        isListening -> stringResource(R.string.ptt_listening)
+        else -> stringResource(R.string.ptt_hold_to_talk)
+    }
+
+    Box(
+        modifier = modifier
+            .size(200.dp)
+            .clip(CircleShape)
+            .background(backgroundColor)
+            .pointerInput(Unit) {
+                detectTapGestures(
+                    onPress = {
+                        pressed = true
+                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                        onPttDown()
+                        tryAwaitRelease()
+                        pressed = false
+                        onPttUp()
+                    }
+                )
+            },
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text = label,
+            color = contentColor,
+            style = MaterialTheme.typography.titleMedium,
+            textAlign = TextAlign.Center
+        )
+    }
+}
