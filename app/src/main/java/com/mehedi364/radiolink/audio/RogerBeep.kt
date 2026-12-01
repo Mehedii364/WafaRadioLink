@@ -1,1 +1,54 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5hdWRpbwoKaW1wb3J0IGtvdGxpbi5tYXRoLlBJCmltcG9ydCBrb3RsaW4ubWF0aC5zaW4KCi8qKgogKiBHZW5lcmF0ZXMgdGhlIGNsYXNzaWMgdHdvLXRvbmUgInJvZ2VyIGJlZXAiIHBsYXllZCBsb2NhbGx5IHdoZW4gdGhlIHVzZXIKICogcmVsZWFzZXMgUFRULiBQdXJlIFBDTTE2IHN5bnRoZXNpcyDigJQgbm8gYXVkaW8gZmlsZXMgbmVlZGVkLgogKi8Kb2JqZWN0IFJvZ2VyQmVlcCB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgRklSU1RfVE9ORV9IWiA9IDg4MC4wCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTRUNPTkRfVE9ORV9IWiA9IDEzMjAuMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgRklSU1RfVE9ORV9NUyA9IDgwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTRUNPTkRfVE9ORV9NUyA9IDEyMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgQU1QTElUVURFID0gMC41CgogICAgLyoqCiAgICAgKiBQQ00xNiBtb25vIGJ5dGVzOiA4ODAgSHogZm9yIDgwIG1zLCB0aGVuIDEzMjAgSHogZm9yIDEyMCBtcywgd2l0aCBhCiAgICAgKiBzaG9ydCBmYWRlLWluL2ZhZGUtb3V0IG9uIGVhY2ggdG9uZSBzbyB0aGVyZSBpcyBubyBjbGljay4KICAgICAqLwogICAgZnVuIHRvbmVCeXRlcyhzYW1wbGVSYXRlOiBJbnQgPSAxNjAwMCk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGZpcnN0U2FtcGxlcyA9IHNhbXBsZVJhdGUgKiBGSVJTVF9UT05FX01TIC8gMTAwMAogICAgICAgIHZhbCBzZWNvbmRTYW1wbGVzID0gc2FtcGxlUmF0ZSAqIFNFQ09ORF9UT05FX01TIC8gMTAwMAogICAgICAgIHZhbCB0b3RhbFNhbXBsZXMgPSBmaXJzdFNhbXBsZXMgKyBzZWNvbmRTYW1wbGVzCiAgICAgICAgdmFsIG91dCA9IEJ5dGVBcnJheSh0b3RhbFNhbXBsZXMgKiAyKQogICAgICAgIHdyaXRlVG9uZShvdXQsIDAsIGZpcnN0U2FtcGxlcywgRklSU1RfVE9ORV9IWiwgc2FtcGxlUmF0ZSkKICAgICAgICB3cml0ZVRvbmUob3V0LCBmaXJzdFNhbXBsZXMgKiAyLCBzZWNvbmRTYW1wbGVzLCBTRUNPTkRfVE9ORV9IWiwgc2FtcGxlUmF0ZSkKICAgICAgICByZXR1cm4gb3V0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JpdGVUb25lKAogICAgICAgIG91dDogQnl0ZUFycmF5LAogICAgICAgIGJ5dGVPZmZzZXQ6IEludCwKICAgICAgICBzYW1wbGVzOiBJbnQsCiAgICAgICAgZnJlcUh6OiBEb3VibGUsCiAgICAgICAgc2FtcGxlUmF0ZTogSW50CiAgICApIHsKICAgICAgICAvLyA1IG1zIGZhZGUgYXQgZWFjaCBlbmQgb2YgdGhlIHRvbmUuCiAgICAgICAgdmFsIGZhZGVTYW1wbGVzID0gKHNhbXBsZVJhdGUgKiA1IC8gMTAwMCkuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHNhbXBsZXMpIHsKICAgICAgICAgICAgdmFsIHBoYXNlID0gMi4wICogUEkgKiBmcmVxSHogKiBpIC8gc2FtcGxlUmF0ZQogICAgICAgICAgICB2YXIgZ2FpbiA9IEFNUExJVFVERQogICAgICAgICAgICBpZiAoaSA8IGZhZGVTYW1wbGVzKSBnYWluICo9IGkudG9Eb3VibGUoKSAvIGZhZGVTYW1wbGVzCiAgICAgICAgICAgIHZhbCByZW1haW5pbmcgPSBzYW1wbGVzIC0gaQogICAgICAgICAgICBpZiAocmVtYWluaW5nIDwgZmFkZVNhbXBsZXMpIGdhaW4gKj0gcmVtYWluaW5nLnRvRG91YmxlKCkgLyBmYWRlU2FtcGxlcwogICAgICAgICAgICB2YWwgdmFsdWUgPSAoc2luKHBoYXNlKSAqIGdhaW4gKiBTaG9ydC5NQVhfVkFMVUUpLnRvSW50KCkKICAgICAgICAgICAgICAgIC5jb2VyY2VJbihTaG9ydC5NSU5fVkFMVUUudG9JbnQoKSwgU2hvcnQuTUFYX1ZBTFVFLnRvSW50KCkpCiAgICAgICAgICAgIHZhbCBwb3MgPSBieXRlT2Zmc2V0ICsgaSAqIDIKICAgICAgICAgICAgb3V0W3Bvc10gPSAodmFsdWUgYW5kIDB4RkYpLnRvQnl0ZSgpCiAgICAgICAgICAgIG91dFtwb3MgKyAxXSA9ICgodmFsdWUgc2hyIDgpIGFuZCAweEZGKS50b0J5dGUoKQogICAgICAgIH0KICAgIH0KfQo=
+package com.mehedi364.radiolink.audio
+
+import kotlin.math.PI
+import kotlin.math.sin
+
+/**
+ * Generates the classic two-tone "roger beep" played locally when the user
+ * releases PTT. Pure PCM16 synthesis — no audio files needed.
+ */
+object RogerBeep {
+
+    private const val FIRST_TONE_HZ = 880.0
+    private const val SECOND_TONE_HZ = 1320.0
+    private const val FIRST_TONE_MS = 80
+    private const val SECOND_TONE_MS = 120
+    private const val AMPLITUDE = 0.5
+
+    /**
+     * PCM16 mono bytes: 880 Hz for 80 ms, then 1320 Hz for 120 ms, with a
+     * short fade-in/fade-out on each tone so there is no click.
+     */
+    fun toneBytes(sampleRate: Int = 16000): ByteArray {
+        val firstSamples = sampleRate * FIRST_TONE_MS / 1000
+        val secondSamples = sampleRate * SECOND_TONE_MS / 1000
+        val totalSamples = firstSamples + secondSamples
+        val out = ByteArray(totalSamples * 2)
+        writeTone(out, 0, firstSamples, FIRST_TONE_HZ, sampleRate)
+        writeTone(out, firstSamples * 2, secondSamples, SECOND_TONE_HZ, sampleRate)
+        return out
+    }
+
+    private fun writeTone(
+        out: ByteArray,
+        byteOffset: Int,
+        samples: Int,
+        freqHz: Double,
+        sampleRate: Int
+    ) {
+        // 5 ms fade at each end of the tone.
+        val fadeSamples = (sampleRate * 5 / 1000).coerceAtLeast(1)
+        for (i in 0 until samples) {
+            val phase = 2.0 * PI * freqHz * i / sampleRate
+            var gain = AMPLITUDE
+            if (i < fadeSamples) gain *= i.toDouble() / fadeSamples
+            val remaining = samples - i
+            if (remaining < fadeSamples) gain *= remaining.toDouble() / fadeSamples
+            val value = (sin(phase) * gain * Short.MAX_VALUE).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+            val pos = byteOffset + i * 2
+            out[pos] = (value and 0xFF).toByte()
+            out[pos + 1] = ((value shr 8) and 0xFF).toByte()
+        }
+    }
+}
