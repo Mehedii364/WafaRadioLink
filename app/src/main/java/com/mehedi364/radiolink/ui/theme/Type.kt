@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlR5cG9ncmFwaHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAoKdmFsIFJhZGlvTGlua1R5cG9ncmFwaHkgPSBUeXBvZ3JhcGh5KAogICAgZGlzcGxheVNtYWxsID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5LkRlZmF1bHQsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwKICAgICAgICBmb250U2l6ZSA9IDMyLnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjUuc3AKICAgICksCiAgICB0aXRsZUxhcmdlID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5LkRlZmF1bHQsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwKICAgICAgICBmb250U2l6ZSA9IDIyLnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjIuc3AKICAgICksCiAgICB0aXRsZU1lZGl1bSA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gRm9udEZhbWlseS5EZWZhdWx0LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgIGZvbnRTaXplID0gMTYuc3AsCiAgICAgICAgbGV0dGVyU3BhY2luZyA9IDAuMi5zcAogICAgKSwKICAgIGJvZHlMYXJnZSA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gRm9udEZhbWlseS5EZWZhdWx0LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk5vcm1hbCwKICAgICAgICBmb250U2l6ZSA9IDE2LnNwLAogICAgICAgIGxpbmVIZWlnaHQgPSAyNC5zcAogICAgKSwKICAgIGJvZHlNZWRpdW0gPSBUZXh0U3R5bGUoCiAgICAgICAgZm9udEZhbWlseSA9IEZvbnRGYW1pbHkuRGVmYXVsdCwKICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Ob3JtYWwsCiAgICAgICAgZm9udFNpemUgPSAxNC5zcCwKICAgICAgICBsaW5lSGVpZ2h0ID0gMjAuc3AKICAgICksCiAgICBsYWJlbExhcmdlID0gVGV4dFN0eWxlKAogICAgICAgIGZvbnRGYW1pbHkgPSBGb250RmFtaWx5LkRlZmF1bHQsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgZm9udFNpemUgPSAxNC5zcCwKICAgICAgICBsZXR0ZXJTcGFjaW5nID0gMC41LnNwCiAgICApLAogICAgbGFiZWxTbWFsbCA9IFRleHRTdHlsZSgKICAgICAgICBmb250RmFtaWx5ID0gRm9udEZhbWlseS5EZWZhdWx0LAogICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1bSwKICAgICAgICBmb250U2l6ZSA9IDExLnNwLAogICAgICAgIGxldHRlclNwYWNpbmcgPSAwLjUuc3AKICAgICkKKQo=
+package com.mehedi364.radiolink.ui.theme
+
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
+val RadioLinkTypography = Typography(
+    displaySmall = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Bold,
+        fontSize = 32.sp,
+        letterSpacing = 0.5.sp
+    ),
+    titleLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Bold,
+        fontSize = 22.sp,
+        letterSpacing = 0.2.sp
+    ),
+    titleMedium = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 16.sp,
+        letterSpacing = 0.2.sp
+    ),
+    bodyLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 16.sp,
+        lineHeight = 24.sp
+    ),
+    bodyMedium = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Normal,
+        fontSize = 14.sp,
+        lineHeight = 20.sp
+    ),
+    labelLarge = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.SemiBold,
+        fontSize = 14.sp,
+        letterSpacing = 0.5.sp
+    ),
+    labelSmall = TextStyle(
+        fontFamily = FontFamily.Default,
+        fontWeight = FontWeight.Medium,
+        fontSize = 11.sp,
+        letterSpacing = 0.5.sp
+    )
+)
