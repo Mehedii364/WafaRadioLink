@@ -1,1 +1,5 @@
-IyBXQUZBIFJhZGlvTGluayBQcm9HdWFyZCBydWxlcy4KIyBNaW5pZnkgaXMgY3VycmVudGx5IGRpc2FibGVkIChzZWUgYXBwL2J1aWxkLmdyYWRsZS5rdHMpOyB0aGVzZSBydWxlcyBhcHBseQojIGlmIGl0IGlzIGVuYWJsZWQgbGF0ZXIuCi1rZWVwIGNsYXNzIG9yZy53ZWJydGMuKiogeyAqOyB9Ci1kb250d2FybiBvcmcud2VicnRjLioqCg==
+# WAFA RadioLink ProGuard rules.
+# Minify is currently disabled (see app/build.gradle.kts); these rules apply
+# if it is enabled later.
+-keep class org.webrtc.** { *; }
+-dontwarn org.webrtc.**
