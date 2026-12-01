@@ -1,1 +1,192 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vZmZsaW5lCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQubmV0Lm5zZC5Oc2RNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm5ldC5uc2QuTnNkU2VydmljZUluZm8KaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2cKaW1wb3J0IGphdmEubmV0LkluZXRBZGRyZXNzCgovKioKICogTmV0d29yayBTZXJ2aWNlIERpc2NvdmVyeSBmb3IgdGhlIG9mZmxpbmUgTEFOIG1vZGU6IGFkdmVydGlzZXMgdGhpcyBkZXZpY2UKICogYXMgYSBXQUZBIFJhZGlvTGluayBwZWVyIGFuZCBkaXNjb3ZlcnMgb3RoZXIgcGVlcnMgb24gdGhlIHNhbWUgV2ktRmkgbmV0d29yay4KICogRm91bmQgc2VydmljZXMgYXJlIHJlc29sdmVkIHRvIGhvc3QgKyBwb3J0IGJlZm9yZSBbb25QZWVyRm91bmRdIGlzIGludm9rZWQuCiAqIEFsbCBjYWxscyBhcmUgc2FmZSBuby1vcHMgd2hlbiBOU0QgaXMgdW5hdmFpbGFibGUsIGFuZCBldmVyeSBmYWlsdXJlIGlzCiAqIGxvZ2dlZCByYXRoZXIgdGhhbiB0aHJvd24uCiAqLwpjbGFzcyBOc2REaXNjb3ZlcnkoY29udGV4dDogQ29udGV4dCkgewogICAgcHJpdmF0ZSB2YWwgYXBwQ29udGV4dCA9IGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0CiAgICBwcml2YXRlIHZhbCBuc2RNYW5hZ2VyOiBOc2RNYW5hZ2VyPyA9CiAgICAgICAgYXBwQ29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuTlNEX1NFUlZJQ0UpIGFzPyBOc2RNYW5hZ2VyCgogICAgcHJpdmF0ZSB2YXIgcmVnaXN0cmF0aW9uTGlzdGVuZXI6IE5zZE1hbmFnZXIuUmVnaXN0cmF0aW9uTGlzdGVuZXI/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZGlzY292ZXJ5TGlzdGVuZXI6IE5zZE1hbmFnZXIuRGlzY292ZXJ5TGlzdGVuZXI/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgYWR2ZXJ0aXNlZE5hbWU6IFN0cmluZz8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgbG9jayA9IEFueSgpCiAgICBwcml2YXRlIHZhbCByZXNvbHZpbmcgPSBtdXRhYmxlU2V0T2Y8U3RyaW5nPigpCiAgICBwcml2YXRlIHZhbCByZXNvbHZlZCA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGFkdmVydGlzaW5nID0gZmFsc2UKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGRpc2NvdmVyaW5nID0gZmFsc2UKCiAgICAvKiogQWR2ZXJ0aXNlcyB0aGlzIGRldmljZSB1bmRlciBbc2VydmljZU5hbWVdIG9uIFtwb3J0XS4gUmVzdGFydHMgYW55IGN1cnJlbnQgYWQuICovCiAgICBmdW4gc3RhcnRBZHZlcnRpc2luZyhzZXJ2aWNlTmFtZTogU3RyaW5nLCBwb3J0OiBJbnQpIHsKICAgICAgICB2YWwgbWFuYWdlciA9IG5zZE1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgc3RvcEFkdmVydGlzaW5nKCkKICAgICAgICB2YWwgc2VydmljZUluZm8gPSBOc2RTZXJ2aWNlSW5mbygpLmFwcGx5IHsKICAgICAgICAgICAgdGhpcy5zZXJ2aWNlTmFtZSA9IHNlcnZpY2VOYW1lCiAgICAgICAgICAgIHNlcnZpY2VUeXBlID0gU0VSVklDRV9UWVBFCiAgICAgICAgICAgIHRoaXMucG9ydCA9IHBvcnQKICAgICAgICB9CiAgICAgICAgdmFsIGxpc3RlbmVyID0gb2JqZWN0IDogTnNkTWFuYWdlci5SZWdpc3RyYXRpb25MaXN0ZW5lciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblNlcnZpY2VSZWdpc3RlcmVkKGluZm86IE5zZFNlcnZpY2VJbmZvKSB7CiAgICAgICAgICAgICAgICAvLyBUaGUgc3lzdGVtIG1heSByZW5hbWUgdGhlIHNlcnZpY2Ugb24gYSBuYW1lIGNsYXNoOyByZW1lbWJlcgogICAgICAgICAgICAgICAgLy8gdGhlIHJlZ2lzdGVyZWQgbmFtZSBzbyBkaXNjb3ZlcnkgY2FuIHNraXAgb3VyIG93biBzZXJ2aWNlLgogICAgICAgICAgICAgICAgYWR2ZXJ0aXNlZE5hbWUgPSBpbmZvLnNlcnZpY2VOYW1lCiAgICAgICAgICAgICAgICBhZHZlcnRpc2luZyA9IHRydWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVnaXN0cmF0aW9uRmFpbGVkKGluZm86IE5zZFNlcnZpY2VJbmZvLCBlcnJvckNvZGU6IEludCkgewogICAgICAgICAgICAgICAgTG9nLncoVEFHLCAiTlNEIHJlZ2lzdHJhdGlvbiBmYWlsZWQ6ICRlcnJvckNvZGUiKQogICAgICAgICAgICAgICAgYWR2ZXJ0aXNpbmcgPSBmYWxzZQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TZXJ2aWNlVW5yZWdpc3RlcmVkKGluZm86IE5zZFNlcnZpY2VJbmZvKSB7CiAgICAgICAgICAgICAgICBhZHZlcnRpc2luZyA9IGZhbHNlCiAgICAgICAgICAgICAgICBhZHZlcnRpc2VkTmFtZSA9IG51bGwKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uVW5yZWdpc3RyYXRpb25GYWlsZWQoaW5mbzogTnNkU2VydmljZUluZm8sIGVycm9yQ29kZTogSW50KSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJOU0QgdW5yZWdpc3RyYXRpb24gZmFpbGVkOiAkZXJyb3JDb2RlIikKICAgICAgICAgICAgICAgIGFkdmVydGlzaW5nID0gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZWdpc3RyYXRpb25MaXN0ZW5lciA9IGxpc3RlbmVyCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgbWFuYWdlci5yZWdpc3RlclNlcnZpY2Uoc2VydmljZUluZm8sIE5zZE1hbmFnZXIuUFJPVE9DT0xfRE5TX1NELCBsaXN0ZW5lcikKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiTlNEIHJlZ2lzdGVyU2VydmljZSBmYWlsZWQiLCBlKQogICAgICAgICAgICByZWdpc3RyYXRpb25MaXN0ZW5lciA9IG51bGwKICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0b3BBZHZlcnRpc2luZygpIHsKICAgICAgICB2YWwgbWFuYWdlciA9IG5zZE1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGxpc3RlbmVyID0gcmVnaXN0cmF0aW9uTGlzdGVuZXIgPzogcmV0dXJuCiAgICAgICAgcmVnaXN0cmF0aW9uTGlzdGVuZXIgPSBudWxsCiAgICAgICAgYWR2ZXJ0aXNpbmcgPSBmYWxzZQogICAgICAgIGFkdmVydGlzZWROYW1lID0gbnVsbAogICAgICAgIHRyeSB7CiAgICAgICAgICAgIG1hbmFnZXIudW5yZWdpc3RlclNlcnZpY2UobGlzdGVuZXIpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIk5TRCB1bnJlZ2lzdGVyU2VydmljZSBmYWlsZWQiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIERpc2NvdmVycyBXQUZBIFJhZGlvTGluayBwZWVycy4gW29uUGVlckZvdW5kXSBpcyBpbnZva2VkIG9ubHkgYWZ0ZXIgdGhlCiAgICAgKiBzZXJ2aWNlIGhhcyBiZWVuIHJlc29sdmVkIHRvIGEgaG9zdCBhZGRyZXNzIGFuZCBwb3J0OyBbb25QZWVyTG9zdF0KICAgICAqIGZpcmVzIHdoZW4gYSBwcmV2aW91c2x5IGZvdW5kIHNlcnZpY2UgZGlzYXBwZWFycy4gUmVzdGFydHMgYW55CiAgICAgKiBjdXJyZW50IGRpc2NvdmVyeS4KICAgICAqLwogICAgZnVuIHN0YXJ0RGlzY292ZXJ5KAogICAgICAgIG9uUGVlckZvdW5kOiAobmFtZTogU3RyaW5nLCBob3N0OiBJbmV0QWRkcmVzcywgcG9ydDogSW50KSAtPiBVbml0LAogICAgICAgIG9uUGVlckxvc3Q6IChuYW1lOiBTdHJpbmcpIC0+IFVuaXQKICAgICkgewogICAgICAgIHZhbCBtYW5hZ2VyID0gbnNkTWFuYWdlciA/OiByZXR1cm4KICAgICAgICBzdG9wRGlzY292ZXJ5KCkKICAgICAgICB2YWwgbGlzdGVuZXIgPSBvYmplY3QgOiBOc2RNYW5hZ2VyLkRpc2NvdmVyeUxpc3RlbmVyIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGlzY292ZXJ5U3RhcnRlZChzZXJ2aWNlVHlwZTogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICBkaXNjb3ZlcmluZyA9IHRydWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGlzY292ZXJ5U3RvcHBlZChzZXJ2aWNlVHlwZTogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICBkaXNjb3ZlcmluZyA9IGZhbHNlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblNlcnZpY2VGb3VuZChzZXJ2aWNlOiBOc2RTZXJ2aWNlSW5mbykgewogICAgICAgICAgICAgICAgdmFsIG5hbWUgPSBzZXJ2aWNlLnNlcnZpY2VOYW1lID86IHJldHVybgogICAgICAgICAgICAgICAgaWYgKG5hbWUgPT0gYWR2ZXJ0aXNlZE5hbWUpIHJldHVybgogICAgICAgICAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgICAgICAgICBpZiAobmFtZSBpbiByZXNvbHZlZCB8fCAhcmVzb2x2aW5nLmFkZChuYW1lKSkgcmV0dXJuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIG1hbmFnZXIucmVzb2x2ZVNlcnZpY2Uoc2VydmljZSwgb2JqZWN0IDogTnNkTWFuYWdlci5SZXNvbHZlTGlzdGVuZXIgewogICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TZXJ2aWNlUmVzb2x2ZWQoaW5mbzogTnNkU2VydmljZUluZm8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzb2x2aW5nLnJlbW92ZShuYW1lKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc29sdmVkLmFkZChuYW1lKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGhvc3QgPSBpbmZvLmhvc3QgPzogcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uUGVlckZvdW5kKGluZm8uc2VydmljZU5hbWUsIGhvc3QsIGluZm8ucG9ydCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZXNvbHZlRmFpbGVkKGluZm86IE5zZFNlcnZpY2VJbmZvLCBlcnJvckNvZGU6IEludCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsgcmVzb2x2aW5nLnJlbW92ZShuYW1lKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJOU0QgcmVzb2x2ZSBmYWlsZWQgZm9yICRuYW1lOiAkZXJyb3JDb2RlIikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQobG9jaykgeyByZXNvbHZpbmcucmVtb3ZlKG5hbWUpIH0KICAgICAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJOU0QgcmVzb2x2ZVNlcnZpY2UgZmFpbGVkIGZvciAkbmFtZSIsIGUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblNlcnZpY2VMb3N0KHNlcnZpY2U6IE5zZFNlcnZpY2VJbmZvKSB7CiAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IHNlcnZpY2Uuc2VydmljZU5hbWUgPzogcmV0dXJuCiAgICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgICAgICAgICAgICAgIHJlc29sdmluZy5yZW1vdmUobmFtZSkKICAgICAgICAgICAgICAgICAgICByZXNvbHZlZC5yZW1vdmUobmFtZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgb25QZWVyTG9zdChuYW1lKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0RGlzY292ZXJ5RmFpbGVkKHNlcnZpY2VUeXBlOiBTdHJpbmcsIGVycm9yQ29kZTogSW50KSB7CiAgICAgICAgICAgICAgICBMb2cudyhUQUcsICJOU0QgZGlzY292ZXJ5IHN0YXJ0IGZhaWxlZDogJGVycm9yQ29kZSIpCiAgICAgICAgICAgICAgICBkaXNjb3ZlcmluZyA9IGZhbHNlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblN0b3BEaXNjb3ZlcnlGYWlsZWQoc2VydmljZVR5cGU6IFN0cmluZywgZXJyb3JDb2RlOiBJbnQpIHsKICAgICAgICAgICAgICAgIExvZy53KFRBRywgIk5TRCBkaXNjb3Zlcnkgc3RvcCBmYWlsZWQ6ICRlcnJvckNvZGUiKQogICAgICAgICAgICAgICAgZGlzY292ZXJpbmcgPSBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGRpc2NvdmVyeUxpc3RlbmVyID0gbGlzdGVuZXIKICAgICAgICB0cnkgewogICAgICAgICAgICBtYW5hZ2VyLmRpc2NvdmVyU2VydmljZXMoU0VSVklDRV9UWVBFLCBOc2RNYW5hZ2VyLlBST1RPQ09MX0ROU19TRCwgbGlzdGVuZXIpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIExvZy53KFRBRywgIk5TRCBkaXNjb3ZlclNlcnZpY2VzIGZhaWxlZCIsIGUpCiAgICAgICAgICAgIGRpc2NvdmVyeUxpc3RlbmVyID0gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RvcERpc2NvdmVyeSgpIHsKICAgICAgICB2YWwgbWFuYWdlciA9IG5zZE1hbmFnZXIgPzogcmV0dXJuCiAgICAgICAgdmFsIGxpc3RlbmVyID0gZGlzY292ZXJ5TGlzdGVuZXIgPzogcmV0dXJuCiAgICAgICAgZGlzY292ZXJ5TGlzdGVuZXIgPSBudWxsCiAgICAgICAgZGlzY292ZXJpbmcgPSBmYWxzZQogICAgICAgIHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgIHJlc29sdmluZy5jbGVhcigpCiAgICAgICAgICAgIHJlc29sdmVkLmNsZWFyKCkKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgbWFuYWdlci5zdG9wU2VydmljZURpc2NvdmVyeShsaXN0ZW5lcikKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgTG9nLncoVEFHLCAiTlNEIHN0b3BTZXJ2aWNlRGlzY292ZXJ5IGZhaWxlZCIsIGUpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTRVJWSUNFX1RZUEUgPSAiX3JhZGlvbGluay5fdWRwLiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiTnNkRGlzY292ZXJ5IgogICAgfQp9Cg==
+package com.mehedi364.radiolink.offline
+
+import android.content.Context
+import android.net.nsd.NsdManager
+import android.net.nsd.NsdServiceInfo
+import android.util.Log
+import java.net.InetAddress
+
+/**
+ * Network Service Discovery for the offline LAN mode: advertises this device
+ * as a WAFA RadioLink peer and discovers other peers on the same Wi-Fi network.
+ * Found services are resolved to host + port before [onPeerFound] is invoked.
+ * All calls are safe no-ops when NSD is unavailable, and every failure is
+ * logged rather than thrown.
+ */
+class NsdDiscovery(context: Context) {
+    private val appContext = context.applicationContext
+    private val nsdManager: NsdManager? =
+        appContext.getSystemService(Context.NSD_SERVICE) as? NsdManager
+
+    private var registrationListener: NsdManager.RegistrationListener? = null
+    private var discoveryListener: NsdManager.DiscoveryListener? = null
+    private var advertisedName: String? = null
+
+    private val lock = Any()
+    private val resolving = mutableSetOf<String>()
+    private val resolved = mutableSetOf<String>()
+
+    @Volatile
+    private var advertising = false
+
+    @Volatile
+    private var discovering = false
+
+    /** Advertises this device under [serviceName] on [port]. Restarts any current ad. */
+    fun startAdvertising(serviceName: String, port: Int) {
+        val manager = nsdManager ?: return
+        stopAdvertising()
+        val serviceInfo = NsdServiceInfo().apply {
+            this.serviceName = serviceName
+            serviceType = SERVICE_TYPE
+            this.port = port
+        }
+        val listener = object : NsdManager.RegistrationListener {
+            override fun onServiceRegistered(info: NsdServiceInfo) {
+                // The system may rename the service on a name clash; remember
+                // the registered name so discovery can skip our own service.
+                advertisedName = info.serviceName
+                advertising = true
+            }
+
+            override fun onRegistrationFailed(info: NsdServiceInfo, errorCode: Int) {
+                Log.w(TAG, "NSD registration failed: $errorCode")
+                advertising = false
+            }
+
+            override fun onServiceUnregistered(info: NsdServiceInfo) {
+                advertising = false
+                advertisedName = null
+            }
+
+            override fun onUnregistrationFailed(info: NsdServiceInfo, errorCode: Int) {
+                Log.w(TAG, "NSD unregistration failed: $errorCode")
+                advertising = false
+            }
+        }
+        registrationListener = listener
+        try {
+            manager.registerService(serviceInfo, NsdManager.PROTOCOL_DNS_SD, listener)
+        } catch (e: Exception) {
+            Log.w(TAG, "NSD registerService failed", e)
+            registrationListener = null
+        }
+    }
+
+    fun stopAdvertising() {
+        val manager = nsdManager ?: return
+        val listener = registrationListener ?: return
+        registrationListener = null
+        advertising = false
+        advertisedName = null
+        try {
+            manager.unregisterService(listener)
+        } catch (e: Exception) {
+            Log.w(TAG, "NSD unregisterService failed", e)
+        }
+    }
+
+    /**
+     * Discovers WAFA RadioLink peers. [onPeerFound] is invoked only after the
+     * service has been resolved to a host address and port; [onPeerLost]
+     * fires when a previously found service disappears. Restarts any
+     * current discovery.
+     */
+    fun startDiscovery(
+        onPeerFound: (name: String, host: InetAddress, port: Int) -> Unit,
+        onPeerLost: (name: String) -> Unit
+    ) {
+        val manager = nsdManager ?: return
+        stopDiscovery()
+        val listener = object : NsdManager.DiscoveryListener {
+            override fun onDiscoveryStarted(serviceType: String) {
+                discovering = true
+            }
+
+            override fun onDiscoveryStopped(serviceType: String) {
+                discovering = false
+            }
+
+            override fun onServiceFound(service: NsdServiceInfo) {
+                val name = service.serviceName ?: return
+                if (name == advertisedName) return
+                synchronized(lock) {
+                    if (name in resolved || !resolving.add(name)) return
+                }
+                try {
+                    manager.resolveService(service, object : NsdManager.ResolveListener {
+                        override fun onServiceResolved(info: NsdServiceInfo) {
+                            synchronized(lock) {
+                                resolving.remove(name)
+                                resolved.add(name)
+                            }
+                            val host = info.host ?: return
+                            try {
+                                onPeerFound(info.serviceName, host, info.port)
+                            } catch (_: Exception) {
+                            }
+                        }
+
+                        override fun onResolveFailed(info: NsdServiceInfo, errorCode: Int) {
+                            synchronized(lock) { resolving.remove(name) }
+                            Log.w(TAG, "NSD resolve failed for $name: $errorCode")
+                        }
+                    })
+                } catch (e: Exception) {
+                    synchronized(lock) { resolving.remove(name) }
+                    Log.w(TAG, "NSD resolveService failed for $name", e)
+                }
+            }
+
+            override fun onServiceLost(service: NsdServiceInfo) {
+                val name = service.serviceName ?: return
+                synchronized(lock) {
+                    resolving.remove(name)
+                    resolved.remove(name)
+                }
+                try {
+                    onPeerLost(name)
+                } catch (_: Exception) {
+                }
+            }
+
+            override fun onStartDiscoveryFailed(serviceType: String, errorCode: Int) {
+                Log.w(TAG, "NSD discovery start failed: $errorCode")
+                discovering = false
+            }
+
+            override fun onStopDiscoveryFailed(serviceType: String, errorCode: Int) {
+                Log.w(TAG, "NSD discovery stop failed: $errorCode")
+                discovering = false
+            }
+        }
+        discoveryListener = listener
+        try {
+            manager.discoverServices(SERVICE_TYPE, NsdManager.PROTOCOL_DNS_SD, listener)
+        } catch (e: Exception) {
+            Log.w(TAG, "NSD discoverServices failed", e)
+            discoveryListener = null
+        }
+    }
+
+    fun stopDiscovery() {
+        val manager = nsdManager ?: return
+        val listener = discoveryListener ?: return
+        discoveryListener = null
+        discovering = false
+        synchronized(lock) {
+            resolving.clear()
+            resolved.clear()
+        }
+        try {
+            manager.stopServiceDiscovery(listener)
+        } catch (e: Exception) {
+            Log.w(TAG, "NSD stopServiceDiscovery failed", e)
+        }
+    }
+
+    companion object {
+        const val SERVICE_TYPE = "_radiolink._udp."
+        private const val TAG = "NsdDiscovery"
+    }
+}
