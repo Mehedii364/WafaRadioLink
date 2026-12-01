@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay51aS50aGVtZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmRhcmtDb2xvclNjaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMubGlnaHRDb2xvclNjaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKCnByaXZhdGUgdmFsIERhcmtDb2xvclNjaGVtZSA9IGRhcmtDb2xvclNjaGVtZSgKICAgIHByaW1hcnkgPSBHb2xkNDAwLAogICAgb25QcmltYXJ5ID0gRW1lcmFsZDkwMCwKICAgIHNlY29uZGFyeSA9IEdvbGQ2MDAsCiAgICBvblNlY29uZGFyeSA9IFNsYXRlMTAwLAogICAgdGVydGlhcnkgPSBHb2xkNTAwLAogICAgb25UZXJ0aWFyeSA9IEVtZXJhbGQ5MDAsCiAgICBiYWNrZ3JvdW5kID0gRW1lcmFsZDkwMCwKICAgIG9uQmFja2dyb3VuZCA9IFNsYXRlMTAwLAogICAgc3VyZmFjZSA9IEVtZXJhbGQ4MDAsCiAgICBvblN1cmZhY2UgPSBTbGF0ZTEwMCwKICAgIHN1cmZhY2VWYXJpYW50ID0gRW1lcmFsZDcwMCwKICAgIG9uU3VyZmFjZVZhcmlhbnQgPSBTbGF0ZTMwMCwKICAgIGVycm9yID0gUmVkNTAwLAogICAgb25FcnJvciA9IENvbG9yLldoaXRlCikKCnByaXZhdGUgdmFsIExpZ2h0Q29sb3JTY2hlbWUgPSBsaWdodENvbG9yU2NoZW1lKAogICAgcHJpbWFyeSA9IEdvbGQ2MDAsCiAgICBvblByaW1hcnkgPSBDb2xvci5XaGl0ZSwKICAgIHNlY29uZGFyeSA9IEdvbGQ0MDAsCiAgICBvblNlY29uZGFyeSA9IEVtZXJhbGQ5MDAsCiAgICB0ZXJ0aWFyeSA9IEdvbGQ1MDAsCiAgICBvblRlcnRpYXJ5ID0gRW1lcmFsZDkwMCwKICAgIGJhY2tncm91bmQgPSBDb2xvcigweEZGRjhGQUZDKSwKICAgIG9uQmFja2dyb3VuZCA9IEVtZXJhbGQ5MDAsCiAgICBzdXJmYWNlID0gQ29sb3IuV2hpdGUsCiAgICBvblN1cmZhY2UgPSBFbWVyYWxkOTAwLAogICAgc3VyZmFjZVZhcmlhbnQgPSBDb2xvcigweEZGRTJFOEYwKSwKICAgIG9uU3VyZmFjZVZhcmlhbnQgPSBFbWVyYWxkNzAwLAogICAgZXJyb3IgPSBSZWQ1MDAsCiAgICBvbkVycm9yID0gQ29sb3IuV2hpdGUKKQoKQENvbXBvc2FibGUKZnVuIFJhZGlvTGlua1RoZW1lKAogICAgZGFya1RoZW1lOiBCb29sZWFuID0gdHJ1ZSwKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQKKSB7CiAgICBNYXRlcmlhbFRoZW1lKAogICAgICAgIGNvbG9yU2NoZW1lID0gaWYgKGRhcmtUaGVtZSkgRGFya0NvbG9yU2NoZW1lIGVsc2UgTGlnaHRDb2xvclNjaGVtZSwKICAgICAgICB0eXBvZ3JhcGh5ID0gUmFkaW9MaW5rVHlwb2dyYXBoeSwKICAgICAgICBjb250ZW50ID0gY29udGVudAogICAgKQp9Cg==
+package com.mehedi364.radiolink.ui.theme
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+private val DarkColorScheme = darkColorScheme(
+    primary = Gold400,
+    onPrimary = Emerald900,
+    secondary = Gold600,
+    onSecondary = Slate100,
+    tertiary = Gold500,
+    onTertiary = Emerald900,
+    background = Emerald900,
+    onBackground = Slate100,
+    surface = Emerald800,
+    onSurface = Slate100,
+    surfaceVariant = Emerald700,
+    onSurfaceVariant = Slate300,
+    error = Red500,
+    onError = Color.White
+)
+
+private val LightColorScheme = lightColorScheme(
+    primary = Gold600,
+    onPrimary = Color.White,
+    secondary = Gold400,
+    onSecondary = Emerald900,
+    tertiary = Gold500,
+    onTertiary = Emerald900,
+    background = Color(0xFFF8FAFC),
+    onBackground = Emerald900,
+    surface = Color.White,
+    onSurface = Emerald900,
+    surfaceVariant = Color(0xFFE2E8F0),
+    onSurfaceVariant = Emerald700,
+    error = Red500,
+    onError = Color.White
+)
+
+@Composable
+fun RadioLinkTheme(
+    darkTheme: Boolean = true,
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme,
+        typography = RadioLinkTypography,
+        content = content
+    )
+}
