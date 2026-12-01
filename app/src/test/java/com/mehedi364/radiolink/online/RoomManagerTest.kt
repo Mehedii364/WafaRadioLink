@@ -1,1 +1,77 @@
-cGFja2FnZSBjb20ubWVoZWRpMzY0LnJhZGlvbGluay5vbmxpbmUKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3RFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFJvb21NYW5hZ2VyVGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgcm9vbXMgPSBSb29tTWFuYWdlcigpCgogICAgQFRlc3QKICAgIGZ1biBnZW5lcmF0ZWRDb2RlSXNGb3VyRGlnaXRzV2l0aE5vblplcm9GaXJzdCgpIHsKICAgICAgICByZXBlYXQoMjAwKSB7CiAgICAgICAgICAgIHZhbCBjb2RlID0gcm9vbXMuZ2VuZXJhdGVSb29tQ29kZSgpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyg0LCBjb2RlLmxlbmd0aCkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShjb2RlLmFsbCB7IGl0LmlzRGlnaXQoKSB9KQogICAgICAgICAgICBhc3NlcnROb3RFcXVhbHMoJzAnLCBjb2RlWzBdKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJvb21JZEZvckNvZGVQcmVmaXhlc1Jvb20oKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyb29tLTEyMzQiLCByb29tcy5yb29tSWRGb3JDb2RlKCIxMjM0IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyb29tLTAwMDciLCByb29tcy5yb29tSWRGb3JDb2RlKCIwMDA3IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByb29tQ2hhbm5lbElzQWx3YXlzSW5SYW5nZSgpIHsKICAgICAgICAvLyBFdmVyeSBwb3NzaWJsZSA0LWRpZ2l0IGNvZGUgbWFwcyB0byBhIGNoYW5uZWwgMS4uMTYuCiAgICAgICAgZm9yIChjb2RlIGluIGxpc3RPZigiMDAwMCIsICIwMDAxIiwgIjAwMTUiLCAiMDAxNiIsICIwMDE3IiwgIjEyMzQiLCAiOTk5OSIsICIxMDAwIikpIHsKICAgICAgICAgICAgdmFsIGNoYW5uZWwgPSByb29tcy5yb29tQ2hhbm5lbChjb2RlKQogICAgICAgICAgICBhc3NlcnRUcnVlKCJjaGFubmVsICRjaGFubmVsIGZvciBjb2RlICRjb2RlIiwgY2hhbm5lbCBpbiAxLi4xNikKICAgICAgICB9CiAgICAgICAgLy8gU3BvdC1jaGVjayB0aGUgd2hvbGUgcmFuZ2UgZGV0ZXJtaW5pc3RpY2FsbHkuCiAgICAgICAgZm9yIChuIGluIDAuLjk5OTkgc3RlcCAzNykgewogICAgICAgICAgICB2YWwgY29kZSA9ICIlMDRkIi5mb3JtYXQobikKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyb29tcy5yb29tQ2hhbm5lbChjb2RlKSBpbiAxLi4xNikKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByb29tQ2hhbm5lbElzRGV0ZXJtaW5pc3RpYygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMocm9vbXMucm9vbUNoYW5uZWwoIjEyMzQiKSwgcm9vbXMucm9vbUNoYW5uZWwoIjEyMzQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMocm9vbXMucm9vbUNoYW5uZWwoIjAwMDciKSwgcm9vbXMucm9vbUNoYW5uZWwoIjAwMDciKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJvb21DaGFubmVsQ292ZXJzTW9yZVRoYW5PbmVDaGFubmVsKCkgewogICAgICAgIC8vIFRoZSBtYXBwaW5nIG11c3Qgbm90IGNvbGxhcHNlIGV2ZXJ5IGNvZGUgb250byBvbmUgY2hhbm5lbCwKICAgICAgICAvLyBvciBhdXRvIGNoYW5uZWwgc3luYyB3b3VsZCBiZSBwb2ludGxlc3MuCiAgICAgICAgdmFsIGNoYW5uZWxzID0gKDEwMDAuLjE5OTkpLm1hcCB7IHJvb21zLnJvb21DaGFubmVsKCIlMDRkIi5mb3JtYXQoaXQpKSB9LnRvU2V0KCkKICAgICAgICBhc3NlcnRUcnVlKCJleHBlY3RlZCBzZXZlcmFsIGRpc3RpbmN0IGNoYW5uZWxzLCBnb3QgJGNoYW5uZWxzIiwgY2hhbm5lbHMuc2l6ZSA+IDQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByb29tQ2hhbm5lbEZvcm11bGEoKSB7CiAgICAgICAgLy8gMTIzNCAlIDE2ID0gMiwgc28gY2hhbm5lbCAzLiAxMDAwICUgMTYgPSA4LCBzbyBjaGFubmVsIDkuCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHJvb21zLnJvb21DaGFubmVsKCIxMjM0IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDksIHJvb21zLnJvb21DaGFubmVsKCIxMDAwIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJvb21zLnJvb21DaGFubmVsKCIwMDE2IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDE2LCByb29tcy5yb29tQ2hhbm5lbCgiMDAxNSIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcm9vbUNoYW5uZWxJZ25vcmVzTm9uTnVtZXJpY0lucHV0KCkgewogICAgICAgIGFzc2VydEVxdWFscygxLCByb29tcy5yb29tQ2hhbm5lbCgiIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJvb21zLnJvb21DaGFubmVsKCJhYmNkIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzaGFyZVRleHRDb250YWluc1RoZUNvZGUoKSB7CiAgICAgICAgdmFsIHRleHQgPSByb29tcy5zaGFyZVRleHQoIjQ4MjEiKQogICAgICAgIGFzc2VydFRydWUodGV4dC5jb250YWlucygiNDgyMSIpKQogICAgICAgIGFzc2VydFRydWUodGV4dC5jb250YWlucygiUmFkaW9MaW5rIikpCiAgICB9Cn0K
+package com.mehedi364.radiolink.online
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class RoomManagerTest {
+
+    private val rooms = RoomManager()
+
+    @Test
+    fun generatedCodeIsFourDigitsWithNonZeroFirst() {
+        repeat(200) {
+            val code = rooms.generateRoomCode()
+            assertEquals(4, code.length)
+            assertTrue(code.all { it.isDigit() })
+            assertNotEquals('0', code[0])
+        }
+    }
+
+    @Test
+    fun roomIdForCodePrefixesRoom() {
+        assertEquals("room-1234", rooms.roomIdForCode("1234"))
+        assertEquals("room-0007", rooms.roomIdForCode("0007"))
+    }
+
+    @Test
+    fun roomChannelIsAlwaysInRange() {
+        // Every possible 4-digit code maps to a channel 1..16.
+        for (code in listOf("0000", "0001", "0015", "0016", "0017", "1234", "9999", "1000")) {
+            val channel = rooms.roomChannel(code)
+            assertTrue("channel $channel for code $code", channel in 1..16)
+        }
+        // Spot-check the whole range deterministically.
+        for (n in 0..9999 step 37) {
+            val code = "%04d".format(n)
+            assertTrue(rooms.roomChannel(code) in 1..16)
+        }
+    }
+
+    @Test
+    fun roomChannelIsDeterministic() {
+        assertEquals(rooms.roomChannel("1234"), rooms.roomChannel("1234"))
+        assertEquals(rooms.roomChannel("0007"), rooms.roomChannel("0007"))
+    }
+
+    @Test
+    fun roomChannelCoversMoreThanOneChannel() {
+        // The mapping must not collapse every code onto one channel,
+        // or auto channel sync would be pointless.
+        val channels = (1000..1999).map { rooms.roomChannel("%04d".format(it)) }.toSet()
+        assertTrue("expected several distinct channels, got $channels", channels.size > 4)
+    }
+
+    @Test
+    fun roomChannelFormula() {
+        // 1234 % 16 = 2, so channel 3. 1000 % 16 = 8, so channel 9.
+        assertEquals(3, rooms.roomChannel("1234"))
+        assertEquals(9, rooms.roomChannel("1000"))
+        assertEquals(1, rooms.roomChannel("0016"))
+        assertEquals(16, rooms.roomChannel("0015"))
+    }
+
+    @Test
+    fun roomChannelIgnoresNonNumericInput() {
+        assertEquals(1, rooms.roomChannel(""))
+        assertEquals(1, rooms.roomChannel("abcd"))
+    }
+
+    @Test
+    fun shareTextContainsTheCode() {
+        val text = rooms.shareText("4821")
+        assertTrue(text.contains("4821"))
+        assertTrue(text.contains("RadioLink"))
+    }
+}
